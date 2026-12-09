@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Make PNG icons</title>
+<body style="font:16px system-ui;padding:24px;display:grid;gap:12px;justify-content:start">
+<h1>Icon generator</h1>
+<p>Click each button, then move the downloads into <code>icons/</code>.</p>
+<button data-size="192">Download icon-192.png</button>
+<button data-size="512">Download icon-512.png</button>
+<button data-size="512" data-maskable="1">Download maskable-512.png</button>
+<canvas id="preview" width="128" height="128" style="border-radius:20px"></canvas>
+<script>
+const BARS = [['#009246', 96], ['#f4f5f0', 208], ['#ce2b37', 320]];
+
+function draw(size, maskable) {
+  const c = document.createElement('canvas');
+  c.width = c.height = size;
+  const x = c.getContext('2d');
+  x.fillStyle = '#0e1116';
+  x.fillRect(0, 0, size, size);
+
+  // maskable icons need content inside the central 80% safe zone
+  const s = (maskable ? 0.72 : 1) * size / 512;
+  const off = (size - 512 * s) / 2;
+  x.save();
+  x.translate(off, off);
+  x.scale(s, s);
+  for (const [fill, bx] of BARS) {
+    x.fillStyle = fill;
+    x.beginPath();
+    x.roundRect(bx, 120, 96, 272, 20);
+    x.fill();
+  }
+  x.restore();
+  return c;
+}
+
+document.querySelectorAll('button[data-size]').forEach(btn => {
+  btn.onclick = () => {
+    const size = +btn.dataset.size;
+    const maskable = btn.dataset.maskable === '1';
+    draw(size, maskable).toBlob(blob => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = maskable ? 'maskable-512.png' : `icon-${size}.png`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }, 'image/png');
+  };
+});
+
+// preview
+const p = document.getElementById('preview').getContext('2d');
+p.drawImage(draw(128, false), 0, 0);
+</script>
+</html>

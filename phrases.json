@@ -1,0 +1,159 @@
+{
+  "title": "Frasi",
+  "phrases": [
+    {
+      "id": "ciao",
+      "category": "Basics",
+      "italian": "Ciao!",
+      "english": "Hello! / Bye!",
+      "notes": "Used both for greeting and goodbye, with people you know."
+    },
+    {
+      "id": "buongiorno",
+      "category": "Basics",
+      "italian": "Buongiorno.",
+      "english": "Good morning / Good day.",
+      "notes": "Until early afternoon."
+    },
+    {
+      "id": "buonasera",
+      "category": "Basics",
+      "italian": "Buonasera.",
+      "english": "Good evening.",
+      "notes": "From mid-afternoon onwards."
+    },
+    {
+      "id": "grazie",
+      "category": "Basics",
+      "italian": "Grazie mille.",
+      "english": "Thanks a lot.",
+      "tags": ["politeness"]
+    },
+    {
+      "id": "prego",
+      "category": "Basics",
+      "italian": "Prego.",
+      "english": "Please / You're welcome / After you.",
+      "notes": "Extremely versatile — context does the work."
+    },
+    {
+      "id": "scusa",
+      "category": "Basics",
+      "italian": "Scusi.",
+      "english": "Excuse me. (formal)",
+      "notes": "'Scusa' for friends, 'Scusi' for strangers."
+    },
+    {
+      "id": "non-capisco",
+      "category": "Getting by",
+      "italian": "Non capisco.",
+      "english": "I don't understand."
+    },
+    {
+      "id": "parla-lento",
+      "category": "Getting by",
+      "italian": "Può parlare più lentamente, per favore?",
+      "english": "Can you speak more slowly, please?",
+      "notes": "'puoi' instead of 'può' with friends."
+    },
+    {
+      "id": "parla-inglese",
+      "category": "Getting by",
+      "italian": "Parla inglese?",
+      "english": "Do you speak English?"
+    },
+    {
+      "id": "una-frase",
+      "category": "Getting by",
+      "italian": "Che cosa significa «…»?",
+      "english": "What does «…» mean?"
+    },
+    {
+      "id": "quanto-costa",
+      "category": "Shopping",
+      "italian": "Quanto costa?",
+      "english": "How much does it cost?"
+    },
+    {
+      "id": "lo-voglio",
+      "category": "Shopping",
+      "italian": "Vorrei questo, per favore.",
+      "english": "I would like this, please.",
+      "notes": "'Vorrei' is the polite way to order anything."
+    },
+    {
+      "id": "il-conto",
+      "category": "Shopping",
+      "italian": "Il conto, per favore.",
+      "english": "The bill, please."
+    },
+    {
+      "id": "caffè",
+      "category": "Café & bar",
+      "italian": "Un caffè, per favore.",
+      "english": "An espresso, please.",
+      "notes": "'Un caffè' means an espresso — never ask for 'un espresso' unless you sound like a tourist."
+    },
+    {
+      "id": "cornetto",
+      "category": "Café & bar",
+      "italian": "Vorrei un cornetto.",
+      "english": "I'd like a croissant."
+    },
+    {
+      "id": "andriamo",
+      "category": "Social",
+      "italian": "Andiamo?",
+      "english": "Shall we go?"
+    },
+    {
+      "id": "come-stai",
+      "category": "Social",
+      "italian": "Come stai?",
+      "english": "How are you? (informal)",
+      "notes": "'Come sta?' formal, 'Come state?' plural."
+    },
+    {
+      "id": "sto-bene",
+      "category": "Social",
+      "italian": "Tutto bene, grazie.",
+      "english": "All good, thanks."
+    },
+    {
+      "id": "quanto-tempo",
+      "category": "Travel",
+      "italian": "Quanto ci vuole per arrivare a…?",
+      "english": "How long does it take to get to…?"
+    },
+    {
+      "id": "dov'e",
+      "category": "Travel",
+      "italian": "Dov'è la fermata dell'autobus?",
+      "english": "Where is the bus stop?"
+    },
+    {
+      "id": "perso",
+      "category": "Travel",
+      "italian": "Mi sono perso.",
+      "english": "I'm lost."
+    },
+    {
+      "id": "aiuto",
+      "category": "Emergency",
+      "italian": "Ho bisogno di aiuto.",
+      "english": "I need help."
+    },
+    {
+      "id": "medico",
+      "category": "Emergency",
+      "italian": "Devo chiamare un medico.",
+      "english": "I need to call a doctor."
+    },
+    {
+      "id": "allergia",
+      "category": "Emergency",
+      "italian": "Sono allergico a…",
+      "english": "I am allergic to…"
+    }
+  ]
+}
