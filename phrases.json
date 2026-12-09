@@ -154,6 +154,108 @@
       "category": "Emergency",
       "italian": "Sono allergico a…",
       "english": "I am allergic to…"
+    },
+    {
+      "id": "polizia",
+      "category": "Emergency",
+      "italian": "Chiamate la polizia!",
+      "english": "Call the police!",
+      "tags": ["urgent"]
+    },
+    {
+      "id": "non-capire-bene",
+      "category": "Getting by",
+      "italian": "Non ho capito bene, può ripetere?",
+      "english": "I didn't quite catch that, can you repeat?"
+    },
+    {
+      "id": "dove-bagno",
+      "category": "Getting by",
+      "italian": "Dov'è il bagno?",
+      "english": "Where is the toilet?"
+    },
+    {
+      "id": "capire",
+      "category": "Getting by",
+      "italian": "Ora capisco.",
+      "english": "Now I understand."
+    },
+    {
+      "id": "un-biglietto",
+      "category": "Travel",
+      "italian": "Un biglietto per…, per favore.",
+      "english": "One ticket to…, please."
+    },
+    {
+      "id": "treno-partenza",
+      "category": "Travel",
+      "italian": "A che ora parte il prossimo treno per…?",
+      "english": "What time does the next train to… leave?"
+    },
+    {
+      "id": "prenotazione",
+      "category": "Travel",
+      "italian": "Ho una prenotazione.",
+      "english": "I have a reservation."
+    },
+    {
+      "id": "camera",
+      "category": "Travel",
+      "italian": "Quanto costa una notte in camera doppia?",
+      "english": "How much does a double room cost per night?"
+    },
+    {
+      "id": "ordering",
+      "category": "Café & bar",
+      "italian": "Un bicchiere d'acqua, per favore.",
+      "english": "A glass of water, please."
+    },
+    {
+      "id": "il-fondo",
+      "category": "Café & bar",
+      "italian": "Il conto al tavolo.",
+      "english": "The bill for the table.",
+      "notes": "At a bar with table service you may be charged a 'coperto' (cover charge)."
+    },
+    {
+      "id": "buon-appetito",
+      "category": "Social",
+      "italian": "Buon appetito!",
+      "english": "Enjoy your meal!",
+      "tags": ["politeness"]
+    },
+    {
+      "id": "salute",
+      "category": "Social",
+      "italian": "Salute!",
+      "english": "Cheers!",
+      "notes": "Say 'salute' and make eye contact when toasting."
+    },
+    {
+      "id": "piacere",
+      "category": "Social",
+      "italian": "Piacere di conoscerti.",
+      "english": "Nice to meet you.",
+      "notes": "'Piacere' on its own works too, informal and formal."
+    },
+    {
+      "id": "numbers",
+      "category": "Numbers & time",
+      "italian": "Uno, due, tre, quattro, cinque…",
+      "english": "One, two, three, four, five…"
+    },
+    {
+      "id": "che-ora",
+      "category": "Numbers & time",
+      "italian": "Che ora è?",
+      "english": "What time is it?"
+    },
+    {
+      "id": "alle-otto",
+      "category": "Numbers & time",
+      "italian": "Alle otto e mezzo.",
+      "english": "At half past eight.",
+      "notes": "'e un quarto' = quarter past, 'e un quarto' → 'e tre quarti' = quarter to."
     }
   ]
 }
