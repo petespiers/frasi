@@ -174,8 +174,6 @@
 
     document.documentElement.lang = 'it';
     save(LS.pos, state.pos);
-    el.btnReveal.textContent = state.revealed ? 'Hide translation' : 'Show translation';
-    el.btnReveal.classList.toggle('is-on', state.revealed);
   }
 
   function renderList() {
@@ -194,6 +192,26 @@
       const star = document.createElement('span');
       star.className = 'li-star' + (state.favourites.has(p.id) ? ' on' : '');
       star.textContent = state.favourites.has(p.id) ? '★' : '☆';
+      star.setAttribute('role', 'button');
+      star.setAttribute('tabindex', '0');
+      star.setAttribute('aria-pressed', String(state.favourites.has(p.id)));
+      star.setAttribute('aria-label', 'Toggle favourite');
+      const syncStar = () => {
+        const on = state.favourites.has(p.id);
+        star.classList.toggle('on', on);
+        star.textContent = on ? '★' : '☆';
+        star.setAttribute('aria-pressed', String(on));
+      };
+      const starActivate = (e) => {
+        e.stopPropagation();
+        toggleFavFor(p);
+        syncStar();
+        if (state.favOnly) rebuildView();
+      };
+      star.addEventListener('click', starActivate);
+      star.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); starActivate(e); }
+      });
 
       row.append(text, star);
       row.addEventListener('click', () => {
@@ -219,6 +237,7 @@
   };
 
 
+  let shuffleFlashTimer;
   function shuffle() {
     for (let i = state.view.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -226,15 +245,22 @@
     }
     state.pos = 0;
     render();
-    toast('Shuffled');
+    // brief green flash on the shuffle icon as feedback (matches the other topbar icons)
+    el.btnShuffle.classList.add('flash-accent');
+    clearTimeout(shuffleFlashTimer);
+    shuffleFlashTimer = setTimeout(() => el.btnShuffle.classList.remove('flash-accent'), 500);
   }
 
+
+  function toggleFavFor(p) {
+    state.favourites.has(p.id) ? state.favourites.delete(p.id) : state.favourites.add(p.id);
+    save(LS.fav, [...state.favourites]);
+  }
 
   function toggleFavourite() {
     const p = state.view[state.pos];
     if (!p) return;
-    state.favourites.has(p.id) ? state.favourites.delete(p.id) : state.favourites.add(p.id);
-    save(LS.fav, [...state.favourites]);
+    toggleFavFor(p);
     if (state.favOnly) rebuildView(); else renderCard();
   }
 
@@ -280,10 +306,35 @@
   });
 
 
+  let searchPrev = null;
   el.btnSearch.addEventListener('click', () => {
     el.searchbar.hidden = !el.searchbar.hidden;
-    if (!el.searchbar.hidden) el.search.focus();
-    else { el.search.value = ''; state.query = ''; state.pos = 0; rebuildView(); }
+    el.btnSearch.setAttribute('aria-pressed', String(!el.searchbar.hidden));
+    if (!el.searchbar.hidden) {
+      // remember where we were so closing the search restores it
+      searchPrev = { category: state.category, listView: state.listView };
+      // searching always spans the full phrase book, not just one category
+      state.category = 'All';
+      save(LS.cat, 'All');
+      // show the filtered word list as you type
+      state.listView = true;
+      state.pos = 0;
+      rebuildView();
+      el.stage.scrollTop = 0;
+      el.search.focus();
+    } else {
+      el.search.value = '';
+      state.query = '';
+      state.pos = 0;
+      // restore the category and view mode from before the search
+      if (searchPrev) {
+        state.category = searchPrev.category;
+        state.listView = searchPrev.listView;
+        save(LS.cat, state.category);
+        searchPrev = null;
+      }
+      rebuildView();
+    }
   });
 
   let searchTimer;
@@ -339,6 +390,13 @@
     state.revealed   = load(LS.reveal, false) === true;
 
     await loadPhrases();
+
+    // if the saved category no longer exists in the data (e.g. categories were
+    // renamed or merged), fall back to 'All' instead of showing an empty view
+    if (state.category !== 'All' && !state.all.some(p => p.category === state.category)) {
+      state.category = 'All';
+      save(LS.cat, 'All');
+    }
 
     // restore last position only if it still exists in the current data
     const savedPos = load(LS.pos, 0);
