@@ -88,18 +88,29 @@ body {
   font-size: 1.25rem;
   line-height: 1;
   cursor: pointer;
+  transition: color .35s ease, background-color .35s ease;
 }
 .icon-btn:active { background: var(--surface-2); }
 
-/* ★ buttons glow gold when active */
-.icon-btn.star[aria-pressed="true"],
-#btnFavFilter[aria-pressed="true"] { color: var(--star); }
+/* shuffle icon flashes green briefly as feedback: instant on, fades out on removal.
+   transition:none while the class is present makes the change-in instant; when the
+   class is removed the base transition above fades it back out. */
+.icon-btn.flash-accent {
+  background: var(--accent);
+  color: var(--accent-ink);
+  transition: none;
+}
 
-/* ☰ lights up while the list is open */
-#btnView[aria-pressed="true"] {
+/* pressed buttons light up with the accent fill: ☰ list view, 🔍 search, ★ favourites filter */
+#btnView[aria-pressed="true"],
+#btnSearch[aria-pressed="true"],
+#btnFavFilter[aria-pressed="true"] {
   background: var(--accent);
   color: var(--accent-ink);
 }
+
+/* the individual phrase star glows gold when active */
+.icon-btn.star[aria-pressed="true"] { color: var(--star); }
 
 .searchbar input {
   width: 100%;
@@ -217,8 +228,19 @@ body {
 }
 .list-item .li-it { font-weight: 600; font-size: 1.05rem; }
 .list-item .li-en { color: var(--muted); font-size: .92rem; margin-top: 3px; }
-.list-item .li-star { font-size: 1.3rem; color: var(--muted); }
+.list-item .li-star {
+  font-size: 1.3rem;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 6px 8px;
+  margin: -6px -8px;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+}
 .list-item .li-star.on { color: var(--star); }
+.list-item .li-star:focus-visible { outline: 2px solid var(--star); outline-offset: 2px; }
+.list-item .li-star:active { transform: scale(1.15); }
 
 .empty { text-align: center; color: var(--muted); padding: 40px 0; }
 
@@ -242,18 +264,19 @@ body {
 }
 .nav:active { background: var(--surface-2); }
 
+/* matches the .nav arrow buttons; only the label text indicates state */
 .reveal-btn {
   min-height: 60px;
   border: 0;
   border-radius: 18px;
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--surface);
+  color: var(--text);
   font-size: 1.05rem;
   font-weight: 650;
   letter-spacing: .01em;
   cursor: pointer;
 }
-.reveal-btn:active { filter: brightness(.92); }
+.reveal-btn:active { background: var(--surface-2); }
 
 /* ---------- toast ---------- */
 .toast {
@@ -274,9 +297,4 @@ body {
 @media (min-width: 700px) and (orientation: landscape) {
   .italian { font-size: 2.4rem; }
   .card { min-height: 55vh; }
-}
-.reveal-btn.is-on {
-  background: var(--surface);
-  color: var(--text);
-  box-shadow: inset 0 0 0 2px var(--accent);
 }
