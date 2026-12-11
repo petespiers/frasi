@@ -1138,8 +1138,8 @@
     {
       "id": "ce_il_wifi",
       "category": "Travel & Transport",
-      "italian": "C'è il Wi‑Fi?",
-      "english": "Is there Wi‑Fi?",
+      "italian": "C'è il Wi-Fi?",
+      "english": "Is there Wi-Fi?",
       "notes": "Common traveller question"
     },
     {
@@ -1899,13 +1899,6 @@
       "notes": "Report an issue to reception"
     },
     {
-      "id": "c_e_un_problema_con_la_camera_2",
-      "category": "Travel & Transport",
-      "italian": "C'è un problema con la camera",
-      "english": "There is a problem with the room",
-      "notes": "Useful when contacting reception"
-    },
-    {
       "id": "la_camera_e_molto_bella",
       "category": "Travel & Transport",
       "italian": "La camera è molto bella",
@@ -1950,8 +1943,8 @@
     {
       "id": "il_wifi_funziona",
       "category": "Travel & Transport",
-      "italian": "Il Wi‑Fi funziona bene",
-      "english": "The Wi‑Fi works well",
+      "italian": "Il Wi-Fi funziona bene",
+      "english": "The Wi-Fi works well",
       "notes": "Useful observation"
     },
     {
@@ -4806,15 +4799,15 @@
     {
       "id": "wifi_non_funziona",
       "category": "Technology & Computing",
-      "italian": "Il Wi‑Fi non funziona",
-      "english": "The Wi‑Fi isn't working",
+      "italian": "Il Wi-Fi non funziona",
+      "english": "The Wi-Fi isn't working",
       "notes": "Common problem report"
     },
     {
       "id": "qual_e_password_wifi",
       "category": "Technology & Computing",
-      "italian": "Qual è la password del Wi‑Fi?",
-      "english": "What is the Wi‑Fi password?",
+      "italian": "Qual è la password del Wi-Fi?",
+      "english": "What is the Wi-Fi password?",
       "notes": "Useful when travelling"
     },
     {
@@ -7016,11 +7009,11 @@
       "notes": "Expresses indifference or uncertainty"
     },
     {
-      "id": "avere_un_impero",
+      "id": "avere_soldi_a_palate",
       "category": "Slang",
-      "italian": "Avere un impero",
-      "english": "To be loaded",
-      "notes": "Informal way of saying very rich"
+      "italian": "Avere i soldi a palate",
+      "english": "To be loaded / to have money in abundance",
+      "notes": "Informal; says someone has plenty of money"
     },
     {
       "id": "non_un_soldo",
@@ -7156,9 +7149,9 @@
       "notes": "Vulgar interjection. Use with caution"
     },
     {
-      "id": "costare_un_occhio_del_viso",
+      "id": "costare_un_occhio_della_testa",
       "category": "Slang",
-      "italian": "Costare un occhio del viso",
+      "italian": "Costare un occhio della testa",
       "english": "To cost an arm and a leg",
       "notes": "Idiom for something very expensive"
     },
@@ -7219,11 +7212,11 @@
       "notes": "About health or mood"
     },
     {
-      "id": "brutto_brutto",
+      "id": "avere_un_brutto_colore",
       "category": "Slang",
-      "italian": "Avere un brutto brutto",
+      "italian": "Avere un brutto colore",
       "english": "To look a bit off / unwell",
-      "notes": "Informal reduplication"
+      "notes": "Says someone looks pale or unwell"
     },
     {
       "id": "che_casino",
@@ -7275,11 +7268,11 @@
       "notes": "Used for plans going badly or people reacting badly"
     },
     {
-      "id": "cacciare_il_tempo",
+      "id": "uccidere_il_tempo",
       "category": "Slang",
-      "italian": "Cacciare il tempo",
+      "italian": "Uccidere il tempo",
       "english": "To kill time",
-      "notes": "Informal, slightly old-fashioned"
+      "notes": "Standard idiom for passing time"
     },
     {
       "id": "dio_cane",
@@ -7317,11 +7310,11 @@
       "notes": "Vulgar intensifier; the emphatic negative counterpart to 'non un fico secco'. Common in informal speech"
     },
     {
-      "id": "averle_grosse",
+      "id": "averla_grossa",
       "category": "Slang",
-      "italian": "Averle grosse",
-      "english": "To have big balls / to be bold",
-      "notes": "Vulgar; praises someone's nerve or audacity. Informal and rude in mixed or formal company"
+      "italian": "Averla grossa",
+      "english": "To be angry / to have a chip on one's shoulder",
+      "notes": "Vulgar and informal; usually means to be angry at someone, can also convey boldness"
     },
     {
       "id": "cagarsi_sotto",
@@ -10890,7 +10883,7 @@
           "label": "Condizionale semplice",
           "en": "Conditional",
           "forms": {
-            "io": "sarebbe",
+            "io": "sarei",
             "tu": "saresti",
             "lui": "sarebbe",
             "noi": "saremmo",
