@@ -723,34 +723,6 @@
       "notes": "Useful conversational phrase"
     },
     {
-      "id": "abbiamo_un_gatto",
-      "category": "General Conversation",
-      "italian": "Abbiamo un gatto",
-      "english": "We have a cat",
-      "notes": "Especially relevant if talking about pets"
-    },
-    {
-      "id": "ho_un_gatto",
-      "category": "General Conversation",
-      "italian": "Ho un gatto",
-      "english": "I have a cat",
-      "notes": "Useful for talking about pets"
-    },
-    {
-      "id": "ho_un_cane",
-      "category": "General Conversation",
-      "italian": "Ho un cane",
-      "english": "I have a dog",
-      "notes": "Talking about pets"
-    },
-    {
-      "id": "ho_un_gatto_domestico",
-      "category": "General Conversation",
-      "italian": "Ho un gatto domestico",
-      "english": "I have a pet cat",
-      "notes": "Useful for pet owners"
-    },
-    {
       "id": "cosa_ti_piace_fare",
       "category": "General Conversation",
       "italian": "Cosa ti piace fare?",
@@ -2002,6 +1974,265 @@
       "italian": "Quanto tempo ci vuole?",
       "english": "How long will it take?",
       "notes": "Useful journey question"
+    },
+    {
+      "id": "patate",
+      "category": "Food & Shopping",
+      "italian": "Patate",
+      "english": "Potatoes",
+      "notes": "A staple vegetable, feminine plural in Italian"
+    },
+    {
+      "id": "carote",
+      "category": "Food & Shopping",
+      "italian": "Carote",
+      "english": "Carrots",
+      "notes": "Common vegetable, used in soups and salads"
+    },
+    {
+      "id": "insalata",
+      "category": "Food & Shopping",
+      "italian": "Insalata",
+      "english": "Lettuce / salad",
+      "notes": "Also means a salad in general"
+    },
+    {
+      "id": "spinaci",
+      "category": "Food & Shopping",
+      "italian": "Spinaci",
+      "english": "Spinach",
+      "notes": "Masculine plural noun"
+    },
+    {
+      "id": "melanzane",
+      "category": "Food & Shopping",
+      "italian": "Melanzane",
+      "english": "Aubergines",
+      "notes": "Classic in parmigiana di melanzane"
+    },
+    {
+      "id": "zucchine",
+      "category": "Food & Shopping",
+      "italian": "Zucchine",
+      "english": "Courgettes",
+      "notes": "Common summer vegetable"
+    },
+    {
+      "id": "peperoni",
+      "category": "Food & Shopping",
+      "italian": "Peperoni",
+      "english": "Bell peppers",
+      "notes": "Not to be confused with peperoncini (chillies)"
+    },
+    {
+      "id": "cetriolo",
+      "category": "Food & Shopping",
+      "italian": "Cetriolo",
+      "english": "Cucumber",
+      "notes": "Used in salads"
+    },
+    {
+      "id": "funghi",
+      "category": "Food & Shopping",
+      "italian": "Funghi",
+      "english": "Mushrooms",
+      "notes": "Great with pasta or risotto"
+    },
+    {
+      "id": "broccoli",
+      "category": "Food & Shopping",
+      "italian": "Broccoli",
+      "english": "Broccoli",
+      "notes": "Invariable noun"
+    },
+    {
+      "id": "fagioli",
+      "category": "Food & Shopping",
+      "italian": "Fagioli",
+      "english": "Beans",
+      "notes": "Usually plural; also the name of a soup (minestrone)"
+    },
+    {
+      "id": "lenticchie",
+      "category": "Food & Shopping",
+      "italian": "Lenticchie",
+      "english": "Lentils",
+      "notes": "Traditional staple, eaten on New Year's Eve for luck"
+    },
+    {
+      "id": "ceci",
+      "category": "Food & Shopping",
+      "italian": "Ceci",
+      "english": "Chickpeas",
+      "notes": "Used in soups and salads"
+    },
+    {
+      "id": "arance",
+      "category": "Food & Shopping",
+      "italian": "Arance",
+      "english": "Oranges",
+      "notes": "Common citrus fruit"
+    },
+    {
+      "id": "limoni",
+      "category": "Food & Shopping",
+      "italian": "Limoni",
+      "english": "Lemons",
+      "notes": "Used in cooking, baking and limonata"
+    },
+    {
+      "id": "uva",
+      "category": "Food & Shopping",
+      "italian": "Uva",
+      "english": "Grapes",
+      "notes": "Grown widely in Italy, often at home"
+    },
+    {
+      "id": "fragole",
+      "category": "Food & Shopping",
+      "italian": "Fragole",
+      "english": "Strawberries",
+      "notes": "Popular in spring"
+    },
+    {
+      "id": "pesche",
+      "category": "Food & Shopping",
+      "italian": "Pesche",
+      "english": "Peaches",
+      "notes": "Summer stone fruit"
+    },
+    {
+      "id": "prugne",
+      "category": "Food & Shopping",
+      "italian": "Prugne",
+      "english": "Plums",
+      "notes": "Summer stone fruit; dried ones are prugne secche"
+    },
+    {
+      "id": "mandorle",
+      "category": "Food & Shopping",
+      "italian": "Mandorle",
+      "english": "Almonds",
+      "notes": "Used in baking and sweets like amaretti"
+    },
+    {
+      "id": "noci",
+      "category": "Food & Shopping",
+      "italian": "Noci",
+      "english": "Walnuts",
+      "notes": "Common nuts, used in salads and baking"
+    },
+    {
+      "id": "nocciole",
+      "category": "Food & Shopping",
+      "italian": "Nocciole",
+      "english": "Hazelnuts",
+      "notes": "Key ingredient in chocolate and spreads"
+    },
+    {
+      "id": "burro",
+      "category": "Food & Shopping",
+      "italian": "Burro",
+      "english": "Butter",
+      "notes": "Dairy staple"
+    },
+    {
+      "id": "yogurt",
+      "category": "Food & Shopping",
+      "italian": "Yogurt",
+      "english": "Yogurt",
+      "notes": "Common breakfast item"
+    },
+    {
+      "id": "prosciutto",
+      "category": "Food & Shopping",
+      "italian": "Prosciutto",
+      "english": "Ham",
+      "notes": "Cured ham, a classic antipasto"
+    },
+    {
+      "id": "salame",
+      "category": "Food & Shopping",
+      "italian": "Salame",
+      "english": "Salami",
+      "notes": "Cured sausage, common in sandwich shops"
+    },
+    {
+      "id": "pesce",
+      "category": "Food & Shopping",
+      "italian": "Pesce",
+      "english": "Fish",
+      "notes": "The fish market is a pescheria"
+    },
+    {
+      "id": "salmone",
+      "category": "Food & Shopping",
+      "italian": "Salmone",
+      "english": "Salmon",
+      "notes": "Often eaten smoked"
+    },
+    {
+      "id": "tonno",
+      "category": "Food & Shopping",
+      "italian": "Tonno",
+      "english": "Tuna",
+      "notes": "Pantry staple for pasta and salads"
+    },
+    {
+      "id": "gamberi",
+      "category": "Food & Shopping",
+      "italian": "Gamberi",
+      "english": "Prawns",
+      "notes": "Masculine plural noun"
+    },
+    {
+      "id": "zucchero",
+      "category": "Food & Shopping",
+      "italian": "Zucchero",
+      "english": "Sugar",
+      "notes": "Pantry staple"
+    },
+    {
+      "id": "farina",
+      "category": "Food & Shopping",
+      "italian": "Farina",
+      "english": "Flour",
+      "notes": "Used for baking and thickening sauces"
+    },
+    {
+      "id": "miele",
+      "category": "Food & Shopping",
+      "italian": "Miele",
+      "english": "Honey",
+      "notes": "Often paired with yogurt or cheese"
+    },
+    {
+      "id": "aceto",
+      "category": "Food & Shopping",
+      "italian": "Aceto",
+      "english": "Vinegar",
+      "notes": "Balsamic (aceto balsamico) is the famous one"
+    },
+    {
+      "id": "olive",
+      "category": "Food & Shopping",
+      "italian": "Olive",
+      "english": "Olives",
+      "notes": "A staple of the antipasto table"
+    },
+    {
+      "id": "biscotti",
+      "category": "Food & Shopping",
+      "italian": "Biscotti",
+      "english": "Biscuits",
+      "notes": "Often dipped in coffee or cappuccino"
+    },
+    {
+      "id": "marmellata",
+      "category": "Food & Shopping",
+      "italian": "Marmellata",
+      "english": "Jam",
+      "notes": "Sweet spread for breakfast"
     },
     {
       "id": "quanto_costa",
@@ -3936,6 +4167,440 @@
       "notes": "A nice compliment to the restaurant"
     },
     {
+      "id": "casa",
+      "category": "Home & Household",
+      "italian": "Casa",
+      "english": "House",
+      "notes": "A house or home"
+    },
+    {
+      "id": "cucina",
+      "category": "Home & Household",
+      "italian": "Cucina",
+      "english": "Kitchen",
+      "notes": "The kitchen"
+    },
+    {
+      "id": "bagno",
+      "category": "Home & Household",
+      "italian": "Bagno",
+      "english": "Bathroom",
+      "notes": "The bathroom"
+    },
+    {
+      "id": "camera_da_letto",
+      "category": "Home & Household",
+      "italian": "Camera da letto",
+      "english": "Bedroom",
+      "notes": "A bedroom"
+    },
+    {
+      "id": "giardino_din",
+      "category": "Home & Household",
+      "italian": "Giardino",
+      "english": "Garden",
+      "notes": "Outdoor garden area"
+    },
+    {
+      "id": "letto",
+      "category": "Home & Household",
+      "italian": "Letto",
+      "english": "Bed",
+      "notes": "A bed"
+    },
+    {
+      "id": "tavolo",
+      "category": "Home & Household",
+      "italian": "Tavolo",
+      "english": "Table",
+      "notes": "A table"
+    },
+    {
+      "id": "sedia",
+      "category": "Home & Household",
+      "italian": "Sedia",
+      "english": "Chair",
+      "notes": "A chair"
+    },
+    {
+      "id": "divano",
+      "category": "Home & Household",
+      "italian": "Divano",
+      "english": "Sofa",
+      "notes": "A sofa or couch"
+    },
+    {
+      "id": "doccia",
+      "category": "Home & Household",
+      "italian": "Doccia",
+      "english": "Shower room",
+      "notes": "Can also refer to the shower itself"
+    },
+    {
+      "id": "frigorifero",
+      "category": "Home & Household",
+      "italian": "Frigorifero",
+      "english": "Fridge",
+      "notes": "A refrigerator"
+    },
+    {
+      "id": "soggiorno",
+      "category": "Home & Household",
+      "italian": "Soggiorno",
+      "english": "Living room",
+      "notes": "Main living area of a house"
+    },
+    {
+      "id": "salotto",
+      "category": "Home & Household",
+      "italian": "Salotto",
+      "english": "Lounge",
+      "notes": "Often used interchangeably with living room"
+    },
+    {
+      "id": "forno",
+      "category": "Home & Household",
+      "italian": "Forno",
+      "english": "Oven",
+      "notes": "A kitchen oven"
+    },
+    {
+      "id": "microonde",
+      "category": "Home & Household",
+      "italian": "Microonde",
+      "english": "Microwave",
+      "notes": "A microwave oven"
+    },
+    {
+      "id": "macchina_del_caffe",
+      "category": "Home & Household",
+      "italian": "Macchina del caffè",
+      "english": "Coffee machine",
+      "notes": "Very common in Italian homes"
+    },
+    {
+      "id": "bollitore",
+      "category": "Home & Household",
+      "italian": "Bollitore",
+      "english": "Kettle",
+      "notes": "Useful for tea and coffee"
+    },
+    {
+      "id": "lavastoviglie",
+      "category": "Home & Household",
+      "italian": "Lavastoviglie",
+      "english": "Dishwasher",
+      "notes": "Kitchen appliance"
+    },
+    {
+      "id": "congelatore",
+      "category": "Home & Household",
+      "italian": "Congelatore",
+      "english": "Freezer",
+      "notes": "A freezer"
+    },
+    {
+      "id": "tostapane",
+      "category": "Home & Household",
+      "italian": "Tostapane",
+      "english": "Toaster",
+      "notes": "Toasts bread"
+    },
+    {
+      "id": "piano_cottura",
+      "category": "Home & Household",
+      "italian": "Piano cottura",
+      "english": "Hob",
+      "notes": "The cooking surface"
+    },
+    {
+      "id": "lavello",
+      "category": "Home & Household",
+      "italian": "Lavello",
+      "english": "Sink",
+      "notes": "Kitchen sink"
+    },
+    {
+      "id": "rubinetto",
+      "category": "Home & Household",
+      "italian": "Rubinetto",
+      "english": "Tap",
+      "notes": "Kitchen tap"
+    },
+    {
+      "id": "pentola",
+      "category": "Home & Household",
+      "italian": "Pentola",
+      "english": "Pot",
+      "notes": "Used for boiling and cooking"
+    },
+    {
+      "id": "padella",
+      "category": "Home & Household",
+      "italian": "Padella",
+      "english": "Frying pan",
+      "notes": "Useful for cooking eggs"
+    },
+    {
+      "id": "coltello",
+      "category": "Home & Household",
+      "italian": "Coltello",
+      "english": "Knife",
+      "notes": "Essential kitchen tool"
+    },
+    {
+      "id": "forchetta",
+      "category": "Home & Household",
+      "italian": "Forchetta",
+      "english": "Fork",
+      "notes": "Common utensil"
+    },
+    {
+      "id": "cucchiaio",
+      "category": "Home & Household",
+      "italian": "Cucchiaio",
+      "english": "Spoon",
+      "notes": "Common utensil"
+    },
+    {
+      "id": "piatto",
+      "category": "Home & Household",
+      "italian": "Piatto",
+      "english": "Plate",
+      "notes": "Used for serving food"
+    },
+    {
+      "id": "bicchiere",
+      "category": "Home & Household",
+      "italian": "Bicchiere",
+      "english": "Glass",
+      "notes": "For drinks"
+    },
+    {
+      "id": "armadio",
+      "category": "Home & Household",
+      "italian": "Armadio",
+      "english": "Wardrobe",
+      "notes": "A wardrobe or closet"
+    },
+    {
+      "id": "specchio",
+      "category": "Home & Household",
+      "italian": "Specchio",
+      "english": "Mirror",
+      "notes": "A mirror"
+    },
+    {
+      "id": "lampada",
+      "category": "Home & Household",
+      "italian": "Lampada",
+      "english": "Lamp",
+      "notes": "A table or floor lamp"
+    },
+    {
+      "id": "scrivania",
+      "category": "Home & Household",
+      "italian": "Scrivania",
+      "english": "Desk",
+      "notes": "A writing or computer desk"
+    },
+    {
+      "id": "libreria",
+      "category": "Home & Household",
+      "italian": "Libreria",
+      "english": "Bookcase",
+      "notes": "A bookshelf or bookcase"
+    },
+    {
+      "id": "corridoio",
+      "category": "Home & Household",
+      "italian": "Corridoio",
+      "english": "Hallway",
+      "notes": "A corridor connecting rooms"
+    },
+    {
+      "id": "ingresso",
+      "category": "Home & Household",
+      "italian": "Ingresso",
+      "english": "Entrance hall",
+      "notes": "The entrance area of a house"
+    },
+    {
+      "id": "coperchio",
+      "category": "Home & Household",
+      "italian": "Coperchio",
+      "english": "Lid",
+      "notes": "Fits on a pan or pot"
+    },
+    {
+      "id": "tagliere",
+      "category": "Home & Household",
+      "italian": "Tagliere",
+      "english": "Chopping board",
+      "notes": "Used when preparing food"
+    },
+    {
+      "id": "tavolino",
+      "category": "Home & Household",
+      "italian": "Tavolino",
+      "english": "Coffee table",
+      "notes": "A small table"
+    },
+    {
+      "id": "poltrona",
+      "category": "Home & Household",
+      "italian": "Poltrona",
+      "english": "Armchair",
+      "notes": "A comfortable chair"
+    },
+    {
+      "id": "panca",
+      "category": "Home & Household",
+      "italian": "Panca",
+      "english": "Bench",
+      "notes": "A bench"
+    },
+    {
+      "id": "cassettiera",
+      "category": "Home & Household",
+      "italian": "Cassettiera",
+      "english": "Chest of drawers",
+      "notes": "A drawer unit"
+    },
+    {
+      "id": "comodino",
+      "category": "Home & Household",
+      "italian": "Comodino",
+      "english": "Bedside table",
+      "notes": "A bedside cabinet or table"
+    },
+    {
+      "id": "mensola",
+      "category": "Home & Household",
+      "italian": "Mensola",
+      "english": "Shelf",
+      "notes": "A wall shelf"
+    },
+    {
+      "id": "scaffale",
+      "category": "Home & Household",
+      "italian": "Scaffale",
+      "english": "Shelving unit",
+      "notes": "Useful for storage"
+    },
+    {
+      "id": "mobile",
+      "category": "Home & Household",
+      "italian": "Mobile",
+      "english": "Piece of furniture",
+      "notes": "General word for furniture item"
+    },
+    {
+      "id": "appendiabiti",
+      "category": "Home & Household",
+      "italian": "Appendiabiti",
+      "english": "Coat rack",
+      "notes": "For hanging coats"
+    },
+    {
+      "id": "credenza",
+      "category": "Home & Household",
+      "italian": "Credenza",
+      "english": "Sideboard",
+      "notes": "Dining room storage furniture"
+    },
+    {
+      "id": "mobile_tv",
+      "category": "Home & Household",
+      "italian": "Mobile TV",
+      "english": "TV stand",
+      "notes": "Furniture for a television"
+    },
+    {
+      "id": "dispensa",
+      "category": "Home & Household",
+      "italian": "Dispensa",
+      "english": "Pantry",
+      "notes": "Room or cupboard for food storage"
+    },
+    {
+      "id": "lavanderia",
+      "category": "Home & Household",
+      "italian": "Lavanderia",
+      "english": "Utility room",
+      "notes": "Laundry or utility room"
+    },
+    {
+      "id": "studio",
+      "category": "Home & Household",
+      "italian": "Studio",
+      "english": "Study",
+      "notes": "Home office or study"
+    },
+    {
+      "id": "camera_degli_ospiti",
+      "category": "Home & Household",
+      "italian": "Camera degli ospiti",
+      "english": "Guest room",
+      "notes": "Room for visitors"
+    },
+    {
+      "id": "sala_da_pranzo",
+      "category": "Home & Household",
+      "italian": "Sala da pranzo",
+      "english": "Dining room",
+      "notes": "Room used for meals"
+    },
+    {
+      "id": "cantina",
+      "category": "Home & Household",
+      "italian": "Cantina",
+      "english": "Cellar",
+      "notes": "Basement storage area"
+    },
+    {
+      "id": "soffitta",
+      "category": "Home & Household",
+      "italian": "Soffitta",
+      "english": "Attic",
+      "notes": "Storage area beneath the roof"
+    },
+    {
+      "id": "garage",
+      "category": "Home & Household",
+      "italian": "Garage",
+      "english": "Garage",
+      "notes": "Covered area for a vehicle"
+    },
+    {
+      "id": "ufficio_domestico",
+      "category": "Home & Household",
+      "italian": "Ufficio domestico",
+      "english": "Home office",
+      "notes": "Modern work-from-home room"
+    },
+    {
+      "id": "capanno_da_giardino",
+      "category": "Home & Household",
+      "italian": "Capanno da giardino",
+      "english": "Garden shed",
+      "notes": "Useful for DIY and gardening vocabulary"
+    },
+    {
+      "id": "fa_freddo_in_casa",
+      "category": "Home & Household",
+      "italian": "Fa freddo in casa",
+      "english": "It's cold in the house",
+      "notes": "Useful in winter"
+    },
+    {
+      "id": "fa_caldo_in_casa",
+      "category": "Home & Household",
+      "italian": "Fa caldo in casa",
+      "english": "It's hot in the house",
+      "notes": "Useful in summer"
+    },
+    {
       "id": "accendo_la_luce",
       "category": "Home & Household",
       "italian": "Accendo la luce",
@@ -3964,18 +4629,11 @@
       "notes": "Everyday household phrase"
     },
     {
-      "id": "fa_freddo_in_casa",
+      "id": "devo_pulire_la_casa",
       "category": "Home & Household",
-      "italian": "Fa freddo in casa",
-      "english": "It's cold in the house",
-      "notes": "Useful in winter"
-    },
-    {
-      "id": "fa_caldo_in_casa",
-      "category": "Home & Household",
-      "italian": "Fa caldo in casa",
-      "english": "It's hot in the house",
-      "notes": "Useful in summer"
+      "italian": "Devo pulire la casa",
+      "english": "I need to clean the house",
+      "notes": "Useful everyday expression"
     },
     {
       "id": "sto_lavorando_in_casa",
@@ -3983,13 +4641,6 @@
       "italian": "Sto lavorando da casa",
       "english": "I'm working from home",
       "notes": "Modern everyday phrase"
-    },
-    {
-      "id": "devo_pulire_la_casa",
-      "category": "Home & Household",
-      "italian": "Devo pulire la casa",
-      "english": "I need to clean the house",
-      "notes": "Useful everyday expression"
     },
     {
       "id": "abito_in_una_casa",
@@ -4004,20 +4655,6 @@
       "italian": "Abito in un appartamento",
       "english": "I live in a flat",
       "notes": "Useful for describing where you live"
-    },
-    {
-      "id": "la_mia_casa_e_grande",
-      "category": "Home & Household",
-      "italian": "La mia casa è grande",
-      "english": "My house is big",
-      "notes": "Describe your home"
-    },
-    {
-      "id": "la_mia_casa_e_piccola",
-      "category": "Home & Household",
-      "italian": "La mia casa è piccola",
-      "english": "My house is small",
-      "notes": "Describe your home"
     },
     {
       "id": "ho_un_giardino",
@@ -4062,11 +4699,46 @@
       "notes": "Basic house vocabulary"
     },
     {
-      "id": "mi_piace_il_mio_giardino",
+      "id": "la_mia_casa_e_grande",
       "category": "Home & Household",
-      "italian": "Mi piace il mio giardino",
-      "english": "I like my garden",
-      "notes": "Useful for talking about hobbies and home life"
+      "italian": "La mia casa è grande",
+      "english": "My house is big",
+      "notes": "Describe your home"
+    },
+    {
+      "id": "la_mia_casa_e_piccola",
+      "category": "Home & Household",
+      "italian": "La mia casa è piccola",
+      "english": "My house is small",
+      "notes": "Describe your home"
+    },
+    {
+      "id": "devo_riparare_questo",
+      "category": "Home & Household",
+      "italian": "Devo riparare questo",
+      "english": "I need to fix this",
+      "notes": "Useful when discussing repairs"
+    },
+    {
+      "id": "devo_annaffiare_le_piante",
+      "category": "Home & Household",
+      "italian": "Devo annaffiare le piante",
+      "english": "I need to water the plants",
+      "notes": "One of the most common gardening phrases"
+    },
+    {
+      "id": "devo_tagliare_l_erba",
+      "category": "Home & Household",
+      "italian": "Devo tagliare l'erba",
+      "english": "I need to mow the lawn",
+      "notes": "Common garden task"
+    },
+    {
+      "id": "sto_annaffiando",
+      "category": "Home & Household",
+      "italian": "Sto annaffiando le piante",
+      "english": "I'm watering the plants",
+      "notes": "Present continuous action"
     },
     {
       "id": "mi_piace_il_fai_da_te",
@@ -4083,18 +4755,18 @@
       "notes": "Common home improvement phrase"
     },
     {
-      "id": "devo_riparare_questo",
-      "category": "Home & Household",
-      "italian": "Devo riparare questo",
-      "english": "I need to fix this",
-      "notes": "Useful when discussing repairs"
-    },
-    {
       "id": "ho_bisogno_di_un_trapano",
       "category": "Home & Household",
       "italian": "Ho bisogno di un trapano",
       "english": "I need a drill",
       "notes": "Trapano = drill"
+    },
+    {
+      "id": "devo_fare_un_foro",
+      "category": "Home & Household",
+      "italian": "Devo fare un foro",
+      "english": "I need to drill a hole",
+      "notes": "Useful DIY vocabulary"
     },
     {
       "id": "serve_una_vite",
@@ -4109,13 +4781,6 @@
       "italian": "Mi serve un chiodo",
       "english": "I need a nail",
       "notes": "Chiodo = nail"
-    },
-    {
-      "id": "devo_fare_un_foro",
-      "category": "Home & Household",
-      "italian": "Devo fare un foro",
-      "english": "I need to drill a hole",
-      "notes": "Useful DIY vocabulary"
     },
     {
       "id": "sto_montando_un_mobile",
@@ -4195,20 +4860,6 @@
       "notes": "Useful for talking about hobbies"
     },
     {
-      "id": "devo_annaffiare_le_piante",
-      "category": "Home & Household",
-      "italian": "Devo annaffiare le piante",
-      "english": "I need to water the plants",
-      "notes": "One of the most common gardening phrases"
-    },
-    {
-      "id": "sto_annaffiando",
-      "category": "Home & Household",
-      "italian": "Sto annaffiando le piante",
-      "english": "I'm watering the plants",
-      "notes": "Present continuous action"
-    },
-    {
       "id": "ho_molti_fiori",
       "category": "Home & Household",
       "italian": "Ho molti fiori",
@@ -4265,13 +4916,6 @@
       "notes": "Useful garden vocabulary"
     },
     {
-      "id": "devo_tagliare_l_erba",
-      "category": "Home & Household",
-      "italian": "Devo tagliare l'erba",
-      "english": "I need to mow the lawn",
-      "notes": "Common garden task"
-    },
-    {
       "id": "progetto_giardino",
       "category": "Home & Household",
       "italian": "Sto lavorando in giardino",
@@ -4314,6 +4958,13 @@
       "notes": "Useful observation"
     },
     {
+      "id": "mi_piace_il_mio_giardino",
+      "category": "Home & Household",
+      "italian": "Mi piace il mio giardino",
+      "english": "I like my garden",
+      "notes": "Useful for talking about hobbies and home life"
+    },
+    {
       "id": "mi_piace_sedermi_in_giardino",
       "category": "Home & Household",
       "italian": "Mi piace sedermi in giardino",
@@ -4326,426 +4977,6 @@
       "italian": "Il giardino sta molto bene",
       "english": "The garden is looking great",
       "notes": "Positive comment about a garden"
-    },
-    {
-      "id": "casa",
-      "category": "Home & Household",
-      "italian": "Casa",
-      "english": "House",
-      "notes": "A house or home"
-    },
-    {
-      "id": "cucina",
-      "category": "Home & Household",
-      "italian": "Cucina",
-      "english": "Kitchen",
-      "notes": "The kitchen"
-    },
-    {
-      "id": "bagno",
-      "category": "Home & Household",
-      "italian": "Bagno",
-      "english": "Bathroom",
-      "notes": "The bathroom"
-    },
-    {
-      "id": "doccia",
-      "category": "Home & Household",
-      "italian": "Doccia",
-      "english": "Shower room",
-      "notes": "Can also refer to the shower itself"
-    },
-    {
-      "id": "soggiorno",
-      "category": "Home & Household",
-      "italian": "Soggiorno",
-      "english": "Living room",
-      "notes": "Main living area of a house"
-    },
-    {
-      "id": "salotto",
-      "category": "Home & Household",
-      "italian": "Salotto",
-      "english": "Lounge",
-      "notes": "Often used interchangeably with living room"
-    },
-    {
-      "id": "camera_da_letto",
-      "category": "Home & Household",
-      "italian": "Camera da letto",
-      "english": "Bedroom",
-      "notes": "A bedroom"
-    },
-    {
-      "id": "letto",
-      "category": "Home & Household",
-      "italian": "Letto",
-      "english": "Bed",
-      "notes": "A bed"
-    },
-    {
-      "id": "camera_degli_ospiti",
-      "category": "Home & Household",
-      "italian": "Camera degli ospiti",
-      "english": "Guest room",
-      "notes": "Room for visitors"
-    },
-    {
-      "id": "sala_da_pranzo",
-      "category": "Home & Household",
-      "italian": "Sala da pranzo",
-      "english": "Dining room",
-      "notes": "Room used for meals"
-    },
-    {
-      "id": "tavolo",
-      "category": "Home & Household",
-      "italian": "Tavolo",
-      "english": "Table",
-      "notes": "A table"
-    },
-    {
-      "id": "sedia",
-      "category": "Home & Household",
-      "italian": "Sedia",
-      "english": "Chair",
-      "notes": "A chair"
-    },
-    {
-      "id": "divano",
-      "category": "Home & Household",
-      "italian": "Divano",
-      "english": "Sofa",
-      "notes": "A sofa or couch"
-    },
-    {
-      "id": "poltrona",
-      "category": "Home & Household",
-      "italian": "Poltrona",
-      "english": "Armchair",
-      "notes": "A comfortable chair"
-    },
-    {
-      "id": "panca",
-      "category": "Home & Household",
-      "italian": "Panca",
-      "english": "Bench",
-      "notes": "A bench"
-    },
-    {
-      "id": "tavolino",
-      "category": "Home & Household",
-      "italian": "Tavolino",
-      "english": "Coffee table",
-      "notes": "A small table"
-    },
-    {
-      "id": "armadio",
-      "category": "Home & Household",
-      "italian": "Armadio",
-      "english": "Wardrobe",
-      "notes": "A wardrobe or closet"
-    },
-    {
-      "id": "cassettiera",
-      "category": "Home & Household",
-      "italian": "Cassettiera",
-      "english": "Chest of drawers",
-      "notes": "A drawer unit"
-    },
-    {
-      "id": "comodino",
-      "category": "Home & Household",
-      "italian": "Comodino",
-      "english": "Bedside table",
-      "notes": "A bedside cabinet or table"
-    },
-    {
-      "id": "specchio",
-      "category": "Home & Household",
-      "italian": "Specchio",
-      "english": "Mirror",
-      "notes": "A mirror"
-    },
-    {
-      "id": "lampada",
-      "category": "Home & Household",
-      "italian": "Lampada",
-      "english": "Lamp",
-      "notes": "A table or floor lamp"
-    },
-    {
-      "id": "mensola",
-      "category": "Home & Household",
-      "italian": "Mensola",
-      "english": "Shelf",
-      "notes": "A wall shelf"
-    },
-    {
-      "id": "scaffale",
-      "category": "Home & Household",
-      "italian": "Scaffale",
-      "english": "Shelving unit",
-      "notes": "Useful for storage"
-    },
-    {
-      "id": "libreria",
-      "category": "Home & Household",
-      "italian": "Libreria",
-      "english": "Bookcase",
-      "notes": "A bookshelf or bookcase"
-    },
-    {
-      "id": "mobile",
-      "category": "Home & Household",
-      "italian": "Mobile",
-      "english": "Piece of furniture",
-      "notes": "General word for furniture item"
-    },
-    {
-      "id": "scrivania",
-      "category": "Home & Household",
-      "italian": "Scrivania",
-      "english": "Desk",
-      "notes": "A writing or computer desk"
-    },
-    {
-      "id": "appendiabiti",
-      "category": "Home & Household",
-      "italian": "Appendiabiti",
-      "english": "Coat rack",
-      "notes": "For hanging coats"
-    },
-    {
-      "id": "mobile_tv",
-      "category": "Home & Household",
-      "italian": "Mobile TV",
-      "english": "TV stand",
-      "notes": "Furniture for a television"
-    },
-    {
-      "id": "credenza",
-      "category": "Home & Household",
-      "italian": "Credenza",
-      "english": "Sideboard",
-      "notes": "Dining room storage furniture"
-    },
-    {
-      "id": "ingresso",
-      "category": "Home & Household",
-      "italian": "Ingresso",
-      "english": "Entrance hall",
-      "notes": "The entrance area of a house"
-    },
-    {
-      "id": "corridoio",
-      "category": "Home & Household",
-      "italian": "Corridoio",
-      "english": "Hallway",
-      "notes": "A corridor connecting rooms"
-    },
-    {
-      "id": "frigorifero",
-      "category": "Home & Household",
-      "italian": "Frigorifero",
-      "english": "Fridge",
-      "notes": "A refrigerator"
-    },
-    {
-      "id": "congelatore",
-      "category": "Home & Household",
-      "italian": "Congelatore",
-      "english": "Freezer",
-      "notes": "A freezer"
-    },
-    {
-      "id": "macchina_del_caffe",
-      "category": "Home & Household",
-      "italian": "Macchina del caffè",
-      "english": "Coffee machine",
-      "notes": "Very common in Italian homes"
-    },
-    {
-      "id": "bollitore",
-      "category": "Home & Household",
-      "italian": "Bollitore",
-      "english": "Kettle",
-      "notes": "Useful for tea and coffee"
-    },
-    {
-      "id": "microonde",
-      "category": "Home & Household",
-      "italian": "Microonde",
-      "english": "Microwave",
-      "notes": "A microwave oven"
-    },
-    {
-      "id": "tostapane",
-      "category": "Home & Household",
-      "italian": "Tostapane",
-      "english": "Toaster",
-      "notes": "Toasts bread"
-    },
-    {
-      "id": "forno",
-      "category": "Home & Household",
-      "italian": "Forno",
-      "english": "Oven",
-      "notes": "A kitchen oven"
-    },
-    {
-      "id": "piano_cottura",
-      "category": "Home & Household",
-      "italian": "Piano cottura",
-      "english": "Hob",
-      "notes": "The cooking surface"
-    },
-    {
-      "id": "lavastoviglie",
-      "category": "Home & Household",
-      "italian": "Lavastoviglie",
-      "english": "Dishwasher",
-      "notes": "Kitchen appliance"
-    },
-    {
-      "id": "lavello",
-      "category": "Home & Household",
-      "italian": "Lavello",
-      "english": "Sink",
-      "notes": "Kitchen sink"
-    },
-    {
-      "id": "rubinetto",
-      "category": "Home & Household",
-      "italian": "Rubinetto",
-      "english": "Tap",
-      "notes": "Kitchen tap"
-    },
-    {
-      "id": "padella",
-      "category": "Home & Household",
-      "italian": "Padella",
-      "english": "Frying pan",
-      "notes": "Useful for cooking eggs"
-    },
-    {
-      "id": "pentola",
-      "category": "Home & Household",
-      "italian": "Pentola",
-      "english": "Pot",
-      "notes": "Used for boiling and cooking"
-    },
-    {
-      "id": "coltello",
-      "category": "Home & Household",
-      "italian": "Coltello",
-      "english": "Knife",
-      "notes": "Essential kitchen tool"
-    },
-    {
-      "id": "forchetta",
-      "category": "Home & Household",
-      "italian": "Forchetta",
-      "english": "Fork",
-      "notes": "Common utensil"
-    },
-    {
-      "id": "cucchiaio",
-      "category": "Home & Household",
-      "italian": "Cucchiaio",
-      "english": "Spoon",
-      "notes": "Common utensil"
-    },
-    {
-      "id": "piatto",
-      "category": "Home & Household",
-      "italian": "Piatto",
-      "english": "Plate",
-      "notes": "Used for serving food"
-    },
-    {
-      "id": "bicchiere",
-      "category": "Home & Household",
-      "italian": "Bicchiere",
-      "english": "Glass",
-      "notes": "For drinks"
-    },
-    {
-      "id": "coperchio",
-      "category": "Home & Household",
-      "italian": "Coperchio",
-      "english": "Lid",
-      "notes": "Fits on a pan or pot"
-    },
-    {
-      "id": "tagliere",
-      "category": "Home & Household",
-      "italian": "Tagliere",
-      "english": "Chopping board",
-      "notes": "Used when preparing food"
-    },
-    {
-      "id": "dispensa",
-      "category": "Home & Household",
-      "italian": "Dispensa",
-      "english": "Pantry",
-      "notes": "Room or cupboard for food storage"
-    },
-    {
-      "id": "lavanderia",
-      "category": "Home & Household",
-      "italian": "Lavanderia",
-      "english": "Utility room",
-      "notes": "Laundry or utility room"
-    },
-    {
-      "id": "cantina",
-      "category": "Home & Household",
-      "italian": "Cantina",
-      "english": "Cellar",
-      "notes": "Basement storage area"
-    },
-    {
-      "id": "soffitta",
-      "category": "Home & Household",
-      "italian": "Soffitta",
-      "english": "Attic",
-      "notes": "Storage area beneath the roof"
-    },
-    {
-      "id": "garage",
-      "category": "Home & Household",
-      "italian": "Garage",
-      "english": "Garage",
-      "notes": "Covered area for a vehicle"
-    },
-    {
-      "id": "studio",
-      "category": "Home & Household",
-      "italian": "Studio",
-      "english": "Study",
-      "notes": "Home office or study"
-    },
-    {
-      "id": "ufficio_domestico",
-      "category": "Home & Household",
-      "italian": "Ufficio domestico",
-      "english": "Home office",
-      "notes": "Modern work-from-home room"
-    },
-    {
-      "id": "capanno_da_giardino",
-      "category": "Home & Household",
-      "italian": "Capanno da giardino",
-      "english": "Garden shed",
-      "notes": "Useful for DIY and gardening vocabulary"
-    },
-    {
-      "id": "giardino_din",
-      "category": "Home & Household",
-      "italian": "Giardino",
-      "english": "Garden",
-      "notes": "Outdoor garden area"
     },
     {
       "id": "uso_il_computer",
@@ -16959,6 +17190,419 @@
       "italian": "Miliardesimo",
       "english": "One billionth",
       "notes": "1,000,000,000th"
+    },
+    {
+      "id": "coniglio",
+      "category": "Pets & Animals",
+      "italian": "Coniglio",
+      "english": "Rabbit",
+      "notes": "A popular pet; also a farm animal"
+    },
+    {
+      "id": "criceto",
+      "category": "Pets & Animals",
+      "italian": "Criceto",
+      "english": "Hamster",
+      "notes": "A common first pet for children"
+    },
+    {
+      "id": "pesce_rosso",
+      "category": "Pets & Animals",
+      "italian": "Pesce rosso",
+      "english": "Goldfish",
+      "notes": "Literally 'red fish'; a pet, unlike pesce (fish as food)"
+    },
+    {
+      "id": "pappagallo",
+      "category": "Pets & Animals",
+      "italian": "Pappagallo",
+      "english": "Parrot",
+      "notes": "Kept for its ability to mimic speech"
+    },
+    {
+      "id": "canarino",
+      "category": "Pets & Animals",
+      "italian": "Canarino",
+      "english": "Budgerigar / canary",
+      "notes": "A common caged bird"
+    },
+    {
+      "id": "tartaruga",
+      "category": "Pets & Animals",
+      "italian": "Tartaruga",
+      "english": "Tortoise / turtle",
+      "notes": "Tartaruga d'acqua = water turtle"
+    },
+    {
+      "id": "lucertola",
+      "category": "Pets & Animals",
+      "italian": "Lucertola",
+      "english": "Lizard",
+      "notes": "A common pet reptile"
+    },
+    {
+      "id": "serpente",
+      "category": "Pets & Animals",
+      "italian": "Serpente",
+      "english": "Snake",
+      "notes": "Kept by some reptile enthusiasts"
+    },
+    {
+      "id": "ragno",
+      "category": "Pets & Animals",
+      "italian": "Ragno",
+      "english": "Spider",
+      "notes": "Some people keep tarantulas as pets"
+    },
+    {
+      "id": "topo",
+      "category": "Pets & Animals",
+      "italian": "Topo",
+      "english": "Mouse / rat",
+      "notes": "Topo = mouse; ratto = rat"
+    },
+    {
+      "id": "uccello",
+      "category": "Pets & Animals",
+      "italian": "Uccello",
+      "english": "Bird",
+      "notes": "General word for a bird"
+    },
+    {
+      "id": "mucca",
+      "category": "Pets & Animals",
+      "italian": "Mucca",
+      "english": "Cow",
+      "notes": "Manzo is beef (the meat)"
+    },
+    {
+      "id": "pecora",
+      "category": "Pets & Animals",
+      "italian": "Pecora",
+      "english": "Sheep",
+      "notes": "Pecora lattea = dairy sheep"
+    },
+    {
+      "id": "agnello",
+      "category": "Pets & Animals",
+      "italian": "Agnello",
+      "english": "Lamb",
+      "notes": "Also the name of the spring meat"
+    },
+    {
+      "id": "cavallo",
+      "category": "Pets & Animals",
+      "italian": "Cavallo",
+      "english": "Horse",
+      "notes": "Used for riding and sport"
+    },
+    {
+      "id": "asino",
+      "category": "Pets & Animals",
+      "italian": "Asino",
+      "english": "Donkey",
+      "notes": "Also heard in the exclamation 'Che casino!'"
+    },
+    {
+      "id": "capra",
+      "category": "Pets & Animals",
+      "italian": "Capra",
+      "english": "Goat",
+      "notes": "Kept for milk on small farms"
+    },
+    {
+      "id": "gallo",
+      "category": "Pets & Animals",
+      "italian": "Gallo",
+      "english": "Rooster",
+      "notes": "Famous for crowing at dawn"
+    },
+    {
+      "id": "gallina",
+      "category": "Pets & Animals",
+      "italian": "Gallina",
+      "english": "Hen",
+      "notes": "Gallina delle uova = laying hen"
+    },
+    {
+      "id": "anatra",
+      "category": "Pets & Animals",
+      "italian": "Anatra",
+      "english": "Duck",
+      "notes": "Anatra selvatica = wild duck"
+    },
+    {
+      "id": "oca",
+      "category": "Pets & Animals",
+      "italian": "Oca",
+      "english": "Goose",
+      "notes": "OCA = also the acronym for the European Commission"
+    },
+    {
+      "id": "tacchino",
+      "category": "Pets & Animals",
+      "italian": "Tacchino",
+      "english": "Turkey",
+      "notes": "A traditional Christmas bird"
+    },
+    {
+      "id": "farfalla",
+      "category": "Pets & Animals",
+      "italian": "Farfalla",
+      "english": "Butterfly",
+      "notes": "A garden favourite"
+    },
+    {
+      "id": "coccinella",
+      "category": "Pets & Animals",
+      "italian": "Coccinella",
+      "english": "Ladybird / ladybug",
+      "notes": "A lucky charm in Italian gardens"
+    },
+    {
+      "id": "ape",
+      "category": "Pets & Animals",
+      "italian": "Ape",
+      "english": "Bee",
+      "notes": "Ape regina = queen bee"
+    },
+    {
+      "id": "formica",
+      "category": "Pets & Animals",
+      "italian": "Formica",
+      "english": "Ant",
+      "notes": "Formica formicante = a teetotaler (lit. 'formica-free')"
+    },
+    {
+      "id": "zanzara",
+      "category": "Pets & Animals",
+      "italian": "Zanzara",
+      "english": "Mosquito",
+      "notes": "A common summer nuisance"
+    },
+    {
+      "id": "mosca",
+      "category": "Pets & Animals",
+      "italian": "Mosca",
+      "english": "Fly",
+      "notes": "Mosca domestica = housefly"
+    },
+    {
+      "id": "cavalletta",
+      "category": "Pets & Animals",
+      "italian": "Cavalletta",
+      "english": "Grasshopper",
+      "notes": "Cavalletta = grasshopper; locusta = locust"
+    },
+    {
+      "id": "libellula",
+      "category": "Pets & Animals",
+      "italian": "Libellula",
+      "english": "Dragonfly",
+      "notes": "Found near ponds"
+    },
+    {
+      "id": "lumaca",
+      "category": "Pets & Animals",
+      "italian": "Lumaca",
+      "english": "Snail",
+      "notes": "Garden snail; chiocciola is the edible variety"
+    },
+    {
+      "id": "rospo",
+      "category": "Pets & Animals",
+      "italian": "Rospo",
+      "english": "Toad",
+      "notes": "Rospo = toad; rana = frog"
+    },
+    {
+      "id": "rana",
+      "category": "Pets & Animals",
+      "italian": "Rana",
+      "english": "Frog",
+      "notes": "Rane = frogs, a delicacy in some regions"
+    },
+    {
+      "id": "volpe",
+      "category": "Pets & Animals",
+      "italian": "Volpe",
+      "english": "Fox",
+      "notes": "Found in the Italian countryside"
+    },
+    {
+      "id": "lupo",
+      "category": "Pets & Animals",
+      "italian": "Lupo",
+      "english": "Wolf",
+      "notes": "Famous from the idiom 'in bocca al lupo!'"
+    },
+    {
+      "id": "orso",
+      "category": "Pets & Animals",
+      "italian": "Orso",
+      "english": "Bear",
+      "notes": "Orso bruno = brown bear, found in the Alps"
+    },
+    {
+      "id": "cervo",
+      "category": "Pets & Animals",
+      "italian": "Cervo",
+      "english": "Deer",
+      "notes": "Cervo = deer; daino = fallow deer"
+    },
+    {
+      "id": "scoiattolo",
+      "category": "Pets & Animals",
+      "italian": "Scoiattolo",
+      "english": "Squirrel",
+      "notes": "Common in parks and woods"
+    },
+    {
+      "id": "riccio",
+      "category": "Pets & Animals",
+      "italian": "Riccio",
+      "english": "Hedgehog",
+      "notes": "Riccio = hedgehog; also slang for a prickly person"
+    },
+    {
+      "id": "passero",
+      "category": "Pets & Animals",
+      "italian": "Passero",
+      "english": "Sparrow",
+      "notes": "A familiar bird of towns and villages"
+    },
+    {
+      "id": "merlo",
+      "category": "Pets & Animals",
+      "italian": "Merlo",
+      "english": "Blackbird",
+      "notes": "A favourite of birdsong at Easter"
+    },
+    {
+      "id": "rondine",
+      "category": "Pets & Animals",
+      "italian": "Rondine",
+      "english": "Swallow",
+      "notes": "Migratory; nests under eaves"
+    },
+    {
+      "id": "piccione",
+      "category": "Pets & Animals",
+      "italian": "Piccione",
+      "english": "Pigeon",
+      "notes": "A familiar sight in Italian squares"
+    },
+    {
+      "id": "cornacchia",
+      "category": "Pets & Animals",
+      "italian": "Cornacchia",
+      "english": "Crow / magpie",
+      "notes": "Cornacchia nera = magpie"
+    },
+    {
+      "id": "gufo",
+      "category": "Pets & Animals",
+      "italian": "Gufo",
+      "english": "Owl",
+      "notes": "Gufo = owl; civetta = little owl"
+    },
+    {
+      "id": "aquila",
+      "category": "Pets & Animals",
+      "italian": "Aquila",
+      "english": "Eagle",
+      "notes": "An emblem of Italy (aquila romana)"
+    },
+    {
+      "id": "colomba",
+      "category": "Pets & Animals",
+      "italian": "Colomba",
+      "english": "Dove",
+      "notes": "Colomba di Pasqua = the traditional Easter cake"
+    },
+    {
+      "id": "delfino",
+      "category": "Pets & Animals",
+      "italian": "Delfino",
+      "english": "Dolphin",
+      "notes": "Delfino = dolphin; also a place name"
+    },
+    {
+      "id": "balena",
+      "category": "Pets & Animals",
+      "italian": "Balena",
+      "english": "Whale",
+      "notes": "Balena = whale; capodoglio = sperm whale"
+    },
+    {
+      "id": "squalo",
+      "category": "Pets & Animals",
+      "italian": "Squalo",
+      "english": "Shark",
+      "notes": "Squalo balena = whale shark"
+    },
+    {
+      "id": "medusa",
+      "category": "Pets & Animals",
+      "italian": "Medusa",
+      "english": "Jellyfish",
+      "notes": "Medusa also refers to the snakes in hair (Medusa)"
+    },
+    {
+      "id": "granchio",
+      "category": "Pets & Animals",
+      "italian": "Granchio",
+      "english": "Crab",
+      "notes": "Granchio di mare = sea crab"
+    },
+    {
+      "id": "polpo",
+      "category": "Pets & Animals",
+      "italian": "Polpo",
+      "english": "Octopus",
+      "notes": "Polpo alla luciana = a classic Venetian dish"
+    },
+    {
+      "id": "seppia",
+      "category": "Pets & Animals",
+      "italian": "Seppia",
+      "english": "Cuttlefish",
+      "notes": "Inchiostro di seppia = cuttlefish ink pasta"
+    },
+    {
+      "id": "aragosta",
+      "category": "Pets & Animals",
+      "italian": "Aragosta",
+      "english": "Lobster",
+      "notes": "Aragosta = lobster; astice = crayfish"
+    },
+    {
+      "id": "ho_un_cane",
+      "category": "Pets & Animals",
+      "italian": "Ho un cane",
+      "english": "I have a dog",
+      "notes": "Talking about pets"
+    },
+    {
+      "id": "ho_un_gatto",
+      "category": "Pets & Animals",
+      "italian": "Ho un gatto",
+      "english": "I have a cat",
+      "notes": "Useful for talking about pets"
+    },
+    {
+      "id": "ho_un_gatto_domestico",
+      "category": "Pets & Animals",
+      "italian": "Ho un gatto domestico",
+      "english": "I have a pet cat",
+      "notes": "Useful for pet owners"
+    },
+    {
+      "id": "abbiamo_un_gatto",
+      "category": "Pets & Animals",
+      "italian": "Abbiamo un gatto",
+      "english": "We have a cat",
+      "notes": "Especially relevant if talking about pets"
     }
   ]
 }
