@@ -6505,6 +6505,181 @@
       "notes": "The foot"
     },
     {
+      "id": "sopracciglio",
+      "category": "Health & Body",
+      "italian": "sopracciglio",
+      "english": "eyebrow",
+      "notes": "The eyebrow"
+    },
+    {
+      "id": "ciglia",
+      "category": "Health & Body",
+      "italian": "ciglia",
+      "english": "eyelashes",
+      "notes": "The eyelashes (plural in Italian)"
+    },
+    {
+      "id": "guancia",
+      "category": "Health & Body",
+      "italian": "guancia",
+      "english": "cheek",
+      "notes": "The cheek"
+    },
+    {
+      "id": "labbro",
+      "category": "Health & Body",
+      "italian": "labbro",
+      "english": "lip",
+      "notes": "The lip"
+    },
+    {
+      "id": "mascella",
+      "category": "Health & Body",
+      "italian": "mascella",
+      "english": "jaw",
+      "notes": "The jaw"
+    },
+    {
+      "id": "mento",
+      "category": "Health & Body",
+      "italian": "mento",
+      "english": "chin",
+      "notes": "The chin"
+    },
+    {
+      "id": "nuca",
+      "category": "Health & Body",
+      "italian": "nuca",
+      "english": "nape of the neck",
+      "notes": "The back of the neck"
+    },
+    {
+      "id": "polso",
+      "category": "Health & Body",
+      "italian": "polso",
+      "english": "wrist",
+      "notes": "The wrist"
+    },
+    {
+      "id": "pollice",
+      "category": "Health & Body",
+      "italian": "pollice",
+      "english": "thumb",
+      "notes": "The thumb"
+    },
+    {
+      "id": "unghia",
+      "category": "Health & Body",
+      "italian": "unghia",
+      "english": "fingernail",
+      "notes": "The fingernail"
+    },
+    {
+      "id": "ascella",
+      "category": "Health & Body",
+      "italian": "ascella",
+      "english": "armpit",
+      "notes": "The armpit"
+    },
+    {
+      "id": "anca",
+      "category": "Health & Body",
+      "italian": "anca",
+      "english": "hip",
+      "notes": "The hip"
+    },
+    {
+      "id": "coscia",
+      "category": "Health & Body",
+      "italian": "coscia",
+      "english": "thigh",
+      "notes": "The thigh"
+    },
+    {
+      "id": "glutei",
+      "category": "Health & Body",
+      "italian": "glutei",
+      "english": "buttocks",
+      "notes": "The buttocks (plural in Italian)"
+    },
+    {
+      "id": "caviglia",
+      "category": "Health & Body",
+      "italian": "caviglia",
+      "english": "ankle",
+      "notes": "The ankle"
+    },
+    {
+      "id": "tallone",
+      "category": "Health & Body",
+      "italian": "tallone",
+      "english": "heel",
+      "notes": "The heel"
+    },
+    {
+      "id": "pancia",
+      "category": "Health & Body",
+      "italian": "pancia",
+      "english": "belly, tummy",
+      "notes": "The belly (informal)"
+    },
+    {
+      "id": "addome",
+      "category": "Health & Body",
+      "italian": "addome",
+      "english": "abdomen",
+      "notes": "The abdomen (more formal/medical)"
+    },
+    {
+      "id": "cuore",
+      "category": "Health & Body",
+      "italian": "cuore",
+      "english": "heart",
+      "notes": "The heart"
+    },
+    {
+      "id": "polmone",
+      "category": "Health & Body",
+      "italian": "polmone",
+      "english": "lung",
+      "notes": "The lung"
+    },
+    {
+      "id": "reni",
+      "category": "Health & Body",
+      "italian": "reni",
+      "english": "kidneys",
+      "notes": "The kidneys (plural in Italian)"
+    },
+    {
+      "id": "fegato",
+      "category": "Health & Body",
+      "italian": "fegato",
+      "english": "liver",
+      "notes": "The liver"
+    },
+    {
+      "id": "stomaco",
+      "category": "Health & Body",
+      "italian": "stomaco",
+      "english": "stomach",
+      "notes": "The stomach"
+    },
+    {
+      "id": "costole",
+      "category": "Health & Body",
+      "italian": "costole",
+      "english": "ribs",
+      "notes": "The ribs (plural in Italian)"
+    },
+    {
+      "id": "spina_dorsale",
+      "category": "Health & Body",
+      "italian": "spina dorsale",
+      "english": "spine",
+      "notes": "The spine"
+    },
+    {
       "id": "dove_la_farmacia",
       "category": "Health & Body",
       "italian": "Dov'è la farmacia più vicina?",
