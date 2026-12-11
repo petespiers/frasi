@@ -8420,7 +8420,81 @@
       "category": "Verbs",
       "italian": "Andare",
       "english": "To go",
-      "notes": "Common travel verb"
+      "notes": "Common travel verb",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "vado",
+            "tu": "vai",
+            "lui": "va",
+            "noi": "andiamo",
+            "voi": "andate",
+            "loro": "vanno"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "sono andato/a",
+            "tu": "sei andato/a",
+            "lui": "è andato/a",
+            "noi": "siamo andati",
+            "voi": "siete andati",
+            "loro": "sono andati"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "andavo",
+            "tu": "andavi",
+            "lui": "andava",
+            "noi": "andavamo",
+            "voi": "andavate",
+            "loro": "andavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "andrò",
+            "tu": "andrai",
+            "lui": "andrà",
+            "noi": "andremo",
+            "voi": "andrete",
+            "loro": "andranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "andrei",
+            "tu": "andresti",
+            "lui": "andrebbe",
+            "noi": "andremmo",
+            "voi": "andreste",
+            "loro": "andrebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto andando",
+            "tu": "stai andando",
+            "lui": "sta andando",
+            "noi": "stiamo andando",
+            "voi": "state andando",
+            "loro": "stanno andando"
+          }
+        }
+      }
     },
     {
       "id": "aprire",
@@ -8462,14 +8536,162 @@
       "category": "Verbs",
       "italian": "Avere",
       "english": "To have",
-      "notes": "Essential verb"
+      "notes": "Essential verb",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "ho",
+            "tu": "hai",
+            "lui": "ha",
+            "noi": "abbiamo",
+            "voi": "avete",
+            "loro": "hanno"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho avuto",
+            "tu": "hai avuto",
+            "lui": "ha avuto",
+            "noi": "abbiamo avuto",
+            "voi": "avete avuto",
+            "loro": "hanno avuto"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "avevo",
+            "tu": "avevi",
+            "lui": "aveva",
+            "noi": "avevamo",
+            "voi": "avevate",
+            "loro": "avevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "avrò",
+            "tu": "avrai",
+            "lui": "avrà",
+            "noi": "avremo",
+            "voi": "avrete",
+            "loro": "avranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "avrei",
+            "tu": "avresti",
+            "lui": "avrebbe",
+            "noi": "avremmo",
+            "voi": "avreste",
+            "loro": "avrebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto avendo",
+            "tu": "stai avendo",
+            "lui": "sta avendo",
+            "noi": "stiamo avendo",
+            "voi": "state avendo",
+            "loro": "stanno avendo"
+          }
+        }
+      }
     },
     {
       "id": "bere",
       "category": "Verbs",
       "italian": "Bere",
       "english": "To drink",
-      "notes": "Useful in cafés and restaurants"
+      "notes": "Useful in cafés and restaurants",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "bevo",
+            "tu": "bevi",
+            "lui": "beve",
+            "noi": "beviamo",
+            "voi": "bevete",
+            "loro": "bevono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho bevuto",
+            "tu": "hai bevuto",
+            "lui": "ha bevuto",
+            "noi": "abbiamo bevuto",
+            "voi": "avete bevuto",
+            "loro": "hanno bevuto"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "bevevo",
+            "tu": "bevevi",
+            "lui": "beveva",
+            "noi": "bevevamo",
+            "voi": "bevevate",
+            "loro": "bevevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "berrò",
+            "tu": "berrai",
+            "lui": "berrà",
+            "noi": "berremo",
+            "voi": "berrete",
+            "loro": "berranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "berrei",
+            "tu": "berresti",
+            "lui": "berrebbe",
+            "noi": "berremmo",
+            "voi": "berreste",
+            "loro": "berrebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto bevendo",
+            "tu": "stai bevendo",
+            "lui": "sta bevendo",
+            "noi": "stiamo bevendo",
+            "voi": "state bevendo",
+            "loro": "stanno bevendo"
+          }
+        }
+      }
     },
     {
       "id": "camminare",
@@ -8483,7 +8705,81 @@
       "category": "Verbs",
       "italian": "Capire",
       "english": "To understand",
-      "notes": "Very common"
+      "notes": "Very common",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "capisco",
+            "tu": "capisci",
+            "lui": "capisce",
+            "noi": "capiamo",
+            "voi": "capite",
+            "loro": "capiscono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho capito",
+            "tu": "hai capito",
+            "lui": "ha capito",
+            "noi": "abbiamo capito",
+            "voi": "avete capito",
+            "loro": "hanno capito"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "capivo",
+            "tu": "capivi",
+            "lui": "capiva",
+            "noi": "capivamo",
+            "voi": "capivate",
+            "loro": "capivano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "capirò",
+            "tu": "capirai",
+            "lui": "capirà",
+            "noi": "capiremo",
+            "voi": "capirete",
+            "loro": "capiranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "capirei",
+            "tu": "capiresti",
+            "lui": "capirebbe",
+            "noi": "capiremmo",
+            "voi": "capireste",
+            "loro": "capirebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto capendo",
+            "tu": "stai capendo",
+            "lui": "sta capendo",
+            "noi": "stiamo capendo",
+            "voi": "state capendo",
+            "loro": "stanno capendo"
+          }
+        }
+      }
     },
     {
       "id": "cercare",
@@ -8595,7 +8891,81 @@
       "category": "Verbs",
       "italian": "Dormire",
       "english": "To sleep",
-      "notes": ""
+      "notes": "",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "dormo",
+            "tu": "dormi",
+            "lui": "dorme",
+            "noi": "dormiamo",
+            "voi": "dormite",
+            "loro": "dormono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho dormito",
+            "tu": "hai dormito",
+            "lui": "ha dormito",
+            "noi": "abbiamo dormito",
+            "voi": "avete dormito",
+            "loro": "hanno dormito"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "dormivo",
+            "tu": "dormivi",
+            "lui": "dormiva",
+            "noi": "dormivamo",
+            "voi": "dormivate",
+            "loro": "dormivano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "dormirò",
+            "tu": "dormirai",
+            "lui": "dormirà",
+            "noi": "dormiremo",
+            "voi": "dormirete",
+            "loro": "dormiranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "dormirei",
+            "tu": "dormiresti",
+            "lui": "dormirebbe",
+            "noi": "dormiremmo",
+            "voi": "dormireste",
+            "loro": "dormirebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto dormendo",
+            "tu": "stai dormendo",
+            "lui": "sta dormendo",
+            "noi": "stiamo dormendo",
+            "voi": "state dormendo",
+            "loro": "stanno dormendo"
+          }
+        }
+      }
     },
     {
       "id": "dovere",
@@ -8616,14 +8986,162 @@
       "category": "Verbs",
       "italian": "Essere",
       "english": "To be",
-      "notes": "Essential verb"
+      "notes": "Essential verb",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "sono",
+            "tu": "sei",
+            "lui": "è",
+            "noi": "siamo",
+            "voi": "siete",
+            "loro": "sono"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "sono stato",
+            "tu": "sei stato",
+            "lui": "è stato",
+            "noi": "siamo stati",
+            "voi": "siete stati",
+            "loro": "sono stati"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "ero",
+            "tu": "eri",
+            "lui": "era",
+            "noi": "eravamo",
+            "voi": "eravate",
+            "loro": "erano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "sarò",
+            "tu": "sarai",
+            "lui": "sarà",
+            "noi": "saremo",
+            "voi": "sarete",
+            "loro": "saranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "sarebbe",
+            "tu": "saresti",
+            "lui": "sarebbe",
+            "noi": "saremmo",
+            "voi": "sareste",
+            "loro": "sarebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto essendo",
+            "tu": "stai essendo",
+            "lui": "sta essendo",
+            "noi": "stiamo essendo",
+            "voi": "state essendo",
+            "loro": "stanno essendo"
+          }
+        }
+      }
     },
     {
       "id": "fare",
       "category": "Verbs",
       "italian": "Fare",
       "english": "To do / to make",
-      "notes": "Extremely common"
+      "notes": "Extremely common",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "faccio",
+            "tu": "fai",
+            "lui": "fa",
+            "noi": "facciamo",
+            "voi": "fate",
+            "loro": "fanno"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho fatto",
+            "tu": "hai fatto",
+            "lui": "ha fatto",
+            "noi": "abbiamo fatto",
+            "voi": "avete fatto",
+            "loro": "hanno fatto"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "facevo",
+            "tu": "facevi",
+            "lui": "faceva",
+            "noi": "facevamo",
+            "voi": "facevate",
+            "loro": "facevano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "farò",
+            "tu": "farai",
+            "lui": "farà",
+            "noi": "faremo",
+            "voi": "farete",
+            "loro": "faranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "farei",
+            "tu": "faresti",
+            "lui": "farebbe",
+            "noi": "faremmo",
+            "voi": "fareste",
+            "loro": "farebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto facendo",
+            "tu": "stai facendo",
+            "lui": "sta facendo",
+            "noi": "stiamo facendo",
+            "voi": "state facendo",
+            "loro": "stanno facendo"
+          }
+        }
+      }
     },
     {
       "id": "finire",
@@ -8693,7 +9211,81 @@
       "category": "Verbs",
       "italian": "Mangiare",
       "english": "To eat",
-      "notes": "Useful in restaurants"
+      "notes": "Useful in restaurants",
+      "conjugations": {
+        "presente": {
+          "label": "Presente",
+          "en": "Present",
+          "forms": {
+            "io": "mangio",
+            "tu": "mangi",
+            "lui": "mangia",
+            "noi": "mangiamo",
+            "voi": "mangiate",
+            "loro": "mangiano"
+          }
+        },
+        "passato_prossimo": {
+          "label": "Passato prossimo",
+          "en": "Present perfect",
+          "forms": {
+            "io": "ho mangiato",
+            "tu": "hai mangiato",
+            "lui": "ha mangiato",
+            "noi": "abbiamo mangiato",
+            "voi": "avete mangiato",
+            "loro": "hanno mangiato"
+          }
+        },
+        "imperfetto": {
+          "label": "Imperfetto",
+          "en": "Imperfect",
+          "forms": {
+            "io": "mangiavo",
+            "tu": "mangiavi",
+            "lui": "mangiava",
+            "noi": "mangiavamo",
+            "voi": "mangiavate",
+            "loro": "mangiavano"
+          }
+        },
+        "futuro_semplice": {
+          "label": "Futuro semplice",
+          "en": "Future",
+          "forms": {
+            "io": "mangerò",
+            "tu": "mangerai",
+            "lui": "mangerà",
+            "noi": "mangeremo",
+            "voi": "mangerete",
+            "loro": "mangeranno"
+          }
+        },
+        "condizionale_semplice": {
+          "label": "Condizionale semplice",
+          "en": "Conditional",
+          "forms": {
+            "io": "mangerei",
+            "tu": "mangeresti",
+            "lui": "mangerebbe",
+            "noi": "mangeremmo",
+            "voi": "mangereste",
+            "loro": "mangerebbero"
+          }
+        },
+        "presente_continuo": {
+          "label": "Presente continuo",
+          "en": "Present continuous",
+          "forms": {
+            "io": "sto mangiando",
+            "tu": "stai mangiando",
+            "lui": "sta mangiando",
+            "noi": "stiamo mangiando",
+            "voi": "state mangiando",
+            "loro": "stanno mangiando"
+          }
+        }
+      }
     },
     {
       "id": "mettere",

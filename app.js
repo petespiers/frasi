@@ -37,7 +37,8 @@
     btnReveal: $('btnReveal'), btnPrev: $('btnPrev'), btnNext: $('btnNext'),
     btnFav: $('btnFav'), btnFavFilter: $('btnFavFilter'), btnShuffle: $('btnShuffle'),
     btnView: $('btnView'), btnSearch: $('btnSearch'),
-    btnSpeakIt: $('btnSpeakIt'), btnSpeakEn: $('btnSpeakEn'),
+    btnSpeakIt: $('btnSpeakIt'),
+    btnTenses: $('btnTenses'), conj: $('conjugations'),
     toast: $('toast'),
   };
 
@@ -88,10 +89,19 @@
         english:  String(p.english ?? ''),
         notes:    String(p.notes ?? ''),
         tags:     Array.isArray(p.tags) ? p.tags.map(String) : [],
+        conjugations: (p.conjugations && typeof p.conjugations === 'object') ? p.conjugations : null,
       }));
   }
 
   const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24);
+
+  // all conjugated forms of a verb, flattened to one string for the search haystack
+  const conjugationText = (p) => {
+    if (!p.conjugations) return '';
+    return Object.values(p.conjugations)
+      .map(t => Object.values(t.forms || {}).join(' '))
+      .join(' ');
+  };
 
   /* ---------- filtering ---------- */
   function categories() {
@@ -105,7 +115,7 @@
       if (state.favOnly && !state.favourites.has(p.id)) return false;
       if (state.category !== 'All' && p.category !== state.category) return false;
       if (q) {
-        const hay = `${p.italian} ${p.english} ${p.notes} ${p.tags.join(' ')}`.toLowerCase();
+        const hay = `${p.italian} ${p.english} ${p.notes} ${p.tags.join(' ')} ${conjugationText(p)}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -165,8 +175,9 @@
     el.notes.hidden = !p.notes;
 
     el.reveal.hidden = !state.revealed;
-    el.btnSpeakEn.hidden = !state.revealed;
     el.btnReveal.textContent = state.revealed ? 'Hide translation' : 'Show translation';
+
+    renderConjugations(p);
 
     const isFav = state.favourites.has(p.id);
     el.btnFav.textContent = isFav ? '★' : '☆';
@@ -174,6 +185,74 @@
 
     document.documentElement.lang = 'it';
     save(LS.pos, state.pos);
+  }
+
+  /* ---------- conjugations ---------- */
+  // id of the verb whose conjugation table is currently expanded.
+  // Whenever the card changes to a different phrase (arrows, swipe, shuffle,
+  // category switch, search, list-view tap...), the table is shut down and
+  // the button reset — including when the user navigates back to the same verb.
+  let tensesFor = null;
+  let lastCardId = null;
+  const PERSON_ORDER = ['io', 'tu', 'lui', 'noi', 'voi', 'loro'];
+
+  function renderConjugations(p) {
+    if (p.id !== lastCardId) {
+      tensesFor = null;      // left the previous card: collapse + reset button
+      lastCardId = p.id;
+    }
+    const has = !!(p.conjugations && Object.keys(p.conjugations).length);
+    el.btnTenses.hidden = !has;
+    const open = has && tensesFor === p.id;
+    el.btnTenses.textContent = open ? 'Hide tenses' : 'Show tenses';
+    el.btnTenses.setAttribute('aria-pressed', String(open));
+    el.conj.hidden = !open;
+    el.conj.textContent = '';
+    if (!open) return;
+
+    Object.entries(p.conjugations).forEach(([key, tense]) => {
+      const block = document.createElement('div');
+      block.className = 'conj-tense';
+
+      const head = document.createElement('div');
+      head.className = 'conj-head';
+      const name = document.createElement('span');
+      name.className = 'conj-name';
+      name.textContent = tense.label || key;
+      head.appendChild(name);
+      if (tense.en) {
+        const en = document.createElement('span');
+        en.className = 'conj-en';
+        en.textContent = tense.en;
+        head.appendChild(en);
+      }
+      const speakBtn = document.createElement('button');
+      speakBtn.className = 'conj-speak';
+      speakBtn.textContent = '🔊';
+      speakBtn.setAttribute('aria-label', `Speak ${tense.label || key}`);
+      speakBtn.addEventListener('click', () => {
+        speak(Object.values(tense.forms || {}).join(', '), 'it-IT');
+      });
+      head.appendChild(speakBtn);
+
+      const grid = document.createElement('div');
+      grid.className = 'conj-grid';
+      Object.keys(tense.forms || {})
+        .sort((a, b) => PERSON_ORDER.indexOf(a) - PERSON_ORDER.indexOf(b))
+        .forEach(pr => {
+          const pl = document.createElement('span');
+          pl.className = 'conj-person';
+          pl.textContent = pr;
+          const fm = document.createElement('span');
+          fm.className = 'conj-form';
+          fm.lang = 'it';
+          fm.textContent = tense.forms[pr];
+          grid.append(pl, fm);
+        });
+
+      block.append(head, grid);
+      el.conj.appendChild(block);
+    });
   }
 
   function renderList() {
@@ -264,14 +343,32 @@
     if (state.favOnly) rebuildView(); else renderCard();
   }
 
+  /* ---------- speech ---------- */
+  const warnedLangs = new Set();
+
   function speak(text, lang) {
     if (!text || !('speechSynthesis' in window)) return;
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang;
     u.rate = 0.9;
-    const voice = speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith(lang.slice(0, 2)));
-    if (voice) u.voice = voice;
+    // read the voice list fresh on every call: getVoices() is often empty
+    // until the engine loads voices asynchronously, and some environments
+    // never fire voiceschanged, so a boot-time cache can stay empty forever
+    const voices = speechSynthesis.getVoices();
+    const base = lang.split('-')[0].toLowerCase();
+    const voice = voices.find(v => v.lang.toLowerCase() === lang.toLowerCase())
+                 || voices.find(v => v.lang.toLowerCase().replace('_', '-').startsWith(base));
+    if (voice) {
+      u.voice = voice;
+    } else if (voices.length && !warnedLangs.has(base)) {
+      // voices are loaded but none match this language — genuinely missing,
+      // so the engine will fall back (usually to an English voice)
+      warnedLangs.add(base);
+      toast(`No ${base === 'it' ? 'Italian' : base} voice installed — speech will use the default voice.`);
+    }
+    // voices.length === 0 just means the engine hasn't loaded them yet;
+    // u.lang still guides routing, so speak without warning
     speechSynthesis.speak(u);
   }
 
@@ -289,7 +386,11 @@
   el.btnNext.addEventListener('click', () => go(1));
   el.btnFav.addEventListener('click', toggleFavourite);
   el.btnSpeakIt.addEventListener('click', () => speak(state.view[state.pos]?.italian, 'it-IT'));
-  el.btnSpeakEn.addEventListener('click', () => speak(state.view[state.pos]?.english, 'en-GB'));
+  el.btnTenses.addEventListener('click', () => {
+    const id = state.view[state.pos]?.id;
+    tensesFor = (tensesFor === id) ? null : id;
+    renderCard();
+  });
 
   el.btnFavFilter.addEventListener('click', () => {
     state.favOnly = !state.favOnly;
@@ -301,6 +402,7 @@
 
   el.btnView.addEventListener('click', () => {
     state.listView = !state.listView;
+    tensesFor = null;   // leaving the card counts as navigating away: reset the table
     render();
     el.stage.scrollTop = 0;
   });
