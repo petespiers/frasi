@@ -17192,6 +17192,244 @@
       "notes": "1,000,000,000th"
     },
     {
+      "id": "maiale",
+      "category": "Pets & Animals",
+      "italian": "Maiale",
+      "english": "Pig",
+      "notes": "A farm staple; Italian cold cuts come from it"
+    },
+    {
+      "id": "vitello",
+      "category": "Pets & Animals",
+      "italian": "Vitello",
+      "english": "Calf / veal",
+      "notes": "Also the name of the meat"
+    },
+    {
+      "id": "scimmia",
+      "category": "Pets & Animals",
+      "italian": "Scimmia",
+      "english": "Monkey",
+      "notes": "A favourite in children's stories and at the zoo"
+    },
+    {
+      "id": "leone",
+      "category": "Pets & Animals",
+      "italian": "Leone",
+      "english": "Lion",
+      "notes": "The king of the jungle"
+    },
+    {
+      "id": "tigre",
+      "category": "Pets & Animals",
+      "italian": "Tigre",
+      "english": "Tiger",
+      "notes": ""
+    },
+    {
+      "id": "elefante",
+      "category": "Pets & Animals",
+      "italian": "Elefante",
+      "english": "Elephant",
+      "notes": ""
+    },
+    {
+      "id": "giraffa",
+      "category": "Pets & Animals",
+      "italian": "Giraffa",
+      "english": "Giraffe",
+      "notes": ""
+    },
+    {
+      "id": "zebra",
+      "category": "Pets & Animals",
+      "italian": "Zebra",
+      "english": "Zebra",
+      "notes": ""
+    },
+    {
+      "id": "canguro",
+      "category": "Pets & Animals",
+      "italian": "Canguro",
+      "english": "Kangaroo",
+      "notes": ""
+    },
+    {
+      "id": "koala",
+      "category": "Pets & Animals",
+      "italian": "Koala",
+      "english": "Koala",
+      "notes": ""
+    },
+    {
+      "id": "panda",
+      "category": "Pets & Animals",
+      "italian": "Panda",
+      "english": "Panda",
+      "notes": ""
+    },
+    {
+      "id": "cammello",
+      "category": "Pets & Animals",
+      "italian": "Cammello",
+      "english": "Camel",
+      "notes": ""
+    },
+    {
+      "id": "gorilla",
+      "category": "Pets & Animals",
+      "italian": "Gorilla",
+      "english": "Gorilla",
+      "notes": ""
+    },
+    {
+      "id": "ippopotamo",
+      "category": "Pets & Animals",
+      "italian": "Ippopotamo",
+      "english": "Hippopotamus",
+      "notes": ""
+    },
+    {
+      "id": "coccodrillo",
+      "category": "Pets & Animals",
+      "italian": "Coccodrillo",
+      "english": "Crocodile",
+      "notes": "See also the idiom 'lacrime di coccodrillo'"
+    },
+    {
+      "id": "cigno",
+      "category": "Pets & Animals",
+      "italian": "Cigno",
+      "english": "Swan",
+      "notes": ""
+    },
+    {
+      "id": "pavone",
+      "category": "Pets & Animals",
+      "italian": "Pavone",
+      "english": "Peacock",
+      "notes": ""
+    },
+    {
+      "id": "fenicottero",
+      "category": "Pets & Animals",
+      "italian": "Fenicottero",
+      "english": "Flamingo",
+      "notes": ""
+    },
+    {
+      "id": "pinguino",
+      "category": "Pets & Animals",
+      "italian": "Pinguino",
+      "english": "Penguin",
+      "notes": ""
+    },
+    {
+      "id": "struzzo",
+      "category": "Pets & Animals",
+      "italian": "Struzzo",
+      "english": "Ostrich",
+      "notes": ""
+    },
+    {
+      "id": "gamberetto",
+      "category": "Pets & Animals",
+      "italian": "Gamberetto",
+      "english": "Shrimp / prawn",
+      "notes": ""
+    },
+    {
+      "id": "calamaro",
+      "category": "Pets & Animals",
+      "italian": "Calamaro",
+      "english": "Squid",
+      "notes": "Similar to seppia (cuttlefish)"
+    },
+    {
+      "id": "stella_marina",
+      "category": "Pets & Animals",
+      "italian": "Stella marina",
+      "english": "Starfish",
+      "notes": ""
+    },
+    {
+      "id": "cavalluccio_marino",
+      "category": "Pets & Animals",
+      "italian": "Cavalluccio marino",
+      "english": "Seahorse",
+      "notes": ""
+    },
+    {
+      "id": "fooca",
+      "category": "Pets & Animals",
+      "italian": "Fooca",
+      "english": "Seal",
+      "notes": ""
+    },
+    {
+      "id": "sardina",
+      "category": "Pets & Animals",
+      "italian": "Sardina",
+      "english": "Sardine",
+      "notes": "A Mediterranean favourite"
+    },
+    {
+      "id": "calabrone",
+      "category": "Pets & Animals",
+      "italian": "Calabrone",
+      "english": "Hornet",
+      "notes": "Bigger than a wasp (vespa)"
+    },
+    {
+      "id": "lucciola",
+      "category": "Pets & Animals",
+      "italian": "Lucciola",
+      "english": "Firefly",
+      "notes": "A summer garden favourite"
+    },
+    {
+      "id": "scarafaggio",
+      "category": "Pets & Animals",
+      "italian": "Scarafaggio",
+      "english": "Cockroach",
+      "notes": ""
+    },
+    {
+      "id": "bruco",
+      "category": "Pets & Animals",
+      "italian": "Bruco",
+      "english": "Caterpillar",
+      "notes": ""
+    },
+    {
+      "id": "tasso",
+      "category": "Pets & Animals",
+      "italian": "Tasso",
+      "english": "Badger",
+      "notes": "Found in the Italian countryside"
+    },
+    {
+      "id": "procione",
+      "category": "Pets & Animals",
+      "italian": "Procione",
+      "english": "Raccoon",
+      "notes": ""
+    },
+    {
+      "id": "lontra",
+      "category": "Pets & Animals",
+      "italian": "Lontra",
+      "english": "Otter",
+      "notes": ""
+    },
+    {
+      "id": "castoro",
+      "category": "Pets & Animals",
+      "italian": "Castoro",
+      "english": "Beaver",
+      "notes": ""
+    },
+    {
       "id": "coniglio",
       "category": "Pets & Animals",
       "italian": "Coniglio",
@@ -17603,6 +17841,125 @@
       "italian": "Abbiamo un gatto",
       "english": "We have a cat",
       "notes": "Especially relevant if talking about pets"
+    },
+    {
+      "id": "cane_migliore_amico",
+      "category": "Pets & Animals",
+      "italian": "Il cane è il migliore amico dell'uomo",
+      "english": "The dog is man's best friend",
+      "notes": "A classic saying about loyalty"
+    },
+    {
+      "id": "cane_che_abbaia_non_morde",
+      "category": "Pets & Animals",
+      "italian": "Cane che abbaia non morde",
+      "english": "A barking dog doesn't bite",
+      "notes": "Like 'bark is worse than bite'"
+    },
+    {
+      "id": "lupo_perde_il_pelo",
+      "category": "Pets & Animals",
+      "italian": "Il lupo perde il pelo ma non il vizio",
+      "english": "The wolf changes its fur but not its habits",
+      "notes": "People never really change"
+    },
+    {
+      "id": "pesce_fuor_acqua",
+      "category": "Pets & Animals",
+      "italian": "Essere come un pesce fuor d'acqua",
+      "english": "To be like a fish out of water",
+      "notes": "Feeling out of place"
+    },
+    {
+      "id": "memoria_elefante",
+      "category": "Pets & Animals",
+      "italian": "Avere la memoria di un elefante",
+      "english": "To have an elephant's memory",
+      "notes": "An excellent memory"
+    },
+    {
+      "id": "pelle_dell_orso",
+      "category": "Pets & Animals",
+      "italian": "Non vendere la pelle dell'orso prima di averlo ucciso",
+      "english": "Don't sell the bear's skin before killing it",
+      "notes": "Like 'don't count your chickens'"
+    },
+    {
+      "id": "gatto_nove_vite",
+      "category": "Pets & Animals",
+      "italian": "Il gatto ha nove vite",
+      "english": "The cat has nine lives",
+      "notes": "Cats seem to survive anything"
+    },
+    {
+      "id": "lacrime_coccodrillo",
+      "category": "Pets & Animals",
+      "italian": "Lacrime di coccodrillo",
+      "english": "Crocodile tears",
+      "notes": "Fake sadness"
+    },
+    {
+      "id": "essere_un_coniglio",
+      "category": "Pets & Animals",
+      "italian": "Essere un coniglio",
+      "english": "To be a wimp / chicken",
+      "notes": "Informal; being cowardly"
+    },
+    {
+      "id": "maiale_non_si_butta",
+      "category": "Pets & Animals",
+      "italian": "Il maiale non si butta via mai",
+      "english": "A pig is never wasted",
+      "notes": "Nothing goes to waste"
+    },
+    {
+      "id": "re_della_giungla",
+      "category": "Pets & Animals",
+      "italian": "Essere il re della giungla",
+      "english": "To be the king of the jungle",
+      "notes": "To be the boss"
+    },
+    {
+      "id": "coraggio_leone",
+      "category": "Pets & Animals",
+      "italian": "Avere il coraggio di un leone",
+      "english": "To have the courage of a lion",
+      "notes": "Being very brave"
+    },
+    {
+      "id": "gatto_e_topo",
+      "category": "Pets & Animals",
+      "italian": "Giocare a gatto e topo",
+      "english": "To play cat and mouse",
+      "notes": "Toying with someone"
+    },
+    {
+      "id": "gatto_mortorio",
+      "category": "Pets & Animals",
+      "italian": "Fare il gatto mortorio",
+      "english": "To play dead / ignore",
+      "notes": "Pretending not to notice"
+    },
+    {
+      "id": "animale_domestico",
+      "category": "Pets & Animals",
+      "italian": "Avere un animale domestico",
+      "english": "To have a pet",
+      "notes": "Basic pet-owning phrase"
+    },
+    {
+      "id": "mio_cane_si_chiama",
+      "category": "Pets & Animals",
+      "italian": "Il mio cane si chiama...",
+      "english": "My dog's name is...",
+      "notes": "Introducing a pet"
+    },
+    {
+      "id": "pelo_nell_uovo",
+      "category": "Pets & Animals",
+      "italian": "Cercare il pelo nell'uovo",
+      "english": "To look for a hair in the egg",
+      "notes": "To nitpick"
     }
   ]
 }
