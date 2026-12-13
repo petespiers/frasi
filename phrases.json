@@ -1095,885 +1095,1214 @@
     },
     {
       "id": "mi_sono_perso",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Mi sono perso",
       "english": "I'm lost",
       "notes": "Use 'Mi sono persa' if female"
     },
     {
       "id": "dove_si_trova_il_bagno",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dove si trova il bagno?",
       "english": "Where is the toilet?",
       "notes": "Essential travel phrase"
     },
     {
       "id": "ce_il_wifi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "C'è il Wi-Fi?",
       "english": "Is there Wi-Fi?",
       "notes": "Common traveller question"
     },
     {
       "id": "giri_a_sinistra",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Giri a sinistra",
       "english": "Turn left",
       "notes": "Common direction"
     },
     {
       "id": "giri_a_destra",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Giri a destra",
       "english": "Turn right",
       "notes": "Common direction"
     },
     {
       "id": "vada_dritto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Vada sempre dritto",
       "english": "Go straight ahead",
       "notes": "Common direction"
     },
     {
       "id": "mi_porti_a_questo_indirizzo",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Mi porti a questo indirizzo, per favore",
       "english": "Please take me to this address",
       "notes": "Very useful taxi phrase"
     },
     {
       "id": "un_biglietto_per_favore",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Un biglietto, per favore",
       "english": "One ticket, please",
       "notes": "Basic transport phrase"
     },
     {
       "id": "dove_hotel",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è l'hotel?",
       "english": "Where is the hotel?",
       "notes": "Finding accommodation"
     },
     {
       "id": "dove_la_stazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è la stazione?",
       "english": "Where is the station?",
       "notes": "Finding transport"
     },
     {
       "id": "come_arrivo_a",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Come arrivo a Piazza Navona?",
       "english": "How do I get to Piazza Navona?",
       "notes": "Very useful travel phrase"
     },
     {
       "id": "e_lontano_da_qui",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "È lontano da qui?",
       "english": "Is it far from here?",
       "notes": "Useful when planning a walk"
     },
     {
       "id": "e_vicino_da_qui",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "È vicino da qui?",
       "english": "Is it near here?",
       "notes": "Useful when exploring"
     },
     {
       "id": "dove_si_trova",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dove si trova?",
       "english": "Where is it located?",
       "notes": "General directions question"
     },
     {
       "id": "puo_aiutarmi_a_trovare",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Può aiutarmi a trovare questo posto?",
       "english": "Can you help me find this place?",
       "notes": "Useful when asking locals"
     },
     {
       "id": "mostri_sulla_mappa",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Può mostrarmelo sulla mappa?",
       "english": "Can you show me on the map?",
       "notes": "Helpful when directions are unclear"
     },
     {
       "id": "grazie_per_le_indicazioni",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Grazie per le indicazioni",
       "english": "Thank you for the directions",
       "notes": "Polite phrase after receiving help"
     },
     {
       "id": "e_sulla_sinistra",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "È sulla sinistra",
       "english": "It's on the left",
       "notes": "Simple direction"
     },
     {
       "id": "e_sulla_destra",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "È sulla destra",
       "english": "It's on the right",
       "notes": "Simple direction"
     },
     {
       "id": "e_dietro_l_angolo",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "È dietro l'angolo",
       "english": "It's around the corner",
       "notes": "Common local response"
     },
     {
       "id": "e_di_fronte_a",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "È di fronte alla banca",
       "english": "It's opposite the bank",
       "notes": "Useful landmark-based direction"
     },
     {
       "id": "e_accanto_a",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "È accanto alla farmacia",
       "english": "It's next to the pharmacy",
       "notes": "Useful landmark-based direction"
     },
     {
       "id": "alla_prossima_strada",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Alla prossima strada",
       "english": "At the next street",
       "notes": "Useful navigation phrase"
     },
     {
       "id": "attraversi_la_strada",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Attraversi la strada",
       "english": "Cross the road",
       "notes": "Common direction"
     },
     {
       "id": "quanti_minuti_a_piedi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quanti minuti a piedi ci vogliono?",
       "english": "How many minutes is it on foot?",
       "notes": "Useful for walking directions"
     },
     {
       "id": "posso_andarci_a_piedi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Posso andarci a piedi?",
       "english": "Can I walk there?",
       "notes": "Useful for tourists"
     },
     {
       "id": "ho_bisogno_di_un_taxi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho bisogno di un taxi",
       "english": "I need a taxi",
       "notes": "Basic transport phrase"
     },
     {
       "id": "puo_chiamare_un_taxi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Può chiamare un taxi?",
       "english": "Can you call a taxi?",
       "notes": "Useful at hotels and restaurants"
     },
     {
       "id": "potete_chiamare_un_taxi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Potete chiamare un taxi?",
       "english": "Can you call a taxi?",
       "notes": "Very useful travel phrase"
     },
     {
       "id": "puo_portarmi_all_hotel",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Può portarmi all'hotel?",
       "english": "Can you take me to the hotel?",
       "notes": "Common request"
     },
     {
       "id": "si_fermi_qui",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Si fermi qui, per favore",
       "english": "Please stop here",
       "notes": "Useful when arriving"
     },
     {
       "id": "puo_aspettare_qui",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Può aspettare qui?",
       "english": "Can you wait here?",
       "notes": "Useful for short stops"
     },
     {
       "id": "siamo_arrivati_taxi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Siamo arrivati?",
       "english": "Have we arrived?",
       "notes": "Useful during a journey"
     },
     {
       "id": "quanto_costa_il_viaggio",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quanto costa il viaggio?",
       "english": "How much will the trip cost?",
       "notes": "Useful before departing"
     },
     {
       "id": "ha_il_resto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ha il resto?",
       "english": "Do you have change?",
       "notes": "Useful when paying cash"
     },
     {
       "id": "dove_la_fermata_dei_taxi",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è la fermata dei taxi?",
       "english": "Where is the taxi rank?",
       "notes": "Useful in airports and stations"
     },
     {
       "id": "grazie_per_il_viaggio",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Grazie per il viaggio",
       "english": "Thank you for the ride",
       "notes": "Friendly farewell to the driver"
     },
     {
       "id": "dove_la_fermata_dell_autobus",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è la fermata dell'autobus?",
       "english": "Where is the bus stop?",
       "notes": "One of the most useful bus-travel phrases"
     },
     {
       "id": "quale_autobus_va_in_centro",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quale autobus va in centro?",
       "english": "Which bus goes to the city centre?",
       "notes": "Useful for tourists"
     },
     {
       "id": "a_che_ora_passa_l_autobus",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "A che ora passa l'autobus?",
       "english": "What time does the bus come?",
       "notes": "Useful when waiting"
     },
     {
       "id": "quando_arriva_il_prossimo_autobus",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quando arriva il prossimo autobus?",
       "english": "When does the next bus arrive?",
       "notes": "Useful after delays"
     },
     {
       "id": "vorrei_un_biglietto_autobus",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Vorrei un biglietto dell'autobus",
       "english": "I'd like a bus ticket",
       "notes": "Basic ticket purchase phrase"
     },
     {
       "id": "quanto_costa_il_biglietto_autobus",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quanto costa il biglietto?",
       "english": "How much is the ticket?",
       "notes": "Useful question"
     },
     {
       "id": "devo_convalidare_il_biglietto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo convalidare il biglietto?",
       "english": "Do I need to validate the ticket?",
       "notes": "Important in many Italian cities"
     },
     {
       "id": "questo_autobus_va_a",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Questo autobus va a Firenze?",
       "english": "Does this bus go to Florence?",
       "notes": "Useful confirmation question"
     },
     {
       "id": "devo_prendere_l_autobus",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo prendere l'autobus",
       "english": "I need to catch the bus",
       "notes": "Common travel phrase"
     },
     {
       "id": "dove_posso_comprare_un_biglietto_autobus",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dove posso comprare un biglietto dell'autobus?",
       "english": "Where can I buy a bus ticket?",
       "notes": "Useful in unfamiliar places"
     },
     {
       "id": "mi_avvisi_quando_arriviamo",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Mi avvisi quando arriviamo?",
       "english": "Could you tell me when we arrive?",
       "notes": "Useful in unfamiliar places"
     },
     {
       "id": "questa_e_la_mia_fermata",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Questa è la mia fermata",
       "english": "This is my stop",
       "notes": "Useful while travelling"
     },
     {
       "id": "devo_scendere_alla_prossima",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo scendere alla prossima fermata",
       "english": "I need to get off at the next stop",
       "notes": "Useful travel phrase"
     },
     {
       "id": "l_autobus_e_in_ritardo",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "L'autobus è in ritardo",
       "english": "The bus is delayed",
       "notes": "Common travel phrase"
     },
     {
       "id": "l_autobus_e_affollato",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "L'autobus è molto affollato",
       "english": "The bus is very crowded",
       "notes": "Useful observation"
     },
     {
       "id": "a_che_ora_parte_il_treno",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "A che ora parte il treno?",
       "english": "What time does the train leave?",
       "notes": "Useful at stations"
     },
     {
       "id": "da_quale_binario_parte",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Da quale binario parte il treno?",
       "english": "Which platform does the train leave from?",
       "notes": "Very useful question"
     },
     {
       "id": "a_che_binario",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "A che binario?",
       "english": "Which platform?",
       "notes": "Ask for the train platform"
     },
     {
       "id": "il_treno_e_in_orario",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Il treno è in orario?",
       "english": "Is the train on time?",
       "notes": "Useful travel question"
     },
     {
       "id": "il_treno_e_in_ritardo",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Il treno è in ritardo",
       "english": "The train is delayed",
       "notes": "Common station announcement"
     },
     {
       "id": "quando_arriva_il_prossimo_treno",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quando arriva il prossimo treno?",
       "english": "When does the next train arrive?",
       "notes": "Useful after delays"
     },
     {
       "id": "ho_perso_il_treno",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho perso il treno",
       "english": "I've missed the train",
       "notes": "Hopefully not needed"
     },
     {
       "id": "devo_cambiare_treno",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo cambiare treno?",
       "english": "Do I need to change trains?",
       "notes": "Useful for connections"
     },
     {
       "id": "questo_treno_ferma_a",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Questo treno ferma a Bologna?",
       "english": "Does this train stop in Bologna?",
       "notes": "Useful confirmation question"
     },
     {
       "id": "questo_posto_e_libero",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Questo posto è libero?",
       "english": "Is this seat free?",
       "notes": "Useful on trains and buses"
     },
     {
       "id": "questo_posto_e_prenotato",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Questo posto è prenotato?",
       "english": "Is this seat reserved?",
       "notes": "Useful on board"
     },
     {
       "id": "posso_sedere_qui",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Posso sedere qui?",
       "english": "Can I sit here?",
       "notes": "Polite travel phrase"
     },
     {
       "id": "dove_la_biglietteria",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è la biglietteria?",
       "english": "Where is the ticket office?",
       "notes": "Useful on arrival"
     },
     {
       "id": "vorrei_un_biglietto_per",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Vorrei un biglietto per Firenze",
       "english": "I'd like a ticket to Florence",
       "notes": "Common ticket purchase phrase"
     },
     {
       "id": "solo_andata",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Solo andata, per favore",
       "english": "Single ticket, please",
       "notes": "Useful when buying tickets"
     },
     {
       "id": "andata_e_ritorno",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Andata e ritorno",
       "english": "Return ticket",
       "notes": "Literally 'outward and return'"
     },
     {
       "id": "andata_e_ritorno_stazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Andata e ritorno, per favore",
       "english": "Return ticket, please",
       "notes": "Common ticket request"
     },
     {
       "id": "dove_posso_comprare_un_biglietto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dove posso comprare un biglietto?",
       "english": "Where can I buy a ticket?",
       "notes": "Useful at transport hubs"
     },
     {
       "id": "dove_il_tabellone",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è il tabellone delle partenze?",
       "english": "Where is the departures board?",
       "notes": "Useful in larger stations"
     },
     {
       "id": "quanto_dura_il_viaggio",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quanto dura il viaggio?",
       "english": "How long is the journey?",
       "notes": "Useful planning question"
     },
     {
       "id": "quanto_manca_alla_stazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quanto manca alla stazione?",
       "english": "How far is it to the station?",
       "notes": "Useful question"
     },
     {
       "id": "vado_alla_stazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Vado alla stazione",
       "english": "I'm going to the train station",
       "notes": "Basic travel phrase"
     },
     {
       "id": "devo_andare_alla_stazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo andare alla stazione",
       "english": "I need to go to the train station",
       "notes": "Common destination"
     },
     {
       "id": "dove_l_uscita",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è l'uscita?",
       "english": "Where is the exit?",
       "notes": "Useful after arriving"
     },
     {
       "id": "siamo_arrivati",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Siamo arrivati",
       "english": "We've arrived",
       "notes": "Simple but useful travel phrase"
     },
     {
       "id": "vado_all_aeroporto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Vado all'aeroporto",
       "english": "I'm going to the airport",
       "notes": "Basic travel phrase"
     },
     {
       "id": "devo_andare_all_aeroporto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo andare all'aeroporto",
       "english": "I need to go to the airport",
       "notes": "Common destination"
     },
     {
       "id": "dove_i_controlli_di_sicurezza",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dove sono i controlli di sicurezza?",
       "english": "Where is security?",
       "notes": "Useful when navigating the airport"
     },
     {
       "id": "devo_togliere_il_portatile",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo togliere il portatile dalla borsa?",
       "english": "Do I need to remove my laptop from the bag?",
       "notes": "Useful security question"
     },
     {
       "id": "qual_e_il_gate",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Qual è il gate?",
       "english": "What is the gate number?",
       "notes": "Essential airport phrase"
     },
     {
       "id": "dove_il_gate",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è il gate A12?",
       "english": "Where is gate A12?",
       "notes": "Useful for finding your departure gate"
     },
     {
       "id": "il_volo_e_in_orario",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Il volo è in orario?",
       "english": "Is the flight on time?",
       "notes": "Useful travel question"
     },
     {
       "id": "il_volo_e_in_ritardo",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Il volo è in ritardo",
       "english": "The flight is delayed",
       "notes": "Common airport announcement"
     },
     {
       "id": "quando_inizia_l_imbarco",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quando inizia l'imbarco?",
       "english": "When does boarding begin?",
       "notes": "Useful waiting-area question"
     },
     {
       "id": "sto_aspettando_l_imbarco",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Sto aspettando l'imbarco",
       "english": "I'm waiting for boarding",
       "notes": "Common airport phrase"
     },
     {
       "id": "questo_volo_va_a_roma",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Questo volo va a Roma?",
       "english": "Does this flight go to Rome?",
       "notes": "Useful confirmation question"
     },
     {
       "id": "ho_perso_il_mio_bagaglio",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho perso il mio bagaglio",
       "english": "I've lost my luggage",
       "notes": "Important travel phrase"
     },
     {
       "id": "dove_il_ritiro_bagagli",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è il ritiro bagagli?",
       "english": "Where is baggage reclaim?",
       "notes": "Useful after arrival"
     },
     {
       "id": "solo_bagaglio_a_mano",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho solo il bagaglio a mano",
       "english": "I only have hand luggage",
       "notes": "Common travel phrase"
     },
     {
       "id": "ho_un_bagaglio_da_imbarcare",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho un bagaglio da imbarcare",
       "english": "I have a bag to check in",
       "notes": "Useful at the airline desk"
     },
     {
       "id": "quanto_pesa_il_bagaglio",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quanto pesa il bagaglio?",
       "english": "How much does the luggage weigh?",
       "notes": "Useful for baggage limits"
     },
     {
       "id": "puo_aiutarmi_con_i_bagagli",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Può aiutarmi con i bagagli?",
       "english": "Can you help me with the luggage?",
       "notes": "Useful at airports and hotels"
     },
     {
       "id": "ecco_il_mio_passaporto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ecco il mio passaporto",
       "english": "Here's my passport",
       "notes": "Useful at check-in and passport control"
     },
     {
       "id": "ho_gia_fatto_il_check_in",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho già fatto il check-in online",
       "english": "I've already checked in online",
       "notes": "Common travel phrase"
     },
     {
       "id": "dove_il_check_in",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è il banco del check-in?",
       "english": "Where is the check-in desk?",
       "notes": "Useful upon arrival"
     },
     {
       "id": "devo_noleggiare_un_auto",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Devo noleggiare un'auto",
       "english": "I need to rent a car",
       "notes": "Useful after landing"
     },
     {
       "id": "dove_posso_parcheggiare",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dove posso parcheggiare?",
       "english": "Where can I park?",
       "notes": "Useful when driving"
     },
     {
       "id": "sono_arrivato_a_destinazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Sono arrivato a destinazione",
       "english": "I've arrived at my destination",
       "notes": "A satisfying travel phrase"
     },
     {
       "id": "vorrei_prenotare_una_camera",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Vorrei prenotare una camera",
       "english": "I'd like to book a room",
       "notes": "Useful when booking accommodation"
     },
     {
       "id": "ho_una_prenotazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho una prenotazione",
       "english": "I have a reservation",
       "notes": "Common hotel check-in phrase"
     },
     {
       "id": "a_nome_di",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "La prenotazione è a nome di Smith",
       "english": "The reservation is under the name Smith",
       "notes": "Common check-in phrase"
     },
     {
       "id": "a_che_ora_il_check_in",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "A che ora è il check-in?",
       "english": "What time is check-in?",
       "notes": "Useful before arrival"
     },
     {
       "id": "a_che_ora_il_check_out",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "A che ora è il check-out?",
       "english": "What time is check-out?",
       "notes": "Useful before departure"
     },
     {
       "id": "la_camera_e_pronta",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "La camera è pronta?",
       "english": "Is the room ready?",
       "notes": "Useful when arriving early"
     },
     {
       "id": "posso_vedere_la_camera",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Posso vedere la camera?",
       "english": "Can I see the room?",
       "notes": "Useful when checking accommodation"
     },
     {
       "id": "qual_e_il_numero_della_camera",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Qual è il numero della camera?",
       "english": "What is the room number?",
       "notes": "Useful clarification"
     },
     {
       "id": "questa_e_la_chiave",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Questa è la chiave della camera",
       "english": "This is the room key",
       "notes": "Common reception phrase"
     },
     {
       "id": "la_chiave_della_camera",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "La chiave della camera, per favore",
       "english": "The room key, please",
       "notes": "Useful at reception"
     },
     {
       "id": "problema_con_la_camera",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "C'è un problema con la camera",
       "english": "There's a problem with the room",
       "notes": "Report an issue to reception"
     },
     {
       "id": "la_camera_e_molto_bella",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "La camera è molto bella",
       "english": "The room is very nice",
       "notes": "Positive comment"
     },
     {
       "id": "la_camera_e_troppo_piccola",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "La camera è troppo piccola",
       "english": "The room is too small",
       "notes": "Useful complaint"
     },
     {
       "id": "mi_serve_un_asciugamano",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Mi serve un asciugamano in più",
       "english": "I need an extra towel",
       "notes": "Common hotel request"
     },
     {
       "id": "la_colazione_e_inclusa",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "La colazione è inclusa?",
       "english": "Is breakfast included?",
       "notes": "Common hotel question"
     },
     {
       "id": "a_che_ora_e_la_colazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "A che ora è la colazione?",
       "english": "What time is breakfast?",
       "notes": "Useful in hotels"
     },
     {
       "id": "a_che_ora_colazione",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "A che ora viene servita la colazione?",
       "english": "What time is breakfast served?",
       "notes": "Very useful when travelling"
     },
     {
       "id": "il_wifi_funziona",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Il Wi-Fi funziona bene",
       "english": "The Wi-Fi works well",
       "notes": "Useful observation"
     },
     {
       "id": "dove_l_ascensore",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Dov'è l'ascensore?",
       "english": "Where is the lift?",
       "notes": "Useful in larger hotels"
     },
     {
       "id": "benvenuto_in_hotel",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Benvenuto in hotel",
       "english": "Welcome to the hotel",
       "notes": "A common greeting from reception"
     },
     {
       "id": "grazie_per_il_soggiorno",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Grazie per il soggiorno",
       "english": "Thank you for the stay",
       "notes": "Friendly phrase when checking out"
     },
     {
       "id": "quando_parti",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "In quale mese parti?",
       "english": "Which month are you leaving?",
       "notes": "Useful travel question"
     },
     {
       "id": "torno_a_settembre",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Torno a settembre",
       "english": "I'm coming back in September",
       "notes": "Useful travel phrase"
     },
     {
       "id": "ho_fretta",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Ho fretta",
       "english": "I'm in a hurry",
       "notes": "Useful when travelling"
     },
     {
       "id": "non_ho_fretta",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Non ho fretta",
       "english": "I'm not in a hurry",
       "notes": "Useful conversational phrase"
     },
     {
       "id": "quanto_tempo_ci_vuole",
-      "category": "Travel & Transport",
+      "category": "Travel & Sightseeing",
       "italian": "Quanto tempo ci vuole?",
       "english": "How long will it take?",
       "notes": "Useful journey question"
+    },
+	{
+      "id": "cosa_c_e_da_verdere",
+      "category": "Travel & Sightseeing",
+      "italian": "Cosa c'è da vedere in città?",
+      "english": "What is there to see in the city?",
+      "notes": "Handy opening question to a local"
+    },
+    {
+      "id": "una_visita_guidata",
+      "category": "Travel & Sightseeing",
+      "italian": "Una visita guidata, per favore",
+      "english": "A guided tour, please",
+      "notes": "Ask at ticket offices or tour desks"
+    },
+    {
+      "id": "e_aperto",
+      "category": "Travel & Sightseeing",
+      "italian": "È aperto al pubblico?",
+      "english": "Is it open to the public?",
+      "notes": "Useful at sites and museums"
+    },
+    {
+      "id": "quali_sono_gli_orari",
+      "category": "Travel & Sightseeing",
+      "italian": "Quali sono gli orari?",
+      "english": "What are the opening hours?",
+      "notes": "Essential for planning visits"
+    },
+    {
+      "id": "vorrei_fare_un_giro",
+      "category": "Travel & Sightseeing",
+      "italian": "Vorrei fare un giro in città",
+      "english": "I would like to take a walk around town",
+      "notes": "Polite way to say you're exploring"
+    },
+    {
+      "id": "dove_e_il_belvedere",
+      "category": "Travel & Sightseeing",
+      "italian": "Dov'è il belvedere?",
+      "english": "Where is the viewpoint?",
+      "notes": "Belvedere = scenic overlook"
+    },
+    {
+      "id": "posso_fare_una_foto",
+      "category": "Travel & Sightseeing",
+      "italian": "Posso fare una foto?",
+      "english": "Can I take a photo?",
+      "notes": "Some sites prohibit photography"
+    },
+    {
+      "id": "avete_una_mappa",
+      "category": "Travel & Sightseeing",
+      "italian": "Avete una mappa della città?",
+      "english": "Do you have a map of the city?",
+      "notes": "Ask at tourist offices (informazione turistica)"
+    },
+    {
+      "id": "e_molto_affollato",
+      "category": "Travel & Sightseeing",
+      "italian": "È molto affollato?",
+      "english": "Is it very crowded?",
+      "notes": "Useful before visiting popular sites"
+    },
+    {
+      "id": "ingresso_gratuito",
+      "category": "Travel & Sightseeing",
+      "italian": "L'ingresso è gratuito?",
+      "english": "Is admission free?",
+      "notes": "Many sites are free on the first Sunday of the month"
+    },
+    {
+      "id": "c_e_coda",
+      "category": "Travel & Sightseeing",
+      "italian": "C'è coda?",
+      "english": "Is there a queue?",
+      "notes": "Coda = line/queue"
+    },
+    {
+      "id": "il_duomo",
+      "category": "Travel & Sightseeing",
+      "italian": "Il duomo",
+      "english": "The cathedral (main church)",
+      "notes": "Often the landmark of an Italian city"
+    },
+    {
+      "id": "la_piazza_principale",
+      "category": "Travel & Sightseeing",
+      "italian": "La piazza principale",
+      "english": "The main square",
+      "notes": "The heart of most Italian towns"
+    },
+    {
+      "id": "i_vicoli",
+      "category": "Travel & Sightseeing",
+      "italian": "I vicoli",
+      "english": "The narrow alleys",
+      "notes": "Typical of historic old towns"
+    },
+    {
+      "id": "le_rovine_romane",
+      "category": "Travel & Sightseeing",
+      "italian": "Le rovine romane",
+      "english": "The Roman ruins",
+      "notes": "Found throughout Italy"
+    },
+    {
+      "id": "il_panorama_e_spettacolare",
+      "category": "Travel & Sightseeing",
+      "italian": "Il panorama è spettacolare",
+      "english": "The view is spectacular",
+      "notes": "A compliment you'll hear often"
+    },
+    {
+      "id": "una_guida_turistica",
+      "category": "Travel & Sightseeing",
+      "italian": "Una guida turistica",
+      "english": "A tourist guide",
+      "notes": "Also: la guida = the guidebook"
+    },
+    {
+      "id": "un_souvenir",
+      "category": "Travel & Sightseeing",
+      "italian": "Un souvenir",
+      "english": "A souvenir",
+      "notes": "Same spelling in Italian"
+    },
+    {
+      "id": "merita_una_visita",
+      "category": "Travel & Sightseeing",
+      "italian": "Merita una visita",
+      "english": "It's worth a visit",
+      "notes": "Merita = it deserves"
+    },
+    {
+      "id": "il_ponte",
+      "category": "Travel & Sightseeing",
+      "italian": "Il ponte",
+      "english": "The bridge",
+      "notes": "e.g. Ponte Vecchio in Florence, Rialto Bridge in Venice"
+    },
+    {
+      "id": "la_torre",
+      "category": "Travel & Sightseeing",
+      "italian": "La torre",
+      "english": "The tower",
+      "notes": "e.g. Torre di Pisa (Leaning Tower of Pisa)"
+    },
+    {
+      "id": "il_campanile",
+      "category": "Travel & Sightseeing",
+      "italian": "Il campanile",
+      "english": "The bell tower",
+      "notes": "Free-standing bell tower, e.g. St Mark's in Venice"
+    },
+    {
+      "id": "la_chiesa",
+      "category": "Travel & Sightseeing",
+      "italian": "La chiesa",
+      "english": "The church",
+      "notes": "General word for church"
+    },
+    {
+      "id": "la_basilica",
+      "category": "Travel & Sightseeing",
+      "italian": "La basilica",
+      "english": "The basilica",
+      "notes": "A major church of architectural importance"
+    },
+    {
+      "id": "la_cappella",
+      "category": "Travel & Sightseeing",
+      "italian": "La cappella",
+      "english": "The chapel",
+      "notes": "e.g. the Cappella Sistina (Sistine Chapel)"
+    },
+    {
+      "id": "la_cupola",
+      "category": "Travel & Sightseeing",
+      "italian": "La cupola",
+      "english": "The dome",
+      "notes": "e.g. cupola di San Pietro in Vatican City"
+    },
+    {
+      "id": "il_museo",
+      "category": "Travel & Sightseeing",
+      "italian": "Il museo",
+      "english": "The museum",
+      "notes": ""
+    },
+    {
+      "id": "il_castello",
+      "category": "Travel & Sightseeing",
+      "italian": "Il castello",
+      "english": "The castle",
+      "notes": ""
+    },
+    {
+      "id": "la_fontana",
+      "category": "Travel & Sightseeing",
+      "italian": "La fontana",
+      "english": "The fountain",
+      "notes": "e.g. Trevi Fountain (Fontana di Trevi)"
+    },
+    {
+      "id": "l_arco",
+      "category": "Travel & Sightseeing",
+      "italian": "L'arco",
+      "english": "The arch (archway)",
+      "notes": "e.g. Arco di Costantino"
+    },
+    {
+      "id": "il_monumento",
+      "category": "Travel & Sightseeing",
+      "italian": "Il monumento",
+      "english": "The monument",
+      "notes": ""
+    },
+    {
+      "id": "il_palazzo",
+      "category": "Travel & Sightseeing",
+      "italian": "Il palazzo",
+      "english": "The palace (grand townhouse)",
+      "notes": "Also used for grand historic buildings"
+    },
+    {
+      "id": "la_statua",
+      "category": "Travel & Sightseeing",
+      "italian": "La statua",
+      "english": "The statue",
+      "notes": ""
+    },
+    {
+      "id": "l_aquedotto",
+      "category": "Travel & Sightseeing",
+      "italian": "L'acquedotto",
+      "english": "The aqueduct",
+      "notes": "Note the 'cqu' spelling in Italian"
+    },
+    {
+      "id": "l_anfiteatro",
+      "category": "Travel & Sightseeing",
+      "italian": "L'anfiteatro",
+      "english": "The amphitheatre",
+      "notes": "e.g. the Colosseum in Rome"
+    },
+    {
+      "id": "il_tempio",
+      "category": "Travel & Sightseeing",
+      "italian": "Il tempio",
+      "english": "The temple",
+      "notes": "Usually refers to ancient Roman or Greek ruins"
+    },
+    {
+      "id": "il_teatro",
+      "category": "Travel & Sightseeing",
+      "italian": "Il teatro",
+      "english": "The theatre",
+      "notes": ""
+    },
+    {
+      "id": "la_colonna",
+      "category": "Travel & Sightseeing",
+      "italian": "La colonna",
+      "english": "The column",
+      "notes": ""
+    },
+    {
+      "id": "il_cortile",
+      "category": "Travel & Sightseeing",
+      "italian": "Il cortile",
+      "english": "The courtyard",
+      "notes": ""
+    },
+    {
+      "id": "il_balcone",
+      "category": "Travel & Sightseeing",
+      "italian": "Il balcone",
+      "english": "The balcony",
+      "notes": ""
+    },
+    {
+      "id": "la_scalinata",
+      "category": "Travel & Sightseeing",
+      "italian": "La scalinata",
+      "english": "The grand staircase",
+      "notes": "e.g. Scalinata di Spagna (Spanish Steps) in Rome"
+    },
+    {
+      "id": "il_portone",
+      "category": "Travel & Sightseeing",
+      "italian": "Il portone",
+      "english": "The large door (main entrance)",
+      "notes": "Typical of palazzi and churches"
+    },
+    {
+      "id": "le_mura",
+      "category": "Travel & Sightseeing",
+      "italian": "Le mura",
+      "english": "The city walls",
+      "notes": "e.g. Mura Leonine in Vatican City"
+    },
+    {
+      "id": "la_fortezza",
+      "category": "Travel & Sightseeing",
+      "italian": "La fortezza",
+      "english": "The fortress",
+      "notes": ""
+    },
+    {
+      "id": "il_faro",
+      "category": "Travel & Sightseeing",
+      "italian": "Il faro",
+      "english": "The lighthouse",
+      "notes": ""
+    },
+    {
+      "id": "la_strada",
+      "category": "Travel & Sightseeing",
+      "italian": "La strada",
+      "english": "The street (road)",
+      "notes": "Also: la via = the street"
+    },
+    {
+      "id": "il_quartiere_storico",
+      "category": "Travel & Sightseeing",
+      "italian": "Il quartiere storico",
+      "english": "The historic district",
+      "notes": "The old town centre worth sightseeing"
     },
     {
       "id": "patate",
@@ -3716,6 +4045,167 @@
       "category": "Dates & Time",
       "italian": "In ritardo",
       "english": "Late / behind schedule",
+      "notes": ""
+    },
+	{
+      "id": "sono_le_otto",
+      "category": "Dates & Time",
+      "italian": "Sono le otto",
+      "english": "It's eight o'clock",
+      "notes": "Hours use 'le' (le ore); 'Sono le une' is not used — one o'clock is 'È l'una'"
+    },
+    {
+      "id": "e_l_una",
+      "category": "Dates & Time",
+      "italian": "È l'una",
+      "english": "It's one o'clock",
+      "notes": "One o'clock is singular feminine: l'una"
+    },
+    {
+      "id": "sono_le_dieci",
+      "category": "Dates & Time",
+      "italian": "Sono le dieci",
+      "english": "It's ten o'clock",
+      "notes": ""
+    },
+    {
+      "id": "sono_le_otto_e_mezza",
+      "category": "Dates & Time",
+      "italian": "Sono le otto e mezza",
+      "english": "It's half past eight",
+      "notes": "e mezza = half past"
+    },
+    {
+      "id": "sono_le_otto_e_un_quarto",
+      "category": "Dates & Time",
+      "italian": "Sono le otto e un quarto",
+      "english": "It's quarter past eight",
+      "notes": "e un quarto = quarter past"
+    },
+    {
+      "id": "sono_le_nove_meno_un_quarto",
+      "category": "Dates & Time",
+      "italian": "Sono le nove meno un quarto",
+      "english": "It's quarter to nine",
+      "notes": "meno un quarto = quarter to"
+    },
+    {
+      "id": "sono_le_otto_e_dieci",
+      "category": "Dates & Time",
+      "italian": "Sono le otto e dieci",
+      "english": "It's ten past eight",
+      "notes": "Minutes are added directly: e dieci, e venti, e trenta"
+    },
+    {
+      "id": "sono_le_otto_e_venti",
+      "category": "Dates & Time",
+      "italian": "Sono le otto e venti",
+      "english": "It's twenty past eight",
+      "notes": ""
+    },
+    {
+      "id": "sono_le_otto_e_tre_quarti",
+      "category": "Dates & Time",
+      "italian": "Sono le otto e tre quarti",
+      "english": "It's twenty to nine (three-quarters past eight)",
+      "notes": "Used in some regions; 'meno un quarto' is more common"
+    },
+    {
+      "id": "sono_quasi_le_nove",
+      "category": "Dates & Time",
+      "italian": "Sono quasi le nove",
+      "english": "It's nearly nine",
+      "notes": "quasi = almost"
+    },
+    {
+      "id": "in_punto",
+      "category": "Dates & Time",
+      "italian": "In punto",
+      "english": "Sharp / exactly on time",
+      "notes": "e.g. alle otto in punto = at eight sharp"
+    },
+    {
+      "id": "mezzogiorno",
+      "category": "Dates & Time",
+      "italian": "Mezzogiorno",
+      "english": "Noon / midday",
+      "notes": ""
+    },
+    {
+      "id": "mezzanotte",
+      "category": "Dates & Time",
+      "italian": "Mezzanotte",
+      "english": "Midnight",
+      "notes": ""
+    },
+    {
+      "id": "a_mezzogiorno",
+      "category": "Dates & Time",
+      "italian": "A mezzogiorno",
+      "english": "At noon",
+      "notes": ""
+    },
+    {
+      "id": "a_mezzanotte",
+      "category": "Dates & Time",
+      "italian": "A mezzanotte",
+      "english": "At midnight",
+      "notes": ""
+    },
+    {
+      "id": "all_una",
+      "category": "Dates & Time",
+      "italian": "All'una",
+      "english": "At one o'clock",
+      "notes": "Uses 'una' (feminine) because it's 'l'ora'"
+    },
+    {
+      "id": "alle_otto",
+      "category": "Dates & Time",
+      "italian": "Alle otto",
+      "english": "At eight",
+      "notes": "Preposition a + le ore = alle"
+    },
+    {
+      "id": "di_mattina",
+      "category": "Dates & Time",
+      "italian": "Di mattina",
+      "english": "In the morning",
+      "notes": "e.g. alle otto di mattina = at eight in the morning"
+    },
+    {
+      "id": "di_pomeriggio",
+      "category": "Dates & Time",
+      "italian": "Di pomeriggio",
+      "english": "In the afternoon",
+      "notes": ""
+    },
+    {
+      "id": "di_sera",
+      "category": "Dates & Time",
+      "italian": "Di sera",
+      "english": "In the evening",
+      "notes": ""
+    },
+    {
+      "id": "di_notte",
+      "category": "Dates & Time",
+      "italian": "Di notte",
+      "english": "At night",
+      "notes": ""
+    },
+    {
+      "id": "e_presto",
+      "category": "Dates & Time",
+      "italian": "È presto",
+      "english": "It's early",
+      "notes": ""
+    },
+    {
+      "id": "e_tardi",
+      "category": "Dates & Time",
+      "italian": "È tardi",
+      "english": "It's late",
       "notes": ""
     },
     {
