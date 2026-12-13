@@ -129,8 +129,12 @@
   function render() {
     const n = state.view.length;
     const showList = state.listView && n > 0;
+    const p = state.view[state.pos];
+    // the counter is hidden in list view and while a conjugation table is open
+    const tensesOpen = !!(p && p.conjugations && Object.keys(p.conjugations).length && tensesFor === p.id);
 
     el.count.textContent = n ? `${state.pos + 1} / ${n}` : '0';
+    el.count.hidden = showList || tensesOpen;
     el.empty.hidden = n > 0;
 
     el.card.hidden = showList || n === 0;
@@ -394,7 +398,7 @@
   el.btnTenses.addEventListener('click', () => {
     const id = state.view[state.pos]?.id;
     tensesFor = (tensesFor === id) ? null : id;
-    renderCard();
+    render();   // full render so the counter visibility stays in sync
   });
 
   el.btnFavFilter.addEventListener('click', () => {

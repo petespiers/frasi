@@ -51,7 +51,7 @@ body {
 .app {
   height: 100dvh;
   display: grid;
-  grid-template-rows: auto 1fr auto;
+  grid-template-rows: auto 1fr auto auto;
   padding: var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l);
 }
 
@@ -72,10 +72,12 @@ body {
   margin: 0;
 }
 
-.count {
+.counter {
+  text-align: center;
   font-size: .8rem;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
+  padding: 0 14px;
 }
 
 .icon-btn {
