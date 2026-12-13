@@ -39,6 +39,7 @@
     btnView: $('btnView'), btnSearch: $('btnSearch'),
     btnSpeakIt: $('btnSpeakIt'),
     btnTenses: $('btnTenses'), conj: $('conjugations'),
+    btnAbout: $('btnAbout'), btnAboutClose: $('btnAboutClose'), aboutBackdrop: $('aboutBackdrop'),
     toast: $('toast'),
   };
 
@@ -159,6 +160,10 @@
         state.pos = 0;
         save(LS.cat, cat);
         rebuildView();
+        // the chips are rebuilt by render(), so find the newly selected one
+        // and scroll it fully into view (it may be half off-screen)
+        const active = el.chips.querySelector('[aria-pressed="true"]');
+        if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
       });
       el.chips.appendChild(b);
     });
@@ -449,6 +454,22 @@
     }, 140);
   });
 
+  // mouse wheel / vertical trackpad scroll moves the category chips sideways
+  el.chips.addEventListener('wheel', (e) => {
+    if (e.deltaX === 0 && e.deltaY !== 0) {
+      e.preventDefault();
+      el.chips.scrollLeft += e.deltaY;
+    }
+  }, { passive: false });
+
+  /* ---------- about overlay ---------- */
+  const openAbout = () => { el.aboutBackdrop.hidden = false; el.btnAboutClose.focus(); };
+  const closeAbout = () => { el.aboutBackdrop.hidden = true; el.btnAbout.focus(); };
+  el.btnAbout.addEventListener('click', openAbout);
+  el.btnAboutClose.addEventListener('click', closeAbout);
+  // click on the dimmed backdrop (but not the panel itself) closes it
+  el.aboutBackdrop.addEventListener('click', (e) => { if (e.target === el.aboutBackdrop) closeAbout(); });
+
   // tap the card body to reveal
   el.card.addEventListener('click', (e) => {
     if (e.target.closest('button')) return;
@@ -468,14 +489,20 @@
 
   // hardware keyboard / bluetooth remote
   document.addEventListener('keydown', (e) => {
+    // while the about overlay is open, only Escape reaches the app
+    if (!el.aboutBackdrop.hidden && e.key !== 'Escape') return;
     if (e.target === el.search && e.key !== 'Escape') return;
     switch (e.key) {
       case ' ': case 'Enter': e.preventDefault(); toggleReveal(); break;
-      case 'ArrowRight': case 'PageDown': go(1); break;
-      case 'ArrowLeft':  case 'PageUp':   go(-1); break;
+      // preventDefault stops the browser also scrolling the focused container
+      // (e.g. the category chips) when navigating phrases with the arrow keys
+      case 'ArrowRight': case 'PageDown': e.preventDefault(); go(1); break;
+      case 'ArrowLeft':  case 'PageUp':   e.preventDefault(); go(-1); break;
       case 'f': toggleFavourite(); break;
       case 's': shuffle(); break;
-      case 'Escape': el.search.value = ''; state.query = ''; rebuildView(); break;
+      case 'Escape':
+        if (!el.aboutBackdrop.hidden) { closeAbout(); break; }
+        el.search.value = ''; state.query = ''; rebuildView(); break;
     }
   });
 
