@@ -2307,259 +2307,259 @@
     {
       "id": "patate",
       "category": "Food & Shopping",
-      "italian": "Patate",
+      "italian": "Le patate",
       "english": "Potatoes",
       "notes": "A staple vegetable, feminine plural in Italian"
     },
     {
       "id": "carote",
       "category": "Food & Shopping",
-      "italian": "Carote",
+      "italian": "Le carote",
       "english": "Carrots",
       "notes": "Common vegetable, used in soups and salads"
     },
     {
       "id": "insalata",
       "category": "Food & Shopping",
-      "italian": "Insalata",
+      "italian": "L'insalata",
       "english": "Lettuce / salad",
       "notes": "Also means a salad in general"
     },
     {
       "id": "spinaci",
       "category": "Food & Shopping",
-      "italian": "Spinaci",
+      "italian": "Gli spinaci",
       "english": "Spinach",
       "notes": "Masculine plural noun"
     },
     {
       "id": "melanzane",
       "category": "Food & Shopping",
-      "italian": "Melanzane",
+      "italian": "Le melanzane",
       "english": "Aubergines",
       "notes": "Classic in parmigiana di melanzane"
     },
     {
       "id": "zucchine",
       "category": "Food & Shopping",
-      "italian": "Zucchine",
+      "italian": "Le zucchine",
       "english": "Courgettes",
       "notes": "Common summer vegetable"
     },
     {
       "id": "peperoni",
       "category": "Food & Shopping",
-      "italian": "Peperoni",
+      "italian": "I peperoni",
       "english": "Bell peppers",
       "notes": "Not to be confused with peperoncini (chillies)"
     },
     {
       "id": "cetriolo",
       "category": "Food & Shopping",
-      "italian": "Cetriolo",
+      "italian": "Il cetriolo",
       "english": "Cucumber",
       "notes": "Used in salads"
     },
     {
       "id": "funghi",
       "category": "Food & Shopping",
-      "italian": "Funghi",
+      "italian": "Gli funghi",
       "english": "Mushrooms",
       "notes": "Great with pasta or risotto"
     },
     {
       "id": "broccoli",
       "category": "Food & Shopping",
-      "italian": "Broccoli",
+      "italian": "I broccoli",
       "english": "Broccoli",
       "notes": "Invariable noun"
     },
     {
       "id": "fagioli",
       "category": "Food & Shopping",
-      "italian": "Fagioli",
+      "italian": "I fagioli",
       "english": "Beans",
       "notes": "Usually plural; also the name of a soup (minestrone)"
     },
     {
       "id": "lenticchie",
       "category": "Food & Shopping",
-      "italian": "Lenticchie",
+      "italian": "Le lenticchie",
       "english": "Lentils",
       "notes": "Traditional staple, eaten on New Year's Eve for luck"
     },
     {
       "id": "ceci",
       "category": "Food & Shopping",
-      "italian": "Ceci",
+      "italian": "I ceci",
       "english": "Chickpeas",
       "notes": "Used in soups and salads"
     },
     {
       "id": "arance",
       "category": "Food & Shopping",
-      "italian": "Arance",
+      "italian": "Le arance",
       "english": "Oranges",
       "notes": "Common citrus fruit"
     },
     {
       "id": "limoni",
       "category": "Food & Shopping",
-      "italian": "Limoni",
+      "italian": "I limoni",
       "english": "Lemons",
       "notes": "Used in cooking, baking and limonata"
     },
     {
       "id": "uva",
       "category": "Food & Shopping",
-      "italian": "Uva",
+      "italian": "L'uva",
       "english": "Grapes",
       "notes": "Grown widely in Italy, often at home"
     },
     {
       "id": "fragole",
       "category": "Food & Shopping",
-      "italian": "Fragole",
+      "italian": "Le fragole",
       "english": "Strawberries",
       "notes": "Popular in spring"
     },
     {
       "id": "pesche",
       "category": "Food & Shopping",
-      "italian": "Pesche",
+      "italian": "Le pesche",
       "english": "Peaches",
       "notes": "Summer stone fruit"
     },
     {
       "id": "prugne",
       "category": "Food & Shopping",
-      "italian": "Prugne",
+      "italian": "Le prugne",
       "english": "Plums",
       "notes": "Summer stone fruit; dried ones are prugne secche"
     },
     {
       "id": "mandorle",
       "category": "Food & Shopping",
-      "italian": "Mandorle",
+      "italian": "Le mandorle",
       "english": "Almonds",
       "notes": "Used in baking and sweets like amaretti"
     },
     {
       "id": "noci",
       "category": "Food & Shopping",
-      "italian": "Noci",
+      "italian": "Le noci",
       "english": "Walnuts",
       "notes": "Common nuts, used in salads and baking"
     },
     {
       "id": "nocciole",
       "category": "Food & Shopping",
-      "italian": "Nocciole",
+      "italian": "Le nocciole",
       "english": "Hazelnuts",
       "notes": "Key ingredient in chocolate and spreads"
     },
     {
       "id": "burro",
       "category": "Food & Shopping",
-      "italian": "Burro",
+      "italian": "Il burro",
       "english": "Butter",
       "notes": "Dairy staple"
     },
     {
       "id": "yogurt",
       "category": "Food & Shopping",
-      "italian": "Yogurt",
+      "italian": "Lo yogurt",
       "english": "Yogurt",
       "notes": "Common breakfast item"
     },
     {
       "id": "prosciutto",
       "category": "Food & Shopping",
-      "italian": "Prosciutto",
+      "italian": "Il prosciutto",
       "english": "Ham",
       "notes": "Cured ham, a classic antipasto"
     },
     {
       "id": "salame",
       "category": "Food & Shopping",
-      "italian": "Salame",
+      "italian": "Il salame",
       "english": "Salami",
       "notes": "Cured sausage, common in sandwich shops"
     },
     {
       "id": "pesce",
       "category": "Food & Shopping",
-      "italian": "Pesce",
+      "italian": "Il pesce",
       "english": "Fish",
       "notes": "The fish market is a pescheria"
     },
     {
       "id": "salmone",
       "category": "Food & Shopping",
-      "italian": "Salmone",
+      "italian": "Il salmone",
       "english": "Salmon",
       "notes": "Often eaten smoked"
     },
     {
       "id": "tonno",
       "category": "Food & Shopping",
-      "italian": "Tonno",
+      "italian": "Il tonno",
       "english": "Tuna",
       "notes": "Pantry staple for pasta and salads"
     },
     {
       "id": "gamberi",
       "category": "Food & Shopping",
-      "italian": "Gamberi",
+      "italian": "I gamberi",
       "english": "Prawns",
       "notes": "Masculine plural noun"
     },
     {
       "id": "zucchero",
       "category": "Food & Shopping",
-      "italian": "Zucchero",
+      "italian": "Lo zucchero",
       "english": "Sugar",
       "notes": "Pantry staple"
     },
     {
       "id": "farina",
       "category": "Food & Shopping",
-      "italian": "Farina",
+      "italian": "La farina",
       "english": "Flour",
       "notes": "Used for baking and thickening sauces"
     },
     {
       "id": "miele",
       "category": "Food & Shopping",
-      "italian": "Miele",
+      "italian": "Il miele",
       "english": "Honey",
       "notes": "Often paired with yogurt or cheese"
     },
     {
       "id": "aceto",
       "category": "Food & Shopping",
-      "italian": "Aceto",
+      "italian": "L'aceto",
       "english": "Vinegar",
       "notes": "Balsamic (aceto balsamico) is the famous one"
     },
     {
       "id": "olive",
       "category": "Food & Shopping",
-      "italian": "Olive",
+      "italian": "Le olive",
       "english": "Olives",
       "notes": "A staple of the antipasto table"
     },
     {
       "id": "biscotti",
       "category": "Food & Shopping",
-      "italian": "Biscotti",
+      "italian": "I biscotti",
       "english": "Biscuits",
       "notes": "Often dipped in coffee or cappuccino"
     },
     {
       "id": "marmellata",
       "category": "Food & Shopping",
-      "italian": "Marmellata",
+      "italian": "La marmellata",
       "english": "Jam",
       "notes": "Sweet spread for breakfast"
     },
@@ -4659,21 +4659,21 @@
     {
       "id": "casa",
       "category": "Home & Household",
-      "italian": "Casa",
+      "italian": "La casa",
       "english": "House",
       "notes": "A house or home"
     },
     {
       "id": "cucina",
       "category": "Home & Household",
-      "italian": "Cucina",
+      "italian": "La cucina",
       "english": "Kitchen",
       "notes": "The kitchen"
     },
     {
       "id": "bagno",
       "category": "Home & Household",
-      "italian": "Bagno",
+      "italian": "Il bagno",
       "english": "Bathroom",
       "notes": "The bathroom"
     },
@@ -4687,77 +4687,77 @@
     {
       "id": "giardino_din",
       "category": "Home & Household",
-      "italian": "Giardino",
+      "italian": "Il giardino",
       "english": "Garden",
       "notes": "Outdoor garden area"
     },
     {
       "id": "letto",
       "category": "Home & Household",
-      "italian": "Letto",
+      "italian": "Il letto",
       "english": "Bed",
       "notes": "A bed"
     },
     {
       "id": "tavolo",
       "category": "Home & Household",
-      "italian": "Tavolo",
+      "italian": "Il tavolo",
       "english": "Table",
       "notes": "A table"
     },
     {
       "id": "sedia",
       "category": "Home & Household",
-      "italian": "Sedia",
+      "italian": "La sedia",
       "english": "Chair",
       "notes": "A chair"
     },
     {
       "id": "divano",
       "category": "Home & Household",
-      "italian": "Divano",
+      "italian": "Il divano",
       "english": "Sofa",
       "notes": "A sofa or couch"
     },
     {
       "id": "doccia",
       "category": "Home & Household",
-      "italian": "Doccia",
+      "italian": "La doccia",
       "english": "Shower room",
       "notes": "Can also refer to the shower itself"
     },
     {
       "id": "frigorifero",
       "category": "Home & Household",
-      "italian": "Frigorifero",
+      "italian": "Il frigorifero",
       "english": "Fridge",
       "notes": "A refrigerator"
     },
     {
       "id": "soggiorno",
       "category": "Home & Household",
-      "italian": "Soggiorno",
+      "italian": "Il soggiorno",
       "english": "Living room",
       "notes": "Main living area of a house"
     },
     {
       "id": "salotto",
       "category": "Home & Household",
-      "italian": "Salotto",
+      "italian": "Il salotto",
       "english": "Lounge",
       "notes": "Often used interchangeably with living room"
     },
     {
       "id": "forno",
       "category": "Home & Household",
-      "italian": "Forno",
+      "italian": "Il forno",
       "english": "Oven",
       "notes": "A kitchen oven"
     },
     {
       "id": "microonde",
       "category": "Home & Household",
-      "italian": "Microonde",
+      "italian": "Il microonde",
       "english": "Microwave",
       "notes": "A microwave oven"
     },
@@ -4771,28 +4771,28 @@
     {
       "id": "bollitore",
       "category": "Home & Household",
-      "italian": "Bollitore",
+      "italian": "Il bollitore",
       "english": "Kettle",
       "notes": "Useful for tea and coffee"
     },
     {
       "id": "lavastoviglie",
       "category": "Home & Household",
-      "italian": "Lavastoviglie",
+      "italian": "La lavastoviglie",
       "english": "Dishwasher",
       "notes": "Kitchen appliance"
     },
     {
       "id": "congelatore",
       "category": "Home & Household",
-      "italian": "Congelatore",
+      "italian": "Il congelatore",
       "english": "Freezer",
       "notes": "A freezer"
     },
     {
       "id": "tostapane",
       "category": "Home & Household",
-      "italian": "Tostapane",
+      "italian": "Il tostapane",
       "english": "Toaster",
       "notes": "Toasts bread"
     },
@@ -4806,196 +4806,196 @@
     {
       "id": "lavello",
       "category": "Home & Household",
-      "italian": "Lavello",
+      "italian": "Il lavello",
       "english": "Sink",
       "notes": "Kitchen sink"
     },
     {
       "id": "rubinetto",
       "category": "Home & Household",
-      "italian": "Rubinetto",
+      "italian": "Il rubinetto",
       "english": "Tap",
       "notes": "Kitchen tap"
     },
     {
       "id": "pentola",
       "category": "Home & Household",
-      "italian": "Pentola",
+      "italian": "La pentola",
       "english": "Pot",
       "notes": "Used for boiling and cooking"
     },
     {
       "id": "padella",
       "category": "Home & Household",
-      "italian": "Padella",
+      "italian": "La padella",
       "english": "Frying pan",
       "notes": "Useful for cooking eggs"
     },
     {
       "id": "coltello",
       "category": "Home & Household",
-      "italian": "Coltello",
+      "italian": "Il coltello",
       "english": "Knife",
       "notes": "Essential kitchen tool"
     },
     {
       "id": "forchetta",
       "category": "Home & Household",
-      "italian": "Forchetta",
+      "italian": "La forchetta",
       "english": "Fork",
       "notes": "Common utensil"
     },
     {
       "id": "cucchiaio",
       "category": "Home & Household",
-      "italian": "Cucchiaio",
+      "italian": "Il cucchiaio",
       "english": "Spoon",
       "notes": "Common utensil"
     },
     {
       "id": "piatto",
       "category": "Home & Household",
-      "italian": "Piatto",
+      "italian": "Il piatto",
       "english": "Plate",
       "notes": "Used for serving food"
     },
     {
       "id": "bicchiere",
       "category": "Home & Household",
-      "italian": "Bicchiere",
+      "italian": "Il bicchiere",
       "english": "Glass",
       "notes": "For drinks"
     },
     {
       "id": "armadio",
       "category": "Home & Household",
-      "italian": "Armadio",
+      "italian": "L'armadio",
       "english": "Wardrobe",
       "notes": "A wardrobe or closet"
     },
     {
       "id": "specchio",
       "category": "Home & Household",
-      "italian": "Specchio",
+      "italian": "Lo specchio",
       "english": "Mirror",
       "notes": "A mirror"
     },
     {
       "id": "lampada",
       "category": "Home & Household",
-      "italian": "Lampada",
+      "italian": "La lampada",
       "english": "Lamp",
       "notes": "A table or floor lamp"
     },
     {
       "id": "scrivania",
       "category": "Home & Household",
-      "italian": "Scrivania",
+      "italian": "La scrivania",
       "english": "Desk",
       "notes": "A writing or computer desk"
     },
     {
       "id": "libreria",
       "category": "Home & Household",
-      "italian": "Libreria",
+      "italian": "La libreria",
       "english": "Bookcase",
       "notes": "A bookshelf or bookcase"
     },
     {
       "id": "corridoio",
       "category": "Home & Household",
-      "italian": "Corridoio",
+      "italian": "Il corridoio",
       "english": "Hallway",
       "notes": "A corridor connecting rooms"
     },
     {
       "id": "ingresso",
       "category": "Home & Household",
-      "italian": "Ingresso",
+      "italian": "L'ingresso",
       "english": "Entrance hall",
       "notes": "The entrance area of a house"
     },
     {
       "id": "coperchio",
       "category": "Home & Household",
-      "italian": "Coperchio",
+      "italian": "Il coperchio",
       "english": "Lid",
       "notes": "Fits on a pan or pot"
     },
     {
       "id": "tagliere",
       "category": "Home & Household",
-      "italian": "Tagliere",
+      "italian": "Il tagliere",
       "english": "Chopping board",
       "notes": "Used when preparing food"
     },
     {
       "id": "tavolino",
       "category": "Home & Household",
-      "italian": "Tavolino",
+      "italian": "Il tavolino",
       "english": "Coffee table",
       "notes": "A small table"
     },
     {
       "id": "poltrona",
       "category": "Home & Household",
-      "italian": "Poltrona",
+      "italian": "La poltrona",
       "english": "Armchair",
       "notes": "A comfortable chair"
     },
     {
       "id": "panca",
       "category": "Home & Household",
-      "italian": "Panca",
+      "italian": "La panca",
       "english": "Bench",
       "notes": "A bench"
     },
     {
       "id": "cassettiera",
       "category": "Home & Household",
-      "italian": "Cassettiera",
+      "italian": "La cassettiera",
       "english": "Chest of drawers",
       "notes": "A drawer unit"
     },
     {
       "id": "comodino",
       "category": "Home & Household",
-      "italian": "Comodino",
+      "italian": "Il comodino",
       "english": "Bedside table",
       "notes": "A bedside cabinet or table"
     },
     {
       "id": "mensola",
       "category": "Home & Household",
-      "italian": "Mensola",
+      "italian": "La mensola",
       "english": "Shelf",
       "notes": "A wall shelf"
     },
     {
       "id": "scaffale",
       "category": "Home & Household",
-      "italian": "Scaffale",
+      "italian": "Lo scaffale",
       "english": "Shelving unit",
       "notes": "Useful for storage"
     },
     {
       "id": "mobile",
       "category": "Home & Household",
-      "italian": "Mobile",
+      "italian": "Il mobile",
       "english": "Piece of furniture",
       "notes": "General word for furniture item"
     },
     {
       "id": "appendiabiti",
       "category": "Home & Household",
-      "italian": "Appendiabiti",
+      "italian": "L'appendiabiti",
       "english": "Coat rack",
       "notes": "For hanging coats"
     },
     {
       "id": "credenza",
       "category": "Home & Household",
-      "italian": "Credenza",
+      "italian": "La credenza",
       "english": "Sideboard",
       "notes": "Dining room storage furniture"
     },
@@ -5009,21 +5009,21 @@
     {
       "id": "dispensa",
       "category": "Home & Household",
-      "italian": "Dispensa",
+      "italian": "La dispensa",
       "english": "Pantry",
       "notes": "Room or cupboard for food storage"
     },
     {
       "id": "lavanderia",
       "category": "Home & Household",
-      "italian": "Lavanderia",
+      "italian": "La lavanderia",
       "english": "Utility room",
       "notes": "Laundry or utility room"
     },
     {
       "id": "studio",
       "category": "Home & Household",
-      "italian": "Studio",
+      "italian": "Lo studio",
       "english": "Study",
       "notes": "Home office or study"
     },
@@ -5044,21 +5044,21 @@
     {
       "id": "cantina",
       "category": "Home & Household",
-      "italian": "Cantina",
+      "italian": "La cantina",
       "english": "Cellar",
       "notes": "Basement storage area"
     },
     {
       "id": "soffitta",
       "category": "Home & Household",
-      "italian": "Soffitta",
+      "italian": "La soffitta",
       "english": "Attic",
       "notes": "Storage area beneath the roof"
     },
     {
       "id": "garage",
       "category": "Home & Household",
-      "italian": "Garage",
+      "italian": "Il garage",
       "english": "Garage",
       "notes": "Covered area for a vehicle"
     },
@@ -7116,280 +7116,280 @@
     {
       "id": "testa",
       "category": "Health & Body",
-      "italian": "Testa",
+      "italian": "La testa",
       "english": "Head",
       "notes": "The head"
     },
     {
       "id": "occhio",
       "category": "Health & Body",
-      "italian": "Occhio",
+      "italian": "L'occhio",
       "english": "Eye",
       "notes": "Singular form"
     },
     {
       "id": "bocca",
       "category": "Health & Body",
-      "italian": "Bocca",
+      "italian": "La bocca",
       "english": "Mouth",
       "notes": "The mouth"
     },
     {
       "id": "naso",
       "category": "Health & Body",
-      "italian": "Naso",
+      "italian": "Il naso",
       "english": "Nose",
       "notes": "The nose"
     },
     {
       "id": "mano",
       "category": "Health & Body",
-      "italian": "Mano",
+      "italian": "La mano",
       "english": "Hand",
       "notes": "The hand"
     },
     {
       "id": "piede",
       "category": "Health & Body",
-      "italian": "Piede",
+      "italian": "Il piede",
       "english": "Foot",
       "notes": "The foot"
     },
     {
       "id": "braccio",
       "category": "Health & Body",
-      "italian": "Braccio",
+      "italian": "Il braccio",
       "english": "Arm",
       "notes": "The arm"
     },
     {
       "id": "gamba",
       "category": "Health & Body",
-      "italian": "Gamba",
+      "italian": "La gamba",
       "english": "Leg",
       "notes": "The leg"
     },
     {
       "id": "ginocchio",
       "category": "Health & Body",
-      "italian": "Ginocchio",
+      "italian": "Il ginocchio",
       "english": "Knee",
       "notes": "The knee"
     },
     {
       "id": "schiena",
       "category": "Health & Body",
-      "italian": "Schiena",
+      "italian": "La schiena",
       "english": "Back",
       "notes": "The back"
     },
     {
       "id": "stomaco",
       "category": "Health & Body",
-      "italian": "Stomaco",
+      "italian": "Lo stomaco",
       "english": "Stomach",
       "notes": "The stomach"
     },
     {
       "id": "pancia",
       "category": "Health & Body",
-      "italian": "Pancia",
+      "italian": "La pancia",
       "english": "Belly, tummy",
       "notes": "The belly (informal)"
     },
     {
       "id": "cuore",
       "category": "Health & Body",
-      "italian": "Cuore",
+      "italian": "Il cuore",
       "english": "Heart",
       "notes": "The heart"
     },
     {
       "id": "dente",
       "category": "Health & Body",
-      "italian": "Dente",
+      "italian": "Il dente",
       "english": "Tooth",
       "notes": "Singular form"
     },
     {
       "id": "dito",
       "category": "Health & Body",
-      "italian": "Dito",
+      "italian": "Il dito",
       "english": "Finger",
       "notes": "A finger"
     },
     {
       "id": "orecchio",
       "category": "Health & Body",
-      "italian": "Orecchio",
+      "italian": "L'orecchio",
       "english": "Ear",
       "notes": "The ear"
     },
     {
       "id": "collo",
       "category": "Health & Body",
-      "italian": "Collo",
+      "italian": "Il collo",
       "english": "Neck",
       "notes": "The neck"
     },
     {
       "id": "spalla",
       "category": "Health & Body",
-      "italian": "Spalla",
+      "italian": "La spalla",
       "english": "Shoulder",
       "notes": "The shoulder"
     },
     {
       "id": "petto",
       "category": "Health & Body",
-      "italian": "Petto",
+      "italian": "Il petto",
       "english": "Chest",
       "notes": "The chest"
     },
     {
       "id": "capelli",
       "category": "Health & Body",
-      "italian": "Capelli",
+      "italian": "I capelli",
       "english": "Hair",
       "notes": "Hair on the head"
     },
     {
       "id": "labbro",
       "category": "Health & Body",
-      "italian": "Labbro",
+      "italian": "Il labbro",
       "english": "Lip",
       "notes": "The lip"
     },
     {
       "id": "lingua",
       "category": "Health & Body",
-      "italian": "Lingua",
+      "italian": "La lingua",
       "english": "Tongue",
       "notes": "Also means 'language'"
     },
     {
       "id": "guancia",
       "category": "Health & Body",
-      "italian": "Guancia",
+      "italian": "La guancia",
       "english": "Cheek",
       "notes": "The cheek"
     },
     {
       "id": "mento",
       "category": "Health & Body",
-      "italian": "Mento",
+      "italian": "Il mento",
       "english": "Chin",
       "notes": "The chin"
     },
     {
       "id": "mascella",
       "category": "Health & Body",
-      "italian": "Mascella",
+      "italian": "La mascella",
       "english": "Jaw",
       "notes": "The jaw"
     },
     {
       "id": "sopracciglio",
       "category": "Health & Body",
-      "italian": "Sopracciglio",
+      "italian": "Il sopracciglio",
       "english": "Eyebrow",
       "notes": "The eyebrow"
     },
     {
       "id": "ciglia",
       "category": "Health & Body",
-      "italian": "Ciglia",
+      "italian": "Le ciglia",
       "english": "Eyelashes",
       "notes": "The eyelashes (plural in Italian)"
     },
     {
       "id": "fronte",
       "category": "Health & Body",
-      "italian": "Fronte",
+      "italian": "Il fronte",
       "english": "Forehead",
       "notes": "The forehead"
     },
     {
       "id": "nuca",
       "category": "Health & Body",
-      "italian": "Nuca",
+      "italian": "La nuca",
       "english": "Nape of the neck",
       "notes": "The back of the neck"
     },
     {
       "id": "pollice",
       "category": "Health & Body",
-      "italian": "Pollice",
+      "italian": "Il pollice",
       "english": "Thumb",
       "notes": "The thumb"
     },
     {
       "id": "unghia",
       "category": "Health & Body",
-      "italian": "Unghia",
+      "italian": "L'unghia",
       "english": "Fingernail",
       "notes": "The fingernail"
     },
     {
       "id": "polso",
       "category": "Health & Body",
-      "italian": "Polso",
+      "italian": "Il polso",
       "english": "Wrist",
       "notes": "The wrist"
     },
     {
       "id": "gomito",
       "category": "Health & Body",
-      "italian": "Gomito",
+      "italian": "Il gomito",
       "english": "Elbow",
       "notes": "The elbow"
     },
     {
       "id": "anca",
       "category": "Health & Body",
-      "italian": "Anca",
+      "italian": "L'anca",
       "english": "Hip",
       "notes": "The hip"
     },
     {
       "id": "caviglia",
       "category": "Health & Body",
-      "italian": "Caviglia",
+      "italian": "La caviglia",
       "english": "Ankle",
       "notes": "The ankle"
     },
     {
       "id": "tallone",
       "category": "Health & Body",
-      "italian": "Tallone",
+      "italian": "Il tallone",
       "english": "Heel",
       "notes": "The heel"
     },
     {
       "id": "coscia",
       "category": "Health & Body",
-      "italian": "Coscia",
+      "italian": "La coscia",
       "english": "Thigh",
       "notes": "The thigh"
     },
     {
       "id": "glutei",
       "category": "Health & Body",
-      "italian": "Glutei",
+      "italian": "I glutei",
       "english": "Buttocks",
       "notes": "The buttocks (plural in Italian)"
     },
     {
       "id": "ascella",
       "category": "Health & Body",
-      "italian": "Ascella",
+      "italian": "L'ascella",
       "english": "Armpit",
       "notes": "The armpit"
     },
     {
       "id": "addome",
       "category": "Health & Body",
-      "italian": "Addome",
+      "italian": "L'addome",
       "english": "Abdomen",
       "notes": "The abdomen (more formal/medical)"
     },
@@ -7403,28 +7403,28 @@
     {
       "id": "costole",
       "category": "Health & Body",
-      "italian": "Costole",
+      "italian": "Le costole",
       "english": "Ribs",
       "notes": "The ribs (plural in Italian)"
     },
     {
       "id": "fegato",
       "category": "Health & Body",
-      "italian": "Fegato",
+      "italian": "Il fegato",
       "english": "Liver",
       "notes": "The liver"
     },
     {
       "id": "polmone",
       "category": "Health & Body",
-      "italian": "Polmone",
+      "italian": "Il polmone",
       "english": "Lung",
       "notes": "The lung"
     },
     {
       "id": "reni",
       "category": "Health & Body",
-      "italian": "Reni",
+      "italian": "I reni",
       "english": "Kidneys",
       "notes": "The kidneys (plural in Italian)"
     },
@@ -8096,14 +8096,14 @@
     {
       "id": "cazzo",
       "category": "Slang",
-      "italian": "Cazzo",
+      "italian": "Il cazzo",
       "english": "Fuck / shit",
       "notes": "THE most common Italian swear word. Very vulgar as an insult, but in some regions (esp. Rome) it is used as a filler or intensifier ('Che cazzo!', 'un cazzo di...'). Avoid in polite or formal settings"
     },
     {
       "id": "coglione",
       "category": "Slang",
-      "italian": "Coglione",
+      "italian": "Il coglione",
       "english": "Dickhead / idiot",
       "notes": "VULGAR insult; literally refers to male anatomy. Also used jokingly among close friends ('che coglione!'). Offensive with strangers"
     },
@@ -8173,14 +8173,14 @@
     {
       "id": "rompiscatole",
       "category": "Slang",
-      "italian": "Rompiscatole",
+      "italian": "Il rompiscatole",
       "english": "Pain in the arse / a nuisance",
       "notes": "Vulgar compound ('tears balls'); informal complaint about an annoying person or thing"
     },
     {
       "id": "stronzate",
       "category": "Slang",
-      "italian": "Stronzate",
+      "italian": "Le stronzate",
       "english": "Bullshit / nonsense",
       "notes": "Vulgar; from 'stronzo' (literally 'big dick', used as 'arsehole'). Common among friends but rude with strangers"
     },
@@ -17684,154 +17684,154 @@
     {
       "id": "maiale",
       "category": "Pets & Animals",
-      "italian": "Maiale",
+      "italian": "Il maiale",
       "english": "Pig",
       "notes": "A farm staple; Italian cold cuts come from it"
     },
     {
       "id": "vitello",
       "category": "Pets & Animals",
-      "italian": "Vitello",
+      "italian": "Il vitello",
       "english": "Calf / veal",
       "notes": "Also the name of the meat"
     },
     {
       "id": "scimmia",
       "category": "Pets & Animals",
-      "italian": "Scimmia",
+      "italian": "La scimmia",
       "english": "Monkey",
       "notes": "A favourite in children's stories and at the zoo"
     },
     {
       "id": "leone",
       "category": "Pets & Animals",
-      "italian": "Leone",
+      "italian": "Il leone",
       "english": "Lion",
       "notes": "The king of the jungle"
     },
     {
       "id": "tigre",
       "category": "Pets & Animals",
-      "italian": "Tigre",
+      "italian": "La tigre",
       "english": "Tiger",
       "notes": ""
     },
     {
       "id": "elefante",
       "category": "Pets & Animals",
-      "italian": "Elefante",
+      "italian": "L'elefante",
       "english": "Elephant",
       "notes": ""
     },
     {
       "id": "giraffa",
       "category": "Pets & Animals",
-      "italian": "Giraffa",
+      "italian": "La giraffa",
       "english": "Giraffe",
       "notes": ""
     },
     {
       "id": "zebra",
       "category": "Pets & Animals",
-      "italian": "Zebra",
+      "italian": "Lo zebra",
       "english": "Zebra",
       "notes": ""
     },
     {
       "id": "canguro",
       "category": "Pets & Animals",
-      "italian": "Canguro",
+      "italian": "Il canguro",
       "english": "Kangaroo",
       "notes": ""
     },
     {
       "id": "koala",
       "category": "Pets & Animals",
-      "italian": "Koala",
+      "italian": "Il koala",
       "english": "Koala",
       "notes": ""
     },
     {
       "id": "panda",
       "category": "Pets & Animals",
-      "italian": "Panda",
+      "italian": "Il panda",
       "english": "Panda",
       "notes": ""
     },
     {
       "id": "cammello",
       "category": "Pets & Animals",
-      "italian": "Cammello",
+      "italian": "Il cammello",
       "english": "Camel",
       "notes": ""
     },
     {
       "id": "gorilla",
       "category": "Pets & Animals",
-      "italian": "Gorilla",
+      "italian": "Il gorilla",
       "english": "Gorilla",
       "notes": ""
     },
     {
       "id": "ippopotamo",
       "category": "Pets & Animals",
-      "italian": "Ippopotamo",
+      "italian": "L'ippopotamo",
       "english": "Hippopotamus",
       "notes": ""
     },
     {
       "id": "coccodrillo",
       "category": "Pets & Animals",
-      "italian": "Coccodrillo",
+      "italian": "Il coccodrillo",
       "english": "Crocodile",
       "notes": "See also the idiom 'lacrime di coccodrillo'"
     },
     {
       "id": "cigno",
       "category": "Pets & Animals",
-      "italian": "Cigno",
+      "italian": "Il cigno",
       "english": "Swan",
       "notes": ""
     },
     {
       "id": "pavone",
       "category": "Pets & Animals",
-      "italian": "Pavone",
+      "italian": "Il pavone",
       "english": "Peacock",
       "notes": ""
     },
     {
       "id": "fenicottero",
       "category": "Pets & Animals",
-      "italian": "Fenicottero",
+      "italian": "Il fenicottero",
       "english": "Flamingo",
       "notes": ""
     },
     {
       "id": "pinguino",
       "category": "Pets & Animals",
-      "italian": "Pinguino",
+      "italian": "Il pinguino",
       "english": "Penguin",
       "notes": ""
     },
     {
       "id": "struzzo",
       "category": "Pets & Animals",
-      "italian": "Struzzo",
+      "italian": "Lo struzzo",
       "english": "Ostrich",
       "notes": ""
     },
     {
       "id": "gamberetto",
       "category": "Pets & Animals",
-      "italian": "Gamberetto",
+      "italian": "Il gamberetto",
       "english": "Shrimp / prawn",
       "notes": ""
     },
     {
       "id": "calamaro",
       "category": "Pets & Animals",
-      "italian": "Calamaro",
+      "italian": "Il calamaro",
       "english": "Squid",
       "notes": "Similar to seppia (cuttlefish)"
     },
@@ -17852,84 +17852,84 @@
     {
       "id": "fooca",
       "category": "Pets & Animals",
-      "italian": "Fooca",
+      "italian": "La fooca",
       "english": "Seal",
       "notes": ""
     },
     {
       "id": "sardina",
       "category": "Pets & Animals",
-      "italian": "Sardina",
+      "italian": "La sardina",
       "english": "Sardine",
       "notes": "A Mediterranean favourite"
     },
     {
       "id": "calabrone",
       "category": "Pets & Animals",
-      "italian": "Calabrone",
+      "italian": "Il calabrone",
       "english": "Hornet",
       "notes": "Bigger than a wasp (vespa)"
     },
     {
       "id": "lucciola",
       "category": "Pets & Animals",
-      "italian": "Lucciola",
+      "italian": "La lucciola",
       "english": "Firefly",
       "notes": "A summer garden favourite"
     },
     {
       "id": "scarafaggio",
       "category": "Pets & Animals",
-      "italian": "Scarafaggio",
+      "italian": "Lo scarafaggio",
       "english": "Cockroach",
       "notes": ""
     },
     {
       "id": "bruco",
       "category": "Pets & Animals",
-      "italian": "Bruco",
+      "italian": "Il bruco",
       "english": "Caterpillar",
       "notes": ""
     },
     {
       "id": "tasso",
       "category": "Pets & Animals",
-      "italian": "Tasso",
+      "italian": "Il tasso",
       "english": "Badger",
       "notes": "Found in the Italian countryside"
     },
     {
       "id": "procione",
       "category": "Pets & Animals",
-      "italian": "Procione",
+      "italian": "Il procione",
       "english": "Raccoon",
       "notes": ""
     },
     {
       "id": "lontra",
       "category": "Pets & Animals",
-      "italian": "Lontra",
+      "italian": "La lontra",
       "english": "Otter",
       "notes": ""
     },
     {
       "id": "castoro",
       "category": "Pets & Animals",
-      "italian": "Castoro",
+      "italian": "Il castoro",
       "english": "Beaver",
       "notes": ""
     },
     {
       "id": "coniglio",
       "category": "Pets & Animals",
-      "italian": "Coniglio",
+      "italian": "Il coniglio",
       "english": "Rabbit",
       "notes": "A popular pet; also a farm animal"
     },
     {
       "id": "criceto",
       "category": "Pets & Animals",
-      "italian": "Criceto",
+      "italian": "Il criceto",
       "english": "Hamster",
       "notes": "A common first pet for children"
     },
@@ -17943,364 +17943,364 @@
     {
       "id": "pappagallo",
       "category": "Pets & Animals",
-      "italian": "Pappagallo",
+      "italian": "Il pappagallo",
       "english": "Parrot",
       "notes": "Kept for its ability to mimic speech"
     },
     {
       "id": "canarino",
       "category": "Pets & Animals",
-      "italian": "Canarino",
+      "italian": "Il canarino",
       "english": "Budgerigar / canary",
       "notes": "A common caged bird"
     },
     {
       "id": "tartaruga",
       "category": "Pets & Animals",
-      "italian": "Tartaruga",
+      "italian": "La tartaruga",
       "english": "Tortoise / turtle",
       "notes": "Tartaruga d'acqua = water turtle"
     },
     {
       "id": "lucertola",
       "category": "Pets & Animals",
-      "italian": "Lucertola",
+      "italian": "La lucertola",
       "english": "Lizard",
       "notes": "A common pet reptile"
     },
     {
       "id": "serpente",
       "category": "Pets & Animals",
-      "italian": "Serpente",
+      "italian": "Il serpente",
       "english": "Snake",
       "notes": "Kept by some reptile enthusiasts"
     },
     {
       "id": "ragno",
       "category": "Pets & Animals",
-      "italian": "Ragno",
+      "italian": "Il ragno",
       "english": "Spider",
       "notes": "Some people keep tarantulas as pets"
     },
     {
       "id": "topo",
       "category": "Pets & Animals",
-      "italian": "Topo",
+      "italian": "Il topo",
       "english": "Mouse / rat",
       "notes": "Topo = mouse; ratto = rat"
     },
     {
       "id": "uccello",
       "category": "Pets & Animals",
-      "italian": "Uccello",
+      "italian": "L'uccello",
       "english": "Bird",
       "notes": "General word for a bird"
     },
     {
       "id": "mucca",
       "category": "Pets & Animals",
-      "italian": "Mucca",
+      "italian": "La mucca",
       "english": "Cow",
       "notes": "Manzo is beef (the meat)"
     },
     {
       "id": "pecora",
       "category": "Pets & Animals",
-      "italian": "Pecora",
+      "italian": "La pecora",
       "english": "Sheep",
       "notes": "Pecora lattea = dairy sheep"
     },
     {
       "id": "agnello",
       "category": "Pets & Animals",
-      "italian": "Agnello",
+      "italian": "L'agnello",
       "english": "Lamb",
       "notes": "Also the name of the spring meat"
     },
     {
       "id": "cavallo",
       "category": "Pets & Animals",
-      "italian": "Cavallo",
+      "italian": "Il cavallo",
       "english": "Horse",
       "notes": "Used for riding and sport"
     },
     {
       "id": "asino",
       "category": "Pets & Animals",
-      "italian": "Asino",
+      "italian": "L'asino",
       "english": "Donkey",
       "notes": "Also heard in the exclamation 'Che casino!'"
     },
     {
       "id": "capra",
       "category": "Pets & Animals",
-      "italian": "Capra",
+      "italian": "La capra",
       "english": "Goat",
       "notes": "Kept for milk on small farms"
     },
     {
       "id": "gallo",
       "category": "Pets & Animals",
-      "italian": "Gallo",
+      "italian": "Il gallo",
       "english": "Rooster",
       "notes": "Famous for crowing at dawn"
     },
     {
       "id": "gallina",
       "category": "Pets & Animals",
-      "italian": "Gallina",
+      "italian": "La gallina",
       "english": "Hen",
       "notes": "Gallina delle uova = laying hen"
     },
     {
       "id": "anatra",
       "category": "Pets & Animals",
-      "italian": "Anatra",
+      "italian": "L'anatra",
       "english": "Duck",
       "notes": "Anatra selvatica = wild duck"
     },
     {
       "id": "oca",
       "category": "Pets & Animals",
-      "italian": "Oca",
+      "italian": "L'oca",
       "english": "Goose",
       "notes": "OCA = also the acronym for the European Commission"
     },
     {
       "id": "tacchino",
       "category": "Pets & Animals",
-      "italian": "Tacchino",
+      "italian": "Il tacchino",
       "english": "Turkey",
       "notes": "A traditional Christmas bird"
     },
     {
       "id": "farfalla",
       "category": "Pets & Animals",
-      "italian": "Farfalla",
+      "italian": "La farfalla",
       "english": "Butterfly",
       "notes": "A garden favourite"
     },
     {
       "id": "coccinella",
       "category": "Pets & Animals",
-      "italian": "Coccinella",
+      "italian": "La coccinella",
       "english": "Ladybird / ladybug",
       "notes": "A lucky charm in Italian gardens"
     },
     {
       "id": "ape",
       "category": "Pets & Animals",
-      "italian": "Ape",
+      "italian": "L'ape",
       "english": "Bee",
       "notes": "Ape regina = queen bee"
     },
     {
       "id": "formica",
       "category": "Pets & Animals",
-      "italian": "Formica",
+      "italian": "La formica",
       "english": "Ant",
       "notes": "Formica formicante = a teetotaler (lit. 'formica-free')"
     },
     {
       "id": "zanzara",
       "category": "Pets & Animals",
-      "italian": "Zanzara",
+      "italian": "La zanzara",
       "english": "Mosquito",
       "notes": "A common summer nuisance"
     },
     {
       "id": "mosca",
       "category": "Pets & Animals",
-      "italian": "Mosca",
+      "italian": "La mosca",
       "english": "Fly",
       "notes": "Mosca domestica = housefly"
     },
     {
       "id": "cavalletta",
       "category": "Pets & Animals",
-      "italian": "Cavalletta",
+      "italian": "La cavalletta",
       "english": "Grasshopper",
       "notes": "Cavalletta = grasshopper; locusta = locust"
     },
     {
       "id": "libellula",
       "category": "Pets & Animals",
-      "italian": "Libellula",
+      "italian": "La libellula",
       "english": "Dragonfly",
       "notes": "Found near ponds"
     },
     {
       "id": "lumaca",
       "category": "Pets & Animals",
-      "italian": "Lumaca",
+      "italian": "La lumaca",
       "english": "Snail",
       "notes": "Garden snail; chiocciola is the edible variety"
     },
     {
       "id": "rospo",
       "category": "Pets & Animals",
-      "italian": "Rospo",
+      "italian": "Il rospo",
       "english": "Toad",
       "notes": "Rospo = toad; rana = frog"
     },
     {
       "id": "rana",
       "category": "Pets & Animals",
-      "italian": "Rana",
+      "italian": "La rana",
       "english": "Frog",
       "notes": "Rane = frogs, a delicacy in some regions"
     },
     {
       "id": "volpe",
       "category": "Pets & Animals",
-      "italian": "Volpe",
+      "italian": "La volpe",
       "english": "Fox",
       "notes": "Found in the Italian countryside"
     },
     {
       "id": "lupo",
       "category": "Pets & Animals",
-      "italian": "Lupo",
+      "italian": "Il lupo",
       "english": "Wolf",
       "notes": "Famous from the idiom 'in bocca al lupo!'"
     },
     {
       "id": "orso",
       "category": "Pets & Animals",
-      "italian": "Orso",
+      "italian": "L'orso",
       "english": "Bear",
       "notes": "Orso bruno = brown bear, found in the Alps"
     },
     {
       "id": "cervo",
       "category": "Pets & Animals",
-      "italian": "Cervo",
+      "italian": "Il cervo",
       "english": "Deer",
       "notes": "Cervo = deer; daino = fallow deer"
     },
     {
       "id": "scoiattolo",
       "category": "Pets & Animals",
-      "italian": "Scoiattolo",
+      "italian": "Lo scoiattolo",
       "english": "Squirrel",
       "notes": "Common in parks and woods"
     },
     {
       "id": "riccio",
       "category": "Pets & Animals",
-      "italian": "Riccio",
+      "italian": "Il riccio",
       "english": "Hedgehog",
       "notes": "Riccio = hedgehog; also slang for a prickly person"
     },
     {
       "id": "passero",
       "category": "Pets & Animals",
-      "italian": "Passero",
+      "italian": "Il passero",
       "english": "Sparrow",
       "notes": "A familiar bird of towns and villages"
     },
     {
       "id": "merlo",
       "category": "Pets & Animals",
-      "italian": "Merlo",
+      "italian": "Il merlo",
       "english": "Blackbird",
       "notes": "A favourite of birdsong at Easter"
     },
     {
       "id": "rondine",
       "category": "Pets & Animals",
-      "italian": "Rondine",
+      "italian": "La rondine",
       "english": "Swallow",
       "notes": "Migratory; nests under eaves"
     },
     {
       "id": "piccione",
       "category": "Pets & Animals",
-      "italian": "Piccione",
+      "italian": "Il piccione",
       "english": "Pigeon",
       "notes": "A familiar sight in Italian squares"
     },
     {
       "id": "cornacchia",
       "category": "Pets & Animals",
-      "italian": "Cornacchia",
+      "italian": "La cornacchia",
       "english": "Crow / magpie",
       "notes": "Cornacchia nera = magpie"
     },
     {
       "id": "gufo",
       "category": "Pets & Animals",
-      "italian": "Gufo",
+      "italian": "Il gufo",
       "english": "Owl",
       "notes": "Gufo = owl; civetta = little owl"
     },
     {
       "id": "aquila",
       "category": "Pets & Animals",
-      "italian": "Aquila",
+      "italian": "L'aquila",
       "english": "Eagle",
       "notes": "An emblem of Italy (aquila romana)"
     },
     {
       "id": "colomba",
       "category": "Pets & Animals",
-      "italian": "Colomba",
+      "italian": "La colomba",
       "english": "Dove",
       "notes": "Colomba di Pasqua = the traditional Easter cake"
     },
     {
       "id": "delfino",
       "category": "Pets & Animals",
-      "italian": "Delfino",
+      "italian": "Il delfino",
       "english": "Dolphin",
       "notes": "Delfino = dolphin; also a place name"
     },
     {
       "id": "balena",
       "category": "Pets & Animals",
-      "italian": "Balena",
+      "italian": "La balena",
       "english": "Whale",
       "notes": "Balena = whale; capodoglio = sperm whale"
     },
     {
       "id": "squalo",
       "category": "Pets & Animals",
-      "italian": "Squalo",
+      "italian": "Lo squalo",
       "english": "Shark",
       "notes": "Squalo balena = whale shark"
     },
     {
       "id": "medusa",
       "category": "Pets & Animals",
-      "italian": "Medusa",
+      "italian": "La medusa",
       "english": "Jellyfish",
       "notes": "Medusa also refers to the snakes in hair (Medusa)"
     },
     {
       "id": "granchio",
       "category": "Pets & Animals",
-      "italian": "Granchio",
+      "italian": "Il granchio",
       "english": "Crab",
       "notes": "Granchio di mare = sea crab"
     },
     {
       "id": "polpo",
       "category": "Pets & Animals",
-      "italian": "Polpo",
+      "italian": "Il polpo",
       "english": "Octopus",
       "notes": "Polpo alla luciana = a classic Venetian dish"
     },
     {
       "id": "seppia",
       "category": "Pets & Animals",
-      "italian": "Seppia",
+      "italian": "La seppia",
       "english": "Cuttlefish",
       "notes": "Inchiostro di seppia = cuttlefish ink pasta"
     },
     {
       "id": "aragosta",
       "category": "Pets & Animals",
-      "italian": "Aragosta",
+      "italian": "L'aragosta",
       "english": "Lobster",
       "notes": "Aragosta = lobster; astice = crayfish"
     },
