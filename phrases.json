@@ -12063,9 +12063,9 @@
           "label": "Presente",
           "en": "Present",
           "forms": {
-            "io": "cambo",
+            "io": "cambio",
             "tu": "cambi",
-            "lui": "camba",
+            "lui": "cambia",
             "noi": "cambiamo",
             "voi": "cambate",
             "loro": "cambano"
@@ -12075,12 +12075,12 @@
           "label": "Passato prossimo",
           "en": "Present perfect",
           "forms": {
-            "io": "ho cambato",
-            "tu": "hai cambato",
-            "lui": "ha cambato",
-            "noi": "abbiamo cambato",
-            "voi": "avete cambato",
-            "loro": "hanno cambato"
+            "io": "ho cambiato",
+            "tu": "hai cambiato",
+            "lui": "ha cambiato",
+            "noi": "abbiamo cambiato",
+            "voi": "avete cambiato",
+            "loro": "hanno cambiato"
           }
         },
         "imperfetto": {
@@ -15384,9 +15384,9 @@
           "label": "Presente",
           "en": "Present",
           "forms": {
-            "io": "lasco",
+            "io": "lascio",
             "tu": "lasci",
-            "lui": "lasca",
+            "lui": "lascia",
             "noi": "lasciamo",
             "voi": "lascate",
             "loro": "lascano"
@@ -15396,12 +15396,12 @@
           "label": "Passato prossimo",
           "en": "Present perfect",
           "forms": {
-            "io": "ho lascato",
-            "tu": "hai lascato",
-            "lui": "ha lascato",
-            "noi": "abbiamo lascato",
-            "voi": "avete lascato",
-            "loro": "hanno lascato"
+            "io": "ho lasciato",
+            "tu": "hai lasciato",
+            "lui": "ha lasciato",
+            "noi": "abbiamo lasciato",
+            "voi": "avete lasciato",
+            "loro": "hanno lasciato"
           }
         },
         "imperfetto": {
@@ -16680,9 +16680,9 @@
           "label": "Presente",
           "en": "Present",
           "forms": {
-            "io": "passeggo",
+            "io": "passeggio",
             "tu": "passeggi",
-            "lui": "passegga",
+            "lui": "passeggia",
             "noi": "passeggiamo",
             "voi": "passeggate",
             "loro": "passeggano"
@@ -16692,12 +16692,12 @@
           "label": "Passato prossimo",
           "en": "Present perfect",
           "forms": {
-            "io": "ho passeggato",
-            "tu": "hai passeggato",
-            "lui": "ha passeggato",
-            "noi": "abbiamo passeggato",
-            "voi": "avete passeggato",
-            "loro": "hanno passeggato"
+            "io": "ho passeggiato",
+            "tu": "hai passeggiato",
+            "lui": "ha passeggiato",
+            "noi": "abbiamo passeggiato",
+            "voi": "avete passeggiato",
+            "loro": "hanno passeggiato"
           }
         },
         "imperfetto": {
@@ -18567,12 +18567,12 @@
           "label": "Imperfetto",
           "en": "Imperfect",
           "forms": {
-            "io": "scoprivevo",
-            "tu": "scoprivevi",
-            "lui": "scopriveva",
-            "noi": "scoprivevamo",
-            "voi": "scoprivevate",
-            "loro": "scoprivevano"
+            "io": "scoprivo",
+            "tu": "scoprivi",
+            "lui": "scopriva",
+            "noi": "scoprivamo",
+            "voi": "scoprivate",
+            "loro": "scoprivano"
           }
         },
         "futuro_semplice": {
