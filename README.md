@@ -37,7 +37,7 @@ Then open <http://localhost:8000> in your browser.
 
 Serve the app over HTTPS (e.g. GitHub Pages) and use your browser's **Add to Home Screen** / **Install app** option. It then runs fullscreen and works offline.
 
-For step-by-step iPhone instructions, see [INSTALL-IOS.md](INSTALL-IOS.md).
+For step-by-step instructions, see [INSTALL-ANDROID.md](INSTALL-ANDROID.md) or [INSTALL-IOS.md](INSTALL-IOS.md).
 
 ### Keyboard shortcuts
 
