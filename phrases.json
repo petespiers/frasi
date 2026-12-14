@@ -7807,9 +7807,9 @@
       "notes": "Informal description of someone"
     },
     {
-      "id": "una_figata",
+      "id": "figata",
       "category": "Slang",
-      "italian": "Una figata",
+      "italian": "Figata",
       "english": "Awesome / brilliant",
       "notes": "Informal praise for something great"
     },
@@ -7842,9 +7842,9 @@
       "notes": "The diminutive gives a casual, friendly feel"
     },
     {
-      "id": "una_merda",
+      "id": "merda",
       "category": "Slang",
-      "italian": "Una merda!",
+      "italian": "Merda!",
       "english": "Shit!",
       "notes": "Vulgar interjection. Use with caution"
     },
@@ -8075,14 +8075,14 @@
     {
       "id": "cazzo",
       "category": "Slang",
-      "italian": "Il cazzo",
+      "italian": "Cazzo",
       "english": "Fuck / shit",
       "notes": "THE most common Italian swear word. Very vulgar as an insult, but in some regions (esp. Rome) it is used as a filler or intensifier ('Che cazzo!', 'un cazzo di...'). Avoid in polite or formal settings"
     },
     {
       "id": "coglione",
       "category": "Slang",
-      "italian": "Il coglione",
+      "italian": "Coglione",
       "english": "Dickhead / idiot",
       "notes": "VULGAR insult; literally refers to male anatomy. Also used jokingly among close friends ('che coglione!'). Offensive with strangers"
     },
@@ -8159,7 +8159,7 @@
     {
       "id": "stronzate",
       "category": "Slang",
-      "italian": "Le stronzate",
+      "italian": "Stronzate",
       "english": "Bullshit / nonsense",
       "notes": "Vulgar; from 'stronzo' (literally 'big dick', used as 'arsehole'). Common among friends but rude with strangers"
     },
