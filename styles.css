@@ -130,20 +130,6 @@ body {
 
 .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
 .chips::-webkit-scrollbar { display: none; }
-/* edge fades hint that the chips scroll horizontally; classes are toggled
-   by JS depending on scroll position (see updateChipFade in app.js) */
-.chips.fade-r {
-  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent);
-  mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent);
-}
-.chips.fade-l {
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 44px);
-  mask-image: linear-gradient(to right, transparent, #000 44px);
-}
-.chips.fade-l.fade-r {
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 44px, #000 calc(100% - 44px), transparent);
-  mask-image: linear-gradient(to right, transparent, #000 44px, #000 calc(100% - 44px), transparent);
-}
 
 .chip {
   flex: 0 0 auto;

@@ -183,7 +183,6 @@
       });
       el.chips.appendChild(b);
     });
-    updateChipFade();
   }
 
   // centre the selected category chip in the scrollable row; does nothing
@@ -198,15 +197,6 @@
       + (active.getBoundingClientRect().left - c.getBoundingClientRect().left)
       - (c.clientWidth - active.offsetWidth) / 2;
     c.scrollTo({ left: Math.max(0, Math.min(max, target)), behavior: 'smooth' });
-  }
-
-  // fade the chip row edges while there is more content to scroll to,
-  // hinting that the categories scroll horizontally
-  function updateChipFade() {
-    const c = el.chips;
-    const max = c.scrollWidth - c.clientWidth;
-    c.classList.toggle('fade-l', c.scrollLeft > 4);
-    c.classList.toggle('fade-r', c.scrollLeft < max - 4);
   }
 
   function renderCard() {
@@ -529,9 +519,6 @@
       rebuildView();
     }, 140);
   });
-
-  el.chips.addEventListener('scroll', updateChipFade, { passive: true });
-  window.addEventListener('resize', updateChipFade);
 
   // mouse wheel / vertical trackpad scroll moves the category chips sideways
   el.chips.addEventListener('wheel', (e) => {
