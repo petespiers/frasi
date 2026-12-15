@@ -403,7 +403,6 @@
     state.all = state.all.filter(x => x.id !== p.id);
     if (state.favourites.delete(p.id)) save(LS.fav, [...state.favourites]);
     rebuildView();   // clamps state.pos if the list shrank
-    toast('Deleted from Custom.');
   }
 
   function toggleFavourite() {
@@ -577,7 +576,7 @@
 
   function saveCustomPhrase() {
     const italian = el.addItalian.value.replace(/[\r\n]+/g, ' ').trim();
-    if (!italian) { toast('The Italian phrase is required.'); el.addItalian.focus(); return; }
+    if (!italian) return;   // silently ignore invalid input
     const category = 'Custom';   // custom phrases always live in their own category
     const phrase = {
       id: `custom_${Date.now()}`,
@@ -592,10 +591,16 @@
     state.custom.push(phrase);
     save(LS.custom, state.custom);
     state.all.push(phrase);
+    // switch to the Custom category so the new phrase is on screen
+    state.category = category;
+    state.pos = 0;
+    save(LS.cat, category);
     rebuildView();
+    // scroll the newly selected Custom chip fully into view (same as tapping it)
+    const active = el.chips.querySelector('[aria-pressed="true"]');
+    if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
     clearAddForm();
     closeAdd();
-    toast(`Added to ${category}.`);
   }
 
   el.btnAdd.addEventListener('click', openAdd);
