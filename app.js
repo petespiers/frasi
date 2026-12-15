@@ -113,13 +113,13 @@
   /* ---------- filtering ---------- */
   function categories() {
     const set = new Set(state.all.map(p => p.category));
-    set.add('Custom');   // always present, even while empty
+    set.add('My Phrases');   // always present, even while empty
     const cats = ['All', ...[...set].sort((a, b) => a.localeCompare(b))];
-    // pin the Custom category just after Verbs rather than in alphabetical position
+    // pin the My Phrases category just after Verbs rather than in alphabetical position
     const verbs = cats.indexOf('Verbs');
     if (verbs !== -1) {
-      cats.splice(cats.indexOf('Custom'), 1);
-      cats.splice(verbs + 1, 0, 'Custom');
+      cats.splice(cats.indexOf('My Phrases'), 1);
+      cats.splice(verbs + 1, 0, 'My Phrases');
     }
     return cats;
   }
@@ -396,7 +396,7 @@
     save(LS.fav, [...state.favourites]);
   }
 
-  // remove a user-added phrase from the Custom category
+  // remove a user-added phrase from the My Phrases category
   function deleteCustomPhrase(p) {
     if (!p || !p.custom) return;
     state.custom = state.custom.filter(c => c.id !== p.id);
@@ -590,7 +590,7 @@
   function saveCustomPhrase() {
     const italian = el.addItalian.value.replace(/[\r\n]+/g, ' ').trim();
     if (!italian) { flashError(el.addItalian); return; }   // cue + ignore invalid input
-    const category = 'Custom';   // custom phrases always live in their own category
+    const category = 'My Phrases';   // user-added phrases always live in their own category
     const phrase = {
       id: `custom_${Date.now()}`,
       category,
@@ -604,7 +604,7 @@
     state.custom.push(phrase);
     save(LS.custom, state.custom);
     state.all.push(phrase);
-    // switch to the Custom category so the new phrase is on screen
+    // switch to the My Phrases category so the new phrase is on screen
     state.category = category;
     state.pos = 0;
     save(LS.cat, category);
@@ -614,7 +614,7 @@
     // clamped position from rebuildView
     const idx = state.view.indexOf(phrase);
     if (idx >= 0) { state.pos = idx; render(); }
-    // jump straight to the Custom chip (no smooth scroll — it feels jarring here)
+    // jump straight to the My Phrases chip (no smooth scroll — it feels jarring here)
     centerChip(false);
     clearAddForm();
     closeAdd();
@@ -671,9 +671,15 @@
             .setAttribute('content', theme === 'dark' ? '#0e1116' : '#f4f5f7');
 
     state.favourites = new Set(load(LS.fav, []));
-    state.category   = load(LS.cat, 'All');
     state.revealed   = load(LS.reveal, false) === true;
-    state.custom     = normalise(load(LS.custom, [])).map(p => ({ ...p, custom: true }));
+    // migrate phrases saved under the old 'Custom' category name
+    state.custom = normalise(load(LS.custom, [])).map(p => ({
+      ...p,
+      category: p.category === 'Custom' ? 'My Phrases' : p.category,
+      custom: true,
+    }));
+    state.category = load(LS.cat, 'All');
+    if (state.category === 'Custom') { state.category = 'My Phrases'; save(LS.cat, state.category); }
 
     await loadPhrases();
 
