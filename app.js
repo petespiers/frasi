@@ -578,9 +578,16 @@
     ta.addEventListener('input', () => autoGrow(ta));
   });
 
+  // flash a field's background red to cue invalid input
+  function flashError(ta) {
+    ta.classList.remove('flash-error');
+    void ta.offsetWidth;   // force reflow so the animation restarts
+    ta.classList.add('flash-error');
+  }
+
   function saveCustomPhrase() {
     const italian = el.addItalian.value.replace(/[\r\n]+/g, ' ').trim();
-    if (!italian) return;   // silently ignore invalid input
+    if (!italian) { flashError(el.addItalian); return; }   // cue + ignore invalid input
     const category = 'Custom';   // custom phrases always live in their own category
     const phrase = {
       id: `custom_${Date.now()}`,

@@ -376,6 +376,12 @@ kbd {
 .add-field textarea { resize: none; min-height: var(--tap); line-height: calc(var(--tap) - 20px); }
 .add-field input:focus,
 .add-field textarea:focus { outline: 2px solid var(--accent); }
+/* red flash cue when Save is pressed with an empty Italian field */
+.add-field textarea.flash-error { animation: flash-error .5s ease-out; }
+@keyframes flash-error {
+  from { background: rgba(229, 72, 77, .45); }
+  to { background: var(--surface-2); }
+}
 .add-actions { display: flex; gap: 8px; align-items: center; margin-top: 2px; }
 
 /* ---------- bottom controls ---------- */
