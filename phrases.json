@@ -1311,237 +1311,6 @@
       "notes": "A nice compliment to the restaurant"
     },
     {
-      "id": "patate",
-      "category": "Food & Shopping",
-      "italian": "Patate",
-      "english": "Potatoes",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "carote",
-      "category": "Food & Shopping",
-      "italian": "Carote",
-      "english": "Carrots",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "insalata",
-      "category": "Food & Shopping",
-      "italian": "Insalata",
-      "english": "Lettuce / salad",
-      "notes": "Feminine"
-    },
-    {
-      "id": "spinaci",
-      "category": "Food & Shopping",
-      "italian": "Spinaci",
-      "english": "Spinach",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "melanzane",
-      "category": "Food & Shopping",
-      "italian": "Melanzane",
-      "english": "Aubergines",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "zucchine",
-      "category": "Food & Shopping",
-      "italian": "Zucchine",
-      "english": "Courgettes",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "peperoni",
-      "category": "Food & Shopping",
-      "italian": "Peperoni",
-      "english": "Bell peppers",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "cetriolo",
-      "category": "Food & Shopping",
-      "italian": "Cetriolo",
-      "english": "Cucumber",
-      "notes": "Masculine"
-    },
-    {
-      "id": "funghi",
-      "category": "Food & Shopping",
-      "italian": "Funghi",
-      "english": "Mushrooms",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "broccoli",
-      "category": "Food & Shopping",
-      "italian": "Broccoli",
-      "english": "Broccoli",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "fagioli",
-      "category": "Food & Shopping",
-      "italian": "Fagioli",
-      "english": "Beans",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "lenticchie",
-      "category": "Food & Shopping",
-      "italian": "Lenticchie",
-      "english": "Lentils",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "ceci",
-      "category": "Food & Shopping",
-      "italian": "Ceci",
-      "english": "Chickpeas",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "arance",
-      "category": "Food & Shopping",
-      "italian": "Arance",
-      "english": "Oranges",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "limoni",
-      "category": "Food & Shopping",
-      "italian": "Limoni",
-      "english": "Lemons",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "uva",
-      "category": "Food & Shopping",
-      "italian": "Uva",
-      "english": "Grapes",
-      "notes": "Feminine"
-    },
-    {
-      "id": "fragole",
-      "category": "Food & Shopping",
-      "italian": "Fragole",
-      "english": "Strawberries",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "pesche",
-      "category": "Food & Shopping",
-      "italian": "Pesche",
-      "english": "Peaches",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "prugne",
-      "category": "Food & Shopping",
-      "italian": "Prugne",
-      "english": "Plums",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "mandorle",
-      "category": "Food & Shopping",
-      "italian": "Mandorle",
-      "english": "Almonds",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "noci",
-      "category": "Food & Shopping",
-      "italian": "Noci",
-      "english": "Walnuts",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "nocciole",
-      "category": "Food & Shopping",
-      "italian": "Nocciole",
-      "english": "Hazelnuts",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "burro",
-      "category": "Food & Shopping",
-      "italian": "Burro",
-      "english": "Butter",
-      "notes": "Masculine"
-    },
-    {
-      "id": "yogurt",
-      "category": "Food & Shopping",
-      "italian": "Yogurt",
-      "english": "Yogurt",
-      "notes": "Masculine"
-    },
-    {
-      "id": "prosciutto",
-      "category": "Food & Shopping",
-      "italian": "Prosciutto",
-      "english": "Ham",
-      "notes": "Masculine"
-    },
-    {
-      "id": "salame",
-      "category": "Food & Shopping",
-      "italian": "Salame",
-      "english": "Salami",
-      "notes": "Masculine"
-    },
-    {
-      "id": "pesce",
-      "category": "Food & Shopping",
-      "italian": "Pesce",
-      "english": "Fish",
-      "notes": "Masculine"
-    },
-    {
-      "id": "salmone",
-      "category": "Food & Shopping",
-      "italian": "Salmone",
-      "english": "Salmon",
-      "notes": "Masculine"
-    },
-    {
-      "id": "tonno",
-      "category": "Food & Shopping",
-      "italian": "Tonno",
-      "english": "Tuna",
-      "notes": "Masculine"
-    },
-    {
-      "id": "gamberi",
-      "category": "Food & Shopping",
-      "italian": "Gamberi",
-      "english": "Prawns",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "zucchero",
-      "category": "Food & Shopping",
-      "italian": "Zucchero",
-      "english": "Sugar",
-      "notes": "Masculine"
-    },
-    {
-      "id": "farina",
-      "category": "Food & Shopping",
-      "italian": "Farina",
-      "english": "Flour",
-      "notes": "Feminine"
-    },
-    {
-      "id": "miele",
-      "category": "Food & Shopping",
-      "italian": "Miele",
-      "english": "Honey",
-      "notes": "Masculine"
-    },
-    {
       "id": "aceto",
       "category": "Food & Shopping",
       "italian": "Aceto",
@@ -1549,10 +1318,10 @@
       "notes": "Masculine"
     },
     {
-      "id": "olive",
+      "id": "arance",
       "category": "Food & Shopping",
-      "italian": "Olive",
-      "english": "Olives",
+      "italian": "Arance",
+      "english": "Oranges",
       "notes": "Feminine plural"
     },
     {
@@ -1563,11 +1332,242 @@
       "notes": "Masculine plural"
     },
     {
+      "id": "broccoli",
+      "category": "Food & Shopping",
+      "italian": "Broccoli",
+      "english": "Broccoli",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "burro",
+      "category": "Food & Shopping",
+      "italian": "Burro",
+      "english": "Butter",
+      "notes": "Masculine"
+    },
+    {
+      "id": "carote",
+      "category": "Food & Shopping",
+      "italian": "Carote",
+      "english": "Carrots",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "ceci",
+      "category": "Food & Shopping",
+      "italian": "Ceci",
+      "english": "Chickpeas",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "cetriolo",
+      "category": "Food & Shopping",
+      "italian": "Cetriolo",
+      "english": "Cucumber",
+      "notes": "Masculine"
+    },
+    {
+      "id": "fagioli",
+      "category": "Food & Shopping",
+      "italian": "Fagioli",
+      "english": "Beans",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "farina",
+      "category": "Food & Shopping",
+      "italian": "Farina",
+      "english": "Flour",
+      "notes": "Feminine"
+    },
+    {
+      "id": "fragole",
+      "category": "Food & Shopping",
+      "italian": "Fragole",
+      "english": "Strawberries",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "funghi",
+      "category": "Food & Shopping",
+      "italian": "Funghi",
+      "english": "Mushrooms",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "gamberi",
+      "category": "Food & Shopping",
+      "italian": "Gamberi",
+      "english": "Prawns",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "insalata",
+      "category": "Food & Shopping",
+      "italian": "Insalata",
+      "english": "Lettuce / salad",
+      "notes": "Feminine"
+    },
+    {
+      "id": "lenticchie",
+      "category": "Food & Shopping",
+      "italian": "Lenticchie",
+      "english": "Lentils",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "limoni",
+      "category": "Food & Shopping",
+      "italian": "Limoni",
+      "english": "Lemons",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "mandorle",
+      "category": "Food & Shopping",
+      "italian": "Mandorle",
+      "english": "Almonds",
+      "notes": "Feminine plural"
+    },
+    {
       "id": "marmellata",
       "category": "Food & Shopping",
       "italian": "Marmellata",
       "english": "Jam",
       "notes": "Feminine"
+    },
+    {
+      "id": "melanzane",
+      "category": "Food & Shopping",
+      "italian": "Melanzane",
+      "english": "Aubergines",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "miele",
+      "category": "Food & Shopping",
+      "italian": "Miele",
+      "english": "Honey",
+      "notes": "Masculine"
+    },
+    {
+      "id": "nocciole",
+      "category": "Food & Shopping",
+      "italian": "Nocciole",
+      "english": "Hazelnuts",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "noci",
+      "category": "Food & Shopping",
+      "italian": "Noci",
+      "english": "Walnuts",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "olive",
+      "category": "Food & Shopping",
+      "italian": "Olive",
+      "english": "Olives",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "patate",
+      "category": "Food & Shopping",
+      "italian": "Patate",
+      "english": "Potatoes",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "peperoni",
+      "category": "Food & Shopping",
+      "italian": "Peperoni",
+      "english": "Bell peppers",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "pesce",
+      "category": "Food & Shopping",
+      "italian": "Pesce",
+      "english": "Fish",
+      "notes": "Masculine"
+    },
+    {
+      "id": "pesche",
+      "category": "Food & Shopping",
+      "italian": "Pesche",
+      "english": "Peaches",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "prosciutto",
+      "category": "Food & Shopping",
+      "italian": "Prosciutto",
+      "english": "Ham",
+      "notes": "Masculine"
+    },
+    {
+      "id": "prugne",
+      "category": "Food & Shopping",
+      "italian": "Prugne",
+      "english": "Plums",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "salame",
+      "category": "Food & Shopping",
+      "italian": "Salame",
+      "english": "Salami",
+      "notes": "Masculine"
+    },
+    {
+      "id": "salmone",
+      "category": "Food & Shopping",
+      "italian": "Salmone",
+      "english": "Salmon",
+      "notes": "Masculine"
+    },
+    {
+      "id": "spinaci",
+      "category": "Food & Shopping",
+      "italian": "Spinaci",
+      "english": "Spinach",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "tonno",
+      "category": "Food & Shopping",
+      "italian": "Tonno",
+      "english": "Tuna",
+      "notes": "Masculine"
+    },
+    {
+      "id": "uva",
+      "category": "Food & Shopping",
+      "italian": "Uva",
+      "english": "Grapes",
+      "notes": "Feminine"
+    },
+    {
+      "id": "yogurt",
+      "category": "Food & Shopping",
+      "italian": "Yogurt",
+      "english": "Yogurt",
+      "notes": "Masculine"
+    },
+    {
+      "id": "zucchero",
+      "category": "Food & Shopping",
+      "italian": "Zucchero",
+      "english": "Sugar",
+      "notes": "Masculine"
+    },
+    {
+      "id": "zucchine",
+      "category": "Food & Shopping",
+      "italian": "Zucchine",
+      "english": "Courgettes",
+      "notes": "Feminine plural"
     },
     {
       "id": "quanto_costa",
@@ -3845,18 +3845,25 @@
       "notes": "Mostly literary; i loro use 'voi' rarely"
     },
     {
-      "id": "testa",
+      "id": "addome",
       "category": "Health & Body",
-      "italian": "Testa",
-      "english": "Head",
+      "italian": "Addome",
+      "english": "Abdomen",
+      "notes": "Masculine"
+    },
+    {
+      "id": "anca",
+      "category": "Health & Body",
+      "italian": "Anca",
+      "english": "Hip",
       "notes": "Feminine"
     },
     {
-      "id": "occhio",
+      "id": "ascella",
       "category": "Health & Body",
-      "italian": "Occhio",
-      "english": "Eye",
-      "notes": "Masculine"
+      "italian": "Ascella",
+      "english": "Armpit",
+      "notes": "Feminine"
     },
     {
       "id": "bocca",
@@ -3866,27 +3873,6 @@
       "notes": "Feminine"
     },
     {
-      "id": "naso",
-      "category": "Health & Body",
-      "italian": "Naso",
-      "english": "Nose",
-      "notes": "Masculine"
-    },
-    {
-      "id": "mano",
-      "category": "Health & Body",
-      "italian": "Mano",
-      "english": "Hand",
-      "notes": "Feminine"
-    },
-    {
-      "id": "piede",
-      "category": "Health & Body",
-      "italian": "Piede",
-      "english": "Foot",
-      "notes": "Masculine"
-    },
-    {
       "id": "braccio",
       "category": "Health & Body",
       "italian": "Braccio",
@@ -3894,39 +3880,46 @@
       "notes": "Masculine"
     },
     {
-      "id": "gamba",
+      "id": "capelli",
       "category": "Health & Body",
-      "italian": "Gamba",
-      "english": "Leg",
+      "italian": "Capelli",
+      "english": "Hair",
+      "notes": "Masculine plural"
+    },
+    {
+      "id": "caviglia",
+      "category": "Health & Body",
+      "italian": "Caviglia",
+      "english": "Ankle",
       "notes": "Feminine"
     },
     {
-      "id": "ginocchio",
+      "id": "ciglia",
       "category": "Health & Body",
-      "italian": "Ginocchio",
-      "english": "Knee",
+      "italian": "Ciglia",
+      "english": "Eyelashes",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "collo",
+      "category": "Health & Body",
+      "italian": "Collo",
+      "english": "Neck",
       "notes": "Masculine"
     },
     {
-      "id": "schiena",
+      "id": "coscia",
       "category": "Health & Body",
-      "italian": "Schiena",
-      "english": "Back",
+      "italian": "Coscia",
+      "english": "Thigh",
       "notes": "Feminine"
     },
     {
-      "id": "stomaco",
+      "id": "costole",
       "category": "Health & Body",
-      "italian": "Stomaco",
-      "english": "Stomach",
-      "notes": "Masculine"
-    },
-    {
-      "id": "pancia",
-      "category": "Health & Body",
-      "italian": "Pancia",
-      "english": "Belly, tummy",
-      "notes": "Feminine"
+      "italian": "Costole",
+      "english": "Ribs",
+      "notes": "Feminine plural"
     },
     {
       "id": "cuore",
@@ -3950,39 +3943,53 @@
       "notes": "Masculine"
     },
     {
-      "id": "orecchio",
+      "id": "fegato",
       "category": "Health & Body",
-      "italian": "Orecchio",
-      "english": "Ear",
+      "italian": "Fegato",
+      "english": "Liver",
       "notes": "Masculine"
     },
     {
-      "id": "collo",
+      "id": "fronte",
       "category": "Health & Body",
-      "italian": "Collo",
-      "english": "Neck",
+      "italian": "Fronte",
+      "english": "Forehead",
       "notes": "Masculine"
     },
     {
-      "id": "spalla",
+      "id": "gamba",
       "category": "Health & Body",
-      "italian": "Spalla",
-      "english": "Shoulder",
+      "italian": "Gamba",
+      "english": "Leg",
       "notes": "Feminine"
     },
     {
-      "id": "petto",
+      "id": "ginocchio",
       "category": "Health & Body",
-      "italian": "Petto",
-      "english": "Chest",
+      "italian": "Ginocchio",
+      "english": "Knee",
       "notes": "Masculine"
     },
     {
-      "id": "capelli",
+      "id": "glutei",
       "category": "Health & Body",
-      "italian": "Capelli",
-      "english": "Hair",
+      "italian": "Glutei",
+      "english": "Buttocks",
       "notes": "Masculine plural"
+    },
+    {
+      "id": "gomito",
+      "category": "Health & Body",
+      "italian": "Gomito",
+      "english": "Elbow",
+      "notes": "Masculine"
+    },
+    {
+      "id": "guancia",
+      "category": "Health & Body",
+      "italian": "Guancia",
+      "english": "Cheek",
+      "notes": "Feminine"
     },
     {
       "id": "labbro",
@@ -3999,10 +4006,17 @@
       "notes": "Feminine"
     },
     {
-      "id": "guancia",
+      "id": "mano",
       "category": "Health & Body",
-      "italian": "Guancia",
-      "english": "Cheek",
+      "italian": "Mano",
+      "english": "Hand",
+      "notes": "Feminine"
+    },
+    {
+      "id": "mascella",
+      "category": "Health & Body",
+      "italian": "Mascella",
+      "english": "Jaw",
       "notes": "Feminine"
     },
     {
@@ -4013,31 +4027,10 @@
       "notes": "Masculine"
     },
     {
-      "id": "mascella",
+      "id": "naso",
       "category": "Health & Body",
-      "italian": "Mascella",
-      "english": "Jaw",
-      "notes": "Feminine"
-    },
-    {
-      "id": "sopracciglio",
-      "category": "Health & Body",
-      "italian": "Sopracciglio",
-      "english": "Eyebrow",
-      "notes": "Masculine"
-    },
-    {
-      "id": "ciglia",
-      "category": "Health & Body",
-      "italian": "Ciglia",
-      "english": "Eyelashes",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "fronte",
-      "category": "Health & Body",
-      "italian": "Fronte",
-      "english": "Forehead",
+      "italian": "Naso",
+      "english": "Nose",
       "notes": "Masculine"
     },
     {
@@ -4048,101 +4041,45 @@
       "notes": "Feminine"
     },
     {
+      "id": "occhio",
+      "category": "Health & Body",
+      "italian": "Occhio",
+      "english": "Eye",
+      "notes": "Masculine"
+    },
+    {
+      "id": "orecchio",
+      "category": "Health & Body",
+      "italian": "Orecchio",
+      "english": "Ear",
+      "notes": "Masculine"
+    },
+    {
+      "id": "pancia",
+      "category": "Health & Body",
+      "italian": "Pancia",
+      "english": "Belly, tummy",
+      "notes": "Feminine"
+    },
+    {
+      "id": "petto",
+      "category": "Health & Body",
+      "italian": "Petto",
+      "english": "Chest",
+      "notes": "Masculine"
+    },
+    {
+      "id": "piede",
+      "category": "Health & Body",
+      "italian": "Piede",
+      "english": "Foot",
+      "notes": "Masculine"
+    },
+    {
       "id": "pollice",
       "category": "Health & Body",
       "italian": "Pollice",
       "english": "Thumb",
-      "notes": "Masculine"
-    },
-    {
-      "id": "unghia",
-      "category": "Health & Body",
-      "italian": "Unghia",
-      "english": "Fingernail",
-      "notes": "Feminine"
-    },
-    {
-      "id": "polso",
-      "category": "Health & Body",
-      "italian": "Polso",
-      "english": "Wrist",
-      "notes": "Masculine"
-    },
-    {
-      "id": "gomito",
-      "category": "Health & Body",
-      "italian": "Gomito",
-      "english": "Elbow",
-      "notes": "Masculine"
-    },
-    {
-      "id": "anca",
-      "category": "Health & Body",
-      "italian": "Anca",
-      "english": "Hip",
-      "notes": "Feminine"
-    },
-    {
-      "id": "caviglia",
-      "category": "Health & Body",
-      "italian": "Caviglia",
-      "english": "Ankle",
-      "notes": "Feminine"
-    },
-    {
-      "id": "tallone",
-      "category": "Health & Body",
-      "italian": "Tallone",
-      "english": "Heel",
-      "notes": "Masculine"
-    },
-    {
-      "id": "coscia",
-      "category": "Health & Body",
-      "italian": "Coscia",
-      "english": "Thigh",
-      "notes": "Feminine"
-    },
-    {
-      "id": "glutei",
-      "category": "Health & Body",
-      "italian": "Glutei",
-      "english": "Buttocks",
-      "notes": "Masculine plural"
-    },
-    {
-      "id": "ascella",
-      "category": "Health & Body",
-      "italian": "Ascella",
-      "english": "Armpit",
-      "notes": "Feminine"
-    },
-    {
-      "id": "addome",
-      "category": "Health & Body",
-      "italian": "Addome",
-      "english": "Abdomen",
-      "notes": "Masculine"
-    },
-    {
-      "id": "spina_dorsale",
-      "category": "Health & Body",
-      "italian": "Spina dorsale",
-      "english": "Spine",
-      "notes": "The spine"
-    },
-    {
-      "id": "costole",
-      "category": "Health & Body",
-      "italian": "Costole",
-      "english": "Ribs",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "fegato",
-      "category": "Health & Body",
-      "italian": "Fegato",
-      "english": "Liver",
       "notes": "Masculine"
     },
     {
@@ -4153,11 +4090,74 @@
       "notes": "Masculine"
     },
     {
+      "id": "polso",
+      "category": "Health & Body",
+      "italian": "Polso",
+      "english": "Wrist",
+      "notes": "Masculine"
+    },
+    {
       "id": "reni",
       "category": "Health & Body",
       "italian": "Reni",
       "english": "Kidneys",
       "notes": "Masculine plural"
+    },
+    {
+      "id": "schiena",
+      "category": "Health & Body",
+      "italian": "Schiena",
+      "english": "Back",
+      "notes": "Feminine"
+    },
+    {
+      "id": "sopracciglio",
+      "category": "Health & Body",
+      "italian": "Sopracciglio",
+      "english": "Eyebrow",
+      "notes": "Masculine"
+    },
+    {
+      "id": "spalla",
+      "category": "Health & Body",
+      "italian": "Spalla",
+      "english": "Shoulder",
+      "notes": "Feminine"
+    },
+    {
+      "id": "stomaco",
+      "category": "Health & Body",
+      "italian": "Stomaco",
+      "english": "Stomach",
+      "notes": "Masculine"
+    },
+    {
+      "id": "tallone",
+      "category": "Health & Body",
+      "italian": "Tallone",
+      "english": "Heel",
+      "notes": "Masculine"
+    },
+    {
+      "id": "testa",
+      "category": "Health & Body",
+      "italian": "Testa",
+      "english": "Head",
+      "notes": "Feminine"
+    },
+    {
+      "id": "unghia",
+      "category": "Health & Body",
+      "italian": "Unghia",
+      "english": "Fingernail",
+      "notes": "Feminine"
+    },
+    {
+      "id": "spina_dorsale",
+      "category": "Health & Body",
+      "italian": "Spina dorsale",
+      "english": "Spine",
+      "notes": "The spine"
     },
     {
       "id": "non_mi_sento_bene",
@@ -4300,18 +4300,18 @@
       "notes": "Useful question"
     },
     {
-      "id": "casa",
+      "id": "appendiabiti",
       "category": "Home & Household",
-      "italian": "Casa",
-      "english": "House",
-      "notes": "Feminine"
+      "italian": "Appendiabiti",
+      "english": "Coat rack",
+      "notes": "Masculine"
     },
     {
-      "id": "cucina",
+      "id": "armadio",
       "category": "Home & Household",
-      "italian": "Cucina",
-      "english": "Kitchen",
-      "notes": "Feminine"
+      "italian": "Armadio",
+      "english": "Wardrobe",
+      "notes": "Masculine"
     },
     {
       "id": "bagno",
@@ -4321,38 +4321,101 @@
       "notes": "Masculine"
     },
     {
-      "id": "camera_da_letto",
+      "id": "bicchiere",
       "category": "Home & Household",
-      "italian": "Camera da letto",
-      "english": "Bedroom",
-      "notes": "A bedroom"
-    },
-    {
-      "id": "giardino_din",
-      "category": "Home & Household",
-      "italian": "Giardino",
-      "english": "Garden",
+      "italian": "Bicchiere",
+      "english": "Glass",
       "notes": "Masculine"
     },
     {
-      "id": "letto",
+      "id": "bollitore",
       "category": "Home & Household",
-      "italian": "Letto",
-      "english": "Bed",
+      "italian": "Bollitore",
+      "english": "Kettle",
       "notes": "Masculine"
     },
     {
-      "id": "tavolo",
+      "id": "cantina",
       "category": "Home & Household",
-      "italian": "Tavolo",
-      "english": "Table",
+      "italian": "Cantina",
+      "english": "Cellar",
+      "notes": "Feminine"
+    },
+    {
+      "id": "casa",
+      "category": "Home & Household",
+      "italian": "Casa",
+      "english": "House",
+      "notes": "Feminine"
+    },
+    {
+      "id": "cassettiera",
+      "category": "Home & Household",
+      "italian": "Cassettiera",
+      "english": "Chest of drawers",
+      "notes": "Feminine"
+    },
+    {
+      "id": "coltello",
+      "category": "Home & Household",
+      "italian": "Coltello",
+      "english": "Knife",
       "notes": "Masculine"
     },
     {
-      "id": "sedia",
+      "id": "comodino",
       "category": "Home & Household",
-      "italian": "Sedia",
-      "english": "Chair",
+      "italian": "Comodino",
+      "english": "Bedside table",
+      "notes": "Masculine"
+    },
+    {
+      "id": "congelatore",
+      "category": "Home & Household",
+      "italian": "Congelatore",
+      "english": "Freezer",
+      "notes": "Masculine"
+    },
+    {
+      "id": "coperchio",
+      "category": "Home & Household",
+      "italian": "Coperchio",
+      "english": "Lid",
+      "notes": "Masculine"
+    },
+    {
+      "id": "corridoio",
+      "category": "Home & Household",
+      "italian": "Corridoio",
+      "english": "Hallway",
+      "notes": "Masculine"
+    },
+    {
+      "id": "credenza",
+      "category": "Home & Household",
+      "italian": "Credenza",
+      "english": "Sideboard",
+      "notes": "Feminine"
+    },
+    {
+      "id": "cucchiaio",
+      "category": "Home & Household",
+      "italian": "Cucchiaio",
+      "english": "Spoon",
+      "notes": "Masculine"
+    },
+    {
+      "id": "cucina",
+      "category": "Home & Household",
+      "italian": "Cucina",
+      "english": "Kitchen",
+      "notes": "Feminine"
+    },
+    {
+      "id": "dispensa",
+      "category": "Home & Household",
+      "italian": "Dispensa",
+      "english": "Pantry",
       "notes": "Feminine"
     },
     {
@@ -4370,25 +4433,11 @@
       "notes": "Feminine"
     },
     {
-      "id": "frigorifero",
+      "id": "forchetta",
       "category": "Home & Household",
-      "italian": "Frigorifero",
-      "english": "Fridge",
-      "notes": "Masculine"
-    },
-    {
-      "id": "soggiorno",
-      "category": "Home & Household",
-      "italian": "Soggiorno",
-      "english": "Living room",
-      "notes": "Masculine"
-    },
-    {
-      "id": "salotto",
-      "category": "Home & Household",
-      "italian": "Salotto",
-      "english": "Lounge",
-      "notes": "Masculine"
+      "italian": "Forchetta",
+      "english": "Fork",
+      "notes": "Feminine"
     },
     {
       "id": "forno",
@@ -4398,157 +4447,24 @@
       "notes": "Masculine"
     },
     {
-      "id": "microonde",
+      "id": "frigorifero",
       "category": "Home & Household",
-      "italian": "Microonde",
-      "english": "Microwave",
+      "italian": "Frigorifero",
+      "english": "Fridge",
       "notes": "Masculine"
     },
     {
-      "id": "macchina_del_caffe",
+      "id": "garage",
       "category": "Home & Household",
-      "italian": "Macchina del caffè",
-      "english": "Coffee machine",
-      "notes": "Very common in Italian homes"
-    },
-    {
-      "id": "bollitore",
-      "category": "Home & Household",
-      "italian": "Bollitore",
-      "english": "Kettle",
+      "italian": "Garage",
+      "english": "Garage",
       "notes": "Masculine"
     },
     {
-      "id": "lavastoviglie",
+      "id": "giardino_din",
       "category": "Home & Household",
-      "italian": "Lavastoviglie",
-      "english": "Dishwasher",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "congelatore",
-      "category": "Home & Household",
-      "italian": "Congelatore",
-      "english": "Freezer",
-      "notes": "Masculine"
-    },
-    {
-      "id": "tostapane",
-      "category": "Home & Household",
-      "italian": "Tostapane",
-      "english": "Toaster",
-      "notes": "Masculine"
-    },
-    {
-      "id": "piano_cottura",
-      "category": "Home & Household",
-      "italian": "Piano cottura",
-      "english": "Hob",
-      "notes": "The cooking surface"
-    },
-    {
-      "id": "lavello",
-      "category": "Home & Household",
-      "italian": "Lavello",
-      "english": "Sink",
-      "notes": "Masculine"
-    },
-    {
-      "id": "rubinetto",
-      "category": "Home & Household",
-      "italian": "Rubinetto",
-      "english": "Tap",
-      "notes": "Masculine"
-    },
-    {
-      "id": "pentola",
-      "category": "Home & Household",
-      "italian": "Pentola",
-      "english": "Pot",
-      "notes": "Feminine"
-    },
-    {
-      "id": "padella",
-      "category": "Home & Household",
-      "italian": "Padella",
-      "english": "Frying pan",
-      "notes": "Feminine"
-    },
-    {
-      "id": "coltello",
-      "category": "Home & Household",
-      "italian": "Coltello",
-      "english": "Knife",
-      "notes": "Masculine"
-    },
-    {
-      "id": "forchetta",
-      "category": "Home & Household",
-      "italian": "Forchetta",
-      "english": "Fork",
-      "notes": "Feminine"
-    },
-    {
-      "id": "cucchiaio",
-      "category": "Home & Household",
-      "italian": "Cucchiaio",
-      "english": "Spoon",
-      "notes": "Masculine"
-    },
-    {
-      "id": "piatto",
-      "category": "Home & Household",
-      "italian": "Piatto",
-      "english": "Plate",
-      "notes": "Masculine"
-    },
-    {
-      "id": "bicchiere",
-      "category": "Home & Household",
-      "italian": "Bicchiere",
-      "english": "Glass",
-      "notes": "Masculine"
-    },
-    {
-      "id": "armadio",
-      "category": "Home & Household",
-      "italian": "Armadio",
-      "english": "Wardrobe",
-      "notes": "Masculine"
-    },
-    {
-      "id": "specchio",
-      "category": "Home & Household",
-      "italian": "Specchio",
-      "english": "Mirror",
-      "notes": "Masculine"
-    },
-    {
-      "id": "lampada",
-      "category": "Home & Household",
-      "italian": "Lampada",
-      "english": "Lamp",
-      "notes": "Feminine"
-    },
-    {
-      "id": "scrivania",
-      "category": "Home & Household",
-      "italian": "Scrivania",
-      "english": "Desk",
-      "notes": "Feminine"
-    },
-    {
-      "id": "libreria",
-      "category": "Home & Household",
-      "italian": "Libreria",
-      "english": "Bookcase",
-      "notes": "Feminine"
-    },
-    {
-      "id": "corridoio",
-      "category": "Home & Household",
-      "italian": "Corridoio",
-      "english": "Hallway",
+      "italian": "Giardino",
+      "english": "Garden",
       "notes": "Masculine"
     },
     {
@@ -4559,10 +4475,164 @@
       "notes": "Masculine"
     },
     {
-      "id": "coperchio",
+      "id": "lampada",
       "category": "Home & Household",
-      "italian": "Coperchio",
-      "english": "Lid",
+      "italian": "Lampada",
+      "english": "Lamp",
+      "notes": "Feminine"
+    },
+    {
+      "id": "lavanderia",
+      "category": "Home & Household",
+      "italian": "Lavanderia",
+      "english": "Utility room",
+      "notes": "Feminine"
+    },
+    {
+      "id": "lavastoviglie",
+      "category": "Home & Household",
+      "italian": "Lavastoviglie",
+      "english": "Dishwasher",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "lavello",
+      "category": "Home & Household",
+      "italian": "Lavello",
+      "english": "Sink",
+      "notes": "Masculine"
+    },
+    {
+      "id": "letto",
+      "category": "Home & Household",
+      "italian": "Letto",
+      "english": "Bed",
+      "notes": "Masculine"
+    },
+    {
+      "id": "libreria",
+      "category": "Home & Household",
+      "italian": "Libreria",
+      "english": "Bookcase",
+      "notes": "Feminine"
+    },
+    {
+      "id": "mensola",
+      "category": "Home & Household",
+      "italian": "Mensola",
+      "english": "Shelf",
+      "notes": "Feminine"
+    },
+    {
+      "id": "microonde",
+      "category": "Home & Household",
+      "italian": "Microonde",
+      "english": "Microwave",
+      "notes": "Masculine"
+    },
+    {
+      "id": "mobile",
+      "category": "Home & Household",
+      "italian": "Mobile",
+      "english": "Piece of furniture",
+      "notes": "Masculine"
+    },
+    {
+      "id": "padella",
+      "category": "Home & Household",
+      "italian": "Padella",
+      "english": "Frying pan",
+      "notes": "Feminine"
+    },
+    {
+      "id": "panca",
+      "category": "Home & Household",
+      "italian": "Panca",
+      "english": "Bench",
+      "notes": "Feminine"
+    },
+    {
+      "id": "pentola",
+      "category": "Home & Household",
+      "italian": "Pentola",
+      "english": "Pot",
+      "notes": "Feminine"
+    },
+    {
+      "id": "piatto",
+      "category": "Home & Household",
+      "italian": "Piatto",
+      "english": "Plate",
+      "notes": "Masculine"
+    },
+    {
+      "id": "poltrona",
+      "category": "Home & Household",
+      "italian": "Poltrona",
+      "english": "Armchair",
+      "notes": "Feminine"
+    },
+    {
+      "id": "rubinetto",
+      "category": "Home & Household",
+      "italian": "Rubinetto",
+      "english": "Tap",
+      "notes": "Masculine"
+    },
+    {
+      "id": "salotto",
+      "category": "Home & Household",
+      "italian": "Salotto",
+      "english": "Lounge",
+      "notes": "Masculine"
+    },
+    {
+      "id": "scaffale",
+      "category": "Home & Household",
+      "italian": "Scaffale",
+      "english": "Shelving unit",
+      "notes": "Masculine"
+    },
+    {
+      "id": "scrivania",
+      "category": "Home & Household",
+      "italian": "Scrivania",
+      "english": "Desk",
+      "notes": "Feminine"
+    },
+    {
+      "id": "sedia",
+      "category": "Home & Household",
+      "italian": "Sedia",
+      "english": "Chair",
+      "notes": "Feminine"
+    },
+    {
+      "id": "soffitta",
+      "category": "Home & Household",
+      "italian": "Soffitta",
+      "english": "Attic",
+      "notes": "Feminine"
+    },
+    {
+      "id": "soggiorno",
+      "category": "Home & Household",
+      "italian": "Soggiorno",
+      "english": "Living room",
+      "notes": "Masculine"
+    },
+    {
+      "id": "specchio",
+      "category": "Home & Household",
+      "italian": "Specchio",
+      "english": "Mirror",
+      "notes": "Masculine"
+    },
+    {
+      "id": "studio",
+      "category": "Home & Household",
+      "italian": "Studio",
+      "english": "Study",
       "notes": "Masculine"
     },
     {
@@ -4580,67 +4650,39 @@
       "notes": "Masculine"
     },
     {
-      "id": "poltrona",
+      "id": "tavolo",
       "category": "Home & Household",
-      "italian": "Poltrona",
-      "english": "Armchair",
-      "notes": "Feminine"
-    },
-    {
-      "id": "panca",
-      "category": "Home & Household",
-      "italian": "Panca",
-      "english": "Bench",
-      "notes": "Feminine"
-    },
-    {
-      "id": "cassettiera",
-      "category": "Home & Household",
-      "italian": "Cassettiera",
-      "english": "Chest of drawers",
-      "notes": "Feminine"
-    },
-    {
-      "id": "comodino",
-      "category": "Home & Household",
-      "italian": "Comodino",
-      "english": "Bedside table",
+      "italian": "Tavolo",
+      "english": "Table",
       "notes": "Masculine"
     },
     {
-      "id": "mensola",
+      "id": "tostapane",
       "category": "Home & Household",
-      "italian": "Mensola",
-      "english": "Shelf",
-      "notes": "Feminine"
-    },
-    {
-      "id": "scaffale",
-      "category": "Home & Household",
-      "italian": "Scaffale",
-      "english": "Shelving unit",
+      "italian": "Tostapane",
+      "english": "Toaster",
       "notes": "Masculine"
     },
     {
-      "id": "mobile",
+      "id": "camera_da_letto",
       "category": "Home & Household",
-      "italian": "Mobile",
-      "english": "Piece of furniture",
-      "notes": "Masculine"
+      "italian": "Camera da letto",
+      "english": "Bedroom",
+      "notes": "A bedroom"
     },
     {
-      "id": "appendiabiti",
+      "id": "macchina_del_caffe",
       "category": "Home & Household",
-      "italian": "Appendiabiti",
-      "english": "Coat rack",
-      "notes": "Masculine"
+      "italian": "Macchina del caffè",
+      "english": "Coffee machine",
+      "notes": "Very common in Italian homes"
     },
     {
-      "id": "credenza",
+      "id": "piano_cottura",
       "category": "Home & Household",
-      "italian": "Credenza",
-      "english": "Sideboard",
-      "notes": "Feminine"
+      "italian": "Piano cottura",
+      "english": "Hob",
+      "notes": "The cooking surface"
     },
     {
       "id": "mobile_tv",
@@ -4648,27 +4690,6 @@
       "italian": "Mobile TV",
       "english": "TV stand",
       "notes": "Furniture for a television"
-    },
-    {
-      "id": "dispensa",
-      "category": "Home & Household",
-      "italian": "Dispensa",
-      "english": "Pantry",
-      "notes": "Feminine"
-    },
-    {
-      "id": "lavanderia",
-      "category": "Home & Household",
-      "italian": "Lavanderia",
-      "english": "Utility room",
-      "notes": "Feminine"
-    },
-    {
-      "id": "studio",
-      "category": "Home & Household",
-      "italian": "Studio",
-      "english": "Study",
-      "notes": "Masculine"
     },
     {
       "id": "camera_degli_ospiti",
@@ -4683,27 +4704,6 @@
       "italian": "Sala da pranzo",
       "english": "Dining room",
       "notes": "Room used for meals"
-    },
-    {
-      "id": "cantina",
-      "category": "Home & Household",
-      "italian": "Cantina",
-      "english": "Cellar",
-      "notes": "Feminine"
-    },
-    {
-      "id": "soffitta",
-      "category": "Home & Household",
-      "italian": "Soffitta",
-      "english": "Attic",
-      "notes": "Feminine"
-    },
-    {
-      "id": "garage",
-      "category": "Home & Household",
-      "italian": "Garage",
-      "english": "Garage",
-      "notes": "Masculine"
     },
     {
       "id": "ufficio_domestico",
@@ -6596,150 +6596,66 @@
       "notes": "1,000,000,000th"
     },
     {
-      "id": "maiale",
+      "id": "agnello",
       "category": "Pets & Animals",
-      "italian": "Maiale",
-      "english": "Pig",
+      "italian": "Agnello",
+      "english": "Lamb",
       "notes": "Masculine"
     },
     {
-      "id": "vitello",
+      "id": "anatra",
       "category": "Pets & Animals",
-      "italian": "Vitello",
-      "english": "Calf / veal",
-      "notes": "Masculine"
-    },
-    {
-      "id": "scimmia",
-      "category": "Pets & Animals",
-      "italian": "Scimmia",
-      "english": "Monkey",
+      "italian": "Anatra",
+      "english": "Duck",
       "notes": "Feminine"
     },
     {
-      "id": "leone",
+      "id": "ape",
       "category": "Pets & Animals",
-      "italian": "Leone",
-      "english": "Lion",
-      "notes": "Masculine"
-    },
-    {
-      "id": "tigre",
-      "category": "Pets & Animals",
-      "italian": "Tigre",
-      "english": "Tiger",
+      "italian": "Ape",
+      "english": "Bee",
       "notes": "Feminine"
     },
     {
-      "id": "elefante",
+      "id": "aquila",
       "category": "Pets & Animals",
-      "italian": "Elefante",
-      "english": "Elephant",
-      "notes": "Masculine"
-    },
-    {
-      "id": "giraffa",
-      "category": "Pets & Animals",
-      "italian": "Giraffa",
-      "english": "Giraffe",
+      "italian": "Aquila",
+      "english": "Eagle",
       "notes": "Feminine"
     },
     {
-      "id": "zebra",
+      "id": "aragosta",
       "category": "Pets & Animals",
-      "italian": "Zebra",
-      "english": "Zebra",
+      "italian": "Aragosta",
+      "english": "Lobster",
       "notes": "Feminine"
     },
     {
-      "id": "canguro",
+      "id": "asino",
       "category": "Pets & Animals",
-      "italian": "Canguro",
-      "english": "Kangaroo",
+      "italian": "Asino",
+      "english": "Donkey",
       "notes": "Masculine"
     },
     {
-      "id": "koala",
+      "id": "balena",
       "category": "Pets & Animals",
-      "italian": "Koala",
-      "english": "Koala",
+      "italian": "Balena",
+      "english": "Whale",
+      "notes": "Feminine"
+    },
+    {
+      "id": "bruco",
+      "category": "Pets & Animals",
+      "italian": "Bruco",
+      "english": "Caterpillar",
       "notes": "Masculine"
     },
     {
-      "id": "panda",
+      "id": "calabrone",
       "category": "Pets & Animals",
-      "italian": "Panda",
-      "english": "Panda",
-      "notes": "Masculine"
-    },
-    {
-      "id": "cammello",
-      "category": "Pets & Animals",
-      "italian": "Cammello",
-      "english": "Camel",
-      "notes": "Masculine"
-    },
-    {
-      "id": "gorilla",
-      "category": "Pets & Animals",
-      "italian": "Gorilla",
-      "english": "Gorilla",
-      "notes": "Masculine"
-    },
-    {
-      "id": "ippopotamo",
-      "category": "Pets & Animals",
-      "italian": "Ippopotamo",
-      "english": "Hippopotamus",
-      "notes": "Masculine"
-    },
-    {
-      "id": "coccodrillo",
-      "category": "Pets & Animals",
-      "italian": "Coccodrillo",
-      "english": "Crocodile",
-      "notes": "Masculine"
-    },
-    {
-      "id": "cigno",
-      "category": "Pets & Animals",
-      "italian": "Cigno",
-      "english": "Swan",
-      "notes": "Masculine"
-    },
-    {
-      "id": "pavone",
-      "category": "Pets & Animals",
-      "italian": "Pavone",
-      "english": "Peacock",
-      "notes": "Masculine"
-    },
-    {
-      "id": "fenicottero",
-      "category": "Pets & Animals",
-      "italian": "Fenicottero",
-      "english": "Flamingo",
-      "notes": "Masculine"
-    },
-    {
-      "id": "pinguino",
-      "category": "Pets & Animals",
-      "italian": "Pinguino",
-      "english": "Penguin",
-      "notes": "Masculine"
-    },
-    {
-      "id": "struzzo",
-      "category": "Pets & Animals",
-      "italian": "Struzzo",
-      "english": "Ostrich",
-      "notes": "Masculine"
-    },
-    {
-      "id": "gamberetto",
-      "category": "Pets & Animals",
-      "italian": "Gamberetto",
-      "english": "Shrimp / prawn",
+      "italian": "Calabrone",
+      "english": "Hornet",
       "notes": "Masculine"
     },
     {
@@ -6750,115 +6666,10 @@
       "notes": "Masculine"
     },
     {
-      "id": "stella_marina",
+      "id": "cammello",
       "category": "Pets & Animals",
-      "italian": "Stella marina",
-      "english": "Starfish",
-      "notes": ""
-    },
-    {
-      "id": "cavalluccio_marino",
-      "category": "Pets & Animals",
-      "italian": "Cavalluccio marino",
-      "english": "Seahorse",
-      "notes": ""
-    },
-    {
-      "id": "fooca",
-      "category": "Pets & Animals",
-      "italian": "Fooca",
-      "english": "Seal",
-      "notes": "Feminine"
-    },
-    {
-      "id": "sardina",
-      "category": "Pets & Animals",
-      "italian": "Sardina",
-      "english": "Sardine",
-      "notes": "Feminine"
-    },
-    {
-      "id": "calabrone",
-      "category": "Pets & Animals",
-      "italian": "Calabrone",
-      "english": "Hornet",
-      "notes": "Masculine"
-    },
-    {
-      "id": "lucciola",
-      "category": "Pets & Animals",
-      "italian": "Lucciola",
-      "english": "Firefly",
-      "notes": "Feminine"
-    },
-    {
-      "id": "scarafaggio",
-      "category": "Pets & Animals",
-      "italian": "Scarafaggio",
-      "english": "Cockroach",
-      "notes": "Masculine"
-    },
-    {
-      "id": "bruco",
-      "category": "Pets & Animals",
-      "italian": "Bruco",
-      "english": "Caterpillar",
-      "notes": "Masculine"
-    },
-    {
-      "id": "tasso",
-      "category": "Pets & Animals",
-      "italian": "Tasso",
-      "english": "Badger",
-      "notes": "Masculine"
-    },
-    {
-      "id": "procione",
-      "category": "Pets & Animals",
-      "italian": "Procione",
-      "english": "Raccoon",
-      "notes": "Masculine"
-    },
-    {
-      "id": "lontra",
-      "category": "Pets & Animals",
-      "italian": "Lontra",
-      "english": "Otter",
-      "notes": "Feminine"
-    },
-    {
-      "id": "castoro",
-      "category": "Pets & Animals",
-      "italian": "Castoro",
-      "english": "Beaver",
-      "notes": "Masculine"
-    },
-    {
-      "id": "coniglio",
-      "category": "Pets & Animals",
-      "italian": "Coniglio",
-      "english": "Rabbit",
-      "notes": "Masculine"
-    },
-    {
-      "id": "criceto",
-      "category": "Pets & Animals",
-      "italian": "Criceto",
-      "english": "Hamster",
-      "notes": "Masculine"
-    },
-    {
-      "id": "pesce_rosso",
-      "category": "Pets & Animals",
-      "italian": "Pesce rosso",
-      "english": "Goldfish",
-      "notes": "Literally 'red fish'; a pet, unlike pesce (fish as food)"
-    },
-    {
-      "id": "pappagallo",
-      "category": "Pets & Animals",
-      "italian": "Pappagallo",
-      "english": "Parrot",
+      "italian": "Cammello",
+      "english": "Camel",
       "notes": "Masculine"
     },
     {
@@ -6869,10 +6680,227 @@
       "notes": "Masculine"
     },
     {
-      "id": "tartaruga",
+      "id": "canguro",
       "category": "Pets & Animals",
-      "italian": "Tartaruga",
-      "english": "Tortoise / turtle",
+      "italian": "Canguro",
+      "english": "Kangaroo",
+      "notes": "Masculine"
+    },
+    {
+      "id": "capra",
+      "category": "Pets & Animals",
+      "italian": "Capra",
+      "english": "Goat",
+      "notes": "Feminine"
+    },
+    {
+      "id": "castoro",
+      "category": "Pets & Animals",
+      "italian": "Castoro",
+      "english": "Beaver",
+      "notes": "Masculine"
+    },
+    {
+      "id": "cavalletta",
+      "category": "Pets & Animals",
+      "italian": "Cavalletta",
+      "english": "Grasshopper",
+      "notes": "Feminine"
+    },
+    {
+      "id": "cavallo",
+      "category": "Pets & Animals",
+      "italian": "Cavallo",
+      "english": "Horse",
+      "notes": "Masculine"
+    },
+    {
+      "id": "cervo",
+      "category": "Pets & Animals",
+      "italian": "Cervo",
+      "english": "Deer",
+      "notes": "Masculine"
+    },
+    {
+      "id": "cigno",
+      "category": "Pets & Animals",
+      "italian": "Cigno",
+      "english": "Swan",
+      "notes": "Masculine"
+    },
+    {
+      "id": "coccinella",
+      "category": "Pets & Animals",
+      "italian": "Coccinella",
+      "english": "Ladybird / ladybug",
+      "notes": "Feminine"
+    },
+    {
+      "id": "coccodrillo",
+      "category": "Pets & Animals",
+      "italian": "Coccodrillo",
+      "english": "Crocodile",
+      "notes": "Masculine"
+    },
+    {
+      "id": "colomba",
+      "category": "Pets & Animals",
+      "italian": "Colomba",
+      "english": "Dove",
+      "notes": "Feminine"
+    },
+    {
+      "id": "coniglio",
+      "category": "Pets & Animals",
+      "italian": "Coniglio",
+      "english": "Rabbit",
+      "notes": "Masculine"
+    },
+    {
+      "id": "cornacchia",
+      "category": "Pets & Animals",
+      "italian": "Cornacchia",
+      "english": "Crow / magpie",
+      "notes": "Feminine"
+    },
+    {
+      "id": "criceto",
+      "category": "Pets & Animals",
+      "italian": "Criceto",
+      "english": "Hamster",
+      "notes": "Masculine"
+    },
+    {
+      "id": "delfino",
+      "category": "Pets & Animals",
+      "italian": "Delfino",
+      "english": "Dolphin",
+      "notes": "Masculine"
+    },
+    {
+      "id": "elefante",
+      "category": "Pets & Animals",
+      "italian": "Elefante",
+      "english": "Elephant",
+      "notes": "Masculine"
+    },
+    {
+      "id": "farfalla",
+      "category": "Pets & Animals",
+      "italian": "Farfalla",
+      "english": "Butterfly",
+      "notes": "Feminine"
+    },
+    {
+      "id": "fenicottero",
+      "category": "Pets & Animals",
+      "italian": "Fenicottero",
+      "english": "Flamingo",
+      "notes": "Masculine"
+    },
+    {
+      "id": "fooca",
+      "category": "Pets & Animals",
+      "italian": "Fooca",
+      "english": "Seal",
+      "notes": "Feminine"
+    },
+    {
+      "id": "formica",
+      "category": "Pets & Animals",
+      "italian": "Formica",
+      "english": "Ant",
+      "notes": "Feminine"
+    },
+    {
+      "id": "gallina",
+      "category": "Pets & Animals",
+      "italian": "Gallina",
+      "english": "Hen",
+      "notes": "Feminine"
+    },
+    {
+      "id": "gallo",
+      "category": "Pets & Animals",
+      "italian": "Gallo",
+      "english": "Rooster",
+      "notes": "Masculine"
+    },
+    {
+      "id": "gamberetto",
+      "category": "Pets & Animals",
+      "italian": "Gamberetto",
+      "english": "Shrimp / prawn",
+      "notes": "Masculine"
+    },
+    {
+      "id": "giraffa",
+      "category": "Pets & Animals",
+      "italian": "Giraffa",
+      "english": "Giraffe",
+      "notes": "Feminine"
+    },
+    {
+      "id": "gorilla",
+      "category": "Pets & Animals",
+      "italian": "Gorilla",
+      "english": "Gorilla",
+      "notes": "Masculine"
+    },
+    {
+      "id": "granchio",
+      "category": "Pets & Animals",
+      "italian": "Granchio",
+      "english": "Crab",
+      "notes": "Masculine"
+    },
+    {
+      "id": "gufo",
+      "category": "Pets & Animals",
+      "italian": "Gufo",
+      "english": "Owl",
+      "notes": "Masculine"
+    },
+    {
+      "id": "ippopotamo",
+      "category": "Pets & Animals",
+      "italian": "Ippopotamo",
+      "english": "Hippopotamus",
+      "notes": "Masculine"
+    },
+    {
+      "id": "koala",
+      "category": "Pets & Animals",
+      "italian": "Koala",
+      "english": "Koala",
+      "notes": "Masculine"
+    },
+    {
+      "id": "leone",
+      "category": "Pets & Animals",
+      "italian": "Leone",
+      "english": "Lion",
+      "notes": "Masculine"
+    },
+    {
+      "id": "libellula",
+      "category": "Pets & Animals",
+      "italian": "Libellula",
+      "english": "Dragonfly",
+      "notes": "Feminine"
+    },
+    {
+      "id": "lontra",
+      "category": "Pets & Animals",
+      "italian": "Lontra",
+      "english": "Otter",
+      "notes": "Feminine"
+    },
+    {
+      "id": "lucciola",
+      "category": "Pets & Animals",
+      "italian": "Lucciola",
+      "english": "Firefly",
       "notes": "Feminine"
     },
     {
@@ -6883,10 +6911,129 @@
       "notes": "Feminine"
     },
     {
-      "id": "serpente",
+      "id": "lumaca",
       "category": "Pets & Animals",
-      "italian": "Serpente",
-      "english": "Snake",
+      "italian": "Lumaca",
+      "english": "Snail",
+      "notes": "Feminine"
+    },
+    {
+      "id": "lupo",
+      "category": "Pets & Animals",
+      "italian": "Lupo",
+      "english": "Wolf",
+      "notes": "Masculine"
+    },
+    {
+      "id": "maiale",
+      "category": "Pets & Animals",
+      "italian": "Maiale",
+      "english": "Pig",
+      "notes": "Masculine"
+    },
+    {
+      "id": "medusa",
+      "category": "Pets & Animals",
+      "italian": "Medusa",
+      "english": "Jellyfish",
+      "notes": "Feminine"
+    },
+    {
+      "id": "merlo",
+      "category": "Pets & Animals",
+      "italian": "Merlo",
+      "english": "Blackbird",
+      "notes": "Masculine"
+    },
+    {
+      "id": "mosca",
+      "category": "Pets & Animals",
+      "italian": "Mosca",
+      "english": "Fly",
+      "notes": "Feminine"
+    },
+    {
+      "id": "mucca",
+      "category": "Pets & Animals",
+      "italian": "Mucca",
+      "english": "Cow",
+      "notes": "Feminine"
+    },
+    {
+      "id": "oca",
+      "category": "Pets & Animals",
+      "italian": "Oca",
+      "english": "Goose",
+      "notes": "Feminine"
+    },
+    {
+      "id": "orso",
+      "category": "Pets & Animals",
+      "italian": "Orso",
+      "english": "Bear",
+      "notes": "Masculine"
+    },
+    {
+      "id": "panda",
+      "category": "Pets & Animals",
+      "italian": "Panda",
+      "english": "Panda",
+      "notes": "Masculine"
+    },
+    {
+      "id": "pappagallo",
+      "category": "Pets & Animals",
+      "italian": "Pappagallo",
+      "english": "Parrot",
+      "notes": "Masculine"
+    },
+    {
+      "id": "passero",
+      "category": "Pets & Animals",
+      "italian": "Passero",
+      "english": "Sparrow",
+      "notes": "Masculine"
+    },
+    {
+      "id": "pavone",
+      "category": "Pets & Animals",
+      "italian": "Pavone",
+      "english": "Peacock",
+      "notes": "Masculine"
+    },
+    {
+      "id": "pecora",
+      "category": "Pets & Animals",
+      "italian": "Pecora",
+      "english": "Sheep",
+      "notes": "Feminine"
+    },
+    {
+      "id": "piccione",
+      "category": "Pets & Animals",
+      "italian": "Piccione",
+      "english": "Pigeon",
+      "notes": "Masculine"
+    },
+    {
+      "id": "pinguino",
+      "category": "Pets & Animals",
+      "italian": "Pinguino",
+      "english": "Penguin",
+      "notes": "Masculine"
+    },
+    {
+      "id": "polpo",
+      "category": "Pets & Animals",
+      "italian": "Polpo",
+      "english": "Octopus",
+      "notes": "Masculine"
+    },
+    {
+      "id": "procione",
+      "category": "Pets & Animals",
+      "italian": "Procione",
+      "english": "Raccoon",
       "notes": "Masculine"
     },
     {
@@ -6895,6 +7042,118 @@
       "italian": "Ragno",
       "english": "Spider",
       "notes": "Masculine"
+    },
+    {
+      "id": "rana",
+      "category": "Pets & Animals",
+      "italian": "Rana",
+      "english": "Frog",
+      "notes": "Feminine"
+    },
+    {
+      "id": "riccio",
+      "category": "Pets & Animals",
+      "italian": "Riccio",
+      "english": "Hedgehog",
+      "notes": "Masculine"
+    },
+    {
+      "id": "rondine",
+      "category": "Pets & Animals",
+      "italian": "Rondine",
+      "english": "Swallow",
+      "notes": "Feminine"
+    },
+    {
+      "id": "rospo",
+      "category": "Pets & Animals",
+      "italian": "Rospo",
+      "english": "Toad",
+      "notes": "Masculine"
+    },
+    {
+      "id": "sardina",
+      "category": "Pets & Animals",
+      "italian": "Sardina",
+      "english": "Sardine",
+      "notes": "Feminine"
+    },
+    {
+      "id": "scarafaggio",
+      "category": "Pets & Animals",
+      "italian": "Scarafaggio",
+      "english": "Cockroach",
+      "notes": "Masculine"
+    },
+    {
+      "id": "scimmia",
+      "category": "Pets & Animals",
+      "italian": "Scimmia",
+      "english": "Monkey",
+      "notes": "Feminine"
+    },
+    {
+      "id": "scoiattolo",
+      "category": "Pets & Animals",
+      "italian": "Scoiattolo",
+      "english": "Squirrel",
+      "notes": "Masculine"
+    },
+    {
+      "id": "seppia",
+      "category": "Pets & Animals",
+      "italian": "Seppia",
+      "english": "Cuttlefish",
+      "notes": "Feminine"
+    },
+    {
+      "id": "serpente",
+      "category": "Pets & Animals",
+      "italian": "Serpente",
+      "english": "Snake",
+      "notes": "Masculine"
+    },
+    {
+      "id": "squalo",
+      "category": "Pets & Animals",
+      "italian": "Squalo",
+      "english": "Shark",
+      "notes": "Masculine"
+    },
+    {
+      "id": "struzzo",
+      "category": "Pets & Animals",
+      "italian": "Struzzo",
+      "english": "Ostrich",
+      "notes": "Masculine"
+    },
+    {
+      "id": "tacchino",
+      "category": "Pets & Animals",
+      "italian": "Tacchino",
+      "english": "Turkey",
+      "notes": "Masculine"
+    },
+    {
+      "id": "tartaruga",
+      "category": "Pets & Animals",
+      "italian": "Tartaruga",
+      "english": "Tortoise / turtle",
+      "notes": "Feminine"
+    },
+    {
+      "id": "tasso",
+      "category": "Pets & Animals",
+      "italian": "Tasso",
+      "english": "Badger",
+      "notes": "Masculine"
+    },
+    {
+      "id": "tigre",
+      "category": "Pets & Animals",
+      "italian": "Tigre",
+      "english": "Tiger",
+      "notes": "Feminine"
     },
     {
       "id": "topo",
@@ -6911,108 +7170,17 @@
       "notes": "Masculine"
     },
     {
-      "id": "mucca",
+      "id": "vitello",
       "category": "Pets & Animals",
-      "italian": "Mucca",
-      "english": "Cow",
-      "notes": "Feminine"
-    },
-    {
-      "id": "pecora",
-      "category": "Pets & Animals",
-      "italian": "Pecora",
-      "english": "Sheep",
-      "notes": "Feminine"
-    },
-    {
-      "id": "agnello",
-      "category": "Pets & Animals",
-      "italian": "Agnello",
-      "english": "Lamb",
+      "italian": "Vitello",
+      "english": "Calf / veal",
       "notes": "Masculine"
     },
     {
-      "id": "cavallo",
+      "id": "volpe",
       "category": "Pets & Animals",
-      "italian": "Cavallo",
-      "english": "Horse",
-      "notes": "Masculine"
-    },
-    {
-      "id": "asino",
-      "category": "Pets & Animals",
-      "italian": "Asino",
-      "english": "Donkey",
-      "notes": "Masculine"
-    },
-    {
-      "id": "capra",
-      "category": "Pets & Animals",
-      "italian": "Capra",
-      "english": "Goat",
-      "notes": "Feminine"
-    },
-    {
-      "id": "gallo",
-      "category": "Pets & Animals",
-      "italian": "Gallo",
-      "english": "Rooster",
-      "notes": "Masculine"
-    },
-    {
-      "id": "gallina",
-      "category": "Pets & Animals",
-      "italian": "Gallina",
-      "english": "Hen",
-      "notes": "Feminine"
-    },
-    {
-      "id": "anatra",
-      "category": "Pets & Animals",
-      "italian": "Anatra",
-      "english": "Duck",
-      "notes": "Feminine"
-    },
-    {
-      "id": "oca",
-      "category": "Pets & Animals",
-      "italian": "Oca",
-      "english": "Goose",
-      "notes": "Feminine"
-    },
-    {
-      "id": "tacchino",
-      "category": "Pets & Animals",
-      "italian": "Tacchino",
-      "english": "Turkey",
-      "notes": "Masculine"
-    },
-    {
-      "id": "farfalla",
-      "category": "Pets & Animals",
-      "italian": "Farfalla",
-      "english": "Butterfly",
-      "notes": "Feminine"
-    },
-    {
-      "id": "coccinella",
-      "category": "Pets & Animals",
-      "italian": "Coccinella",
-      "english": "Ladybird / ladybug",
-      "notes": "Feminine"
-    },
-    {
-      "id": "ape",
-      "category": "Pets & Animals",
-      "italian": "Ape",
-      "english": "Bee",
-      "notes": "Feminine"
-    },
-    {
-      "id": "formica",
-      "category": "Pets & Animals",
-      "italian": "Formica",
-      "english": "Ant",
+      "italian": "Volpe",
+      "english": "Fox",
       "notes": "Feminine"
     },
     {
@@ -7023,200 +7191,32 @@
       "notes": "Feminine"
     },
     {
-      "id": "mosca",
+      "id": "zebra",
       "category": "Pets & Animals",
-      "italian": "Mosca",
-      "english": "Fly",
+      "italian": "Zebra",
+      "english": "Zebra",
       "notes": "Feminine"
     },
     {
-      "id": "cavalletta",
+      "id": "stella_marina",
       "category": "Pets & Animals",
-      "italian": "Cavalletta",
-      "english": "Grasshopper",
-      "notes": "Feminine"
+      "italian": "Stella marina",
+      "english": "Starfish",
+      "notes": ""
     },
     {
-      "id": "libellula",
+      "id": "cavalluccio_marino",
       "category": "Pets & Animals",
-      "italian": "Libellula",
-      "english": "Dragonfly",
-      "notes": "Feminine"
+      "italian": "Cavalluccio marino",
+      "english": "Seahorse",
+      "notes": ""
     },
     {
-      "id": "lumaca",
+      "id": "pesce_rosso",
       "category": "Pets & Animals",
-      "italian": "Lumaca",
-      "english": "Snail",
-      "notes": "Feminine"
-    },
-    {
-      "id": "rospo",
-      "category": "Pets & Animals",
-      "italian": "Rospo",
-      "english": "Toad",
-      "notes": "Masculine"
-    },
-    {
-      "id": "rana",
-      "category": "Pets & Animals",
-      "italian": "Rana",
-      "english": "Frog",
-      "notes": "Feminine"
-    },
-    {
-      "id": "volpe",
-      "category": "Pets & Animals",
-      "italian": "Volpe",
-      "english": "Fox",
-      "notes": "Feminine"
-    },
-    {
-      "id": "lupo",
-      "category": "Pets & Animals",
-      "italian": "Lupo",
-      "english": "Wolf",
-      "notes": "Masculine"
-    },
-    {
-      "id": "orso",
-      "category": "Pets & Animals",
-      "italian": "Orso",
-      "english": "Bear",
-      "notes": "Masculine"
-    },
-    {
-      "id": "cervo",
-      "category": "Pets & Animals",
-      "italian": "Cervo",
-      "english": "Deer",
-      "notes": "Masculine"
-    },
-    {
-      "id": "scoiattolo",
-      "category": "Pets & Animals",
-      "italian": "Scoiattolo",
-      "english": "Squirrel",
-      "notes": "Masculine"
-    },
-    {
-      "id": "riccio",
-      "category": "Pets & Animals",
-      "italian": "Riccio",
-      "english": "Hedgehog",
-      "notes": "Masculine"
-    },
-    {
-      "id": "passero",
-      "category": "Pets & Animals",
-      "italian": "Passero",
-      "english": "Sparrow",
-      "notes": "Masculine"
-    },
-    {
-      "id": "merlo",
-      "category": "Pets & Animals",
-      "italian": "Merlo",
-      "english": "Blackbird",
-      "notes": "Masculine"
-    },
-    {
-      "id": "rondine",
-      "category": "Pets & Animals",
-      "italian": "Rondine",
-      "english": "Swallow",
-      "notes": "Feminine"
-    },
-    {
-      "id": "piccione",
-      "category": "Pets & Animals",
-      "italian": "Piccione",
-      "english": "Pigeon",
-      "notes": "Masculine"
-    },
-    {
-      "id": "cornacchia",
-      "category": "Pets & Animals",
-      "italian": "Cornacchia",
-      "english": "Crow / magpie",
-      "notes": "Feminine"
-    },
-    {
-      "id": "gufo",
-      "category": "Pets & Animals",
-      "italian": "Gufo",
-      "english": "Owl",
-      "notes": "Masculine"
-    },
-    {
-      "id": "aquila",
-      "category": "Pets & Animals",
-      "italian": "Aquila",
-      "english": "Eagle",
-      "notes": "Feminine"
-    },
-    {
-      "id": "colomba",
-      "category": "Pets & Animals",
-      "italian": "Colomba",
-      "english": "Dove",
-      "notes": "Feminine"
-    },
-    {
-      "id": "delfino",
-      "category": "Pets & Animals",
-      "italian": "Delfino",
-      "english": "Dolphin",
-      "notes": "Masculine"
-    },
-    {
-      "id": "balena",
-      "category": "Pets & Animals",
-      "italian": "Balena",
-      "english": "Whale",
-      "notes": "Feminine"
-    },
-    {
-      "id": "squalo",
-      "category": "Pets & Animals",
-      "italian": "Squalo",
-      "english": "Shark",
-      "notes": "Masculine"
-    },
-    {
-      "id": "medusa",
-      "category": "Pets & Animals",
-      "italian": "Medusa",
-      "english": "Jellyfish",
-      "notes": "Feminine"
-    },
-    {
-      "id": "granchio",
-      "category": "Pets & Animals",
-      "italian": "Granchio",
-      "english": "Crab",
-      "notes": "Masculine"
-    },
-    {
-      "id": "polpo",
-      "category": "Pets & Animals",
-      "italian": "Polpo",
-      "english": "Octopus",
-      "notes": "Masculine"
-    },
-    {
-      "id": "seppia",
-      "category": "Pets & Animals",
-      "italian": "Seppia",
-      "english": "Cuttlefish",
-      "notes": "Feminine"
-    },
-    {
-      "id": "aragosta",
-      "category": "Pets & Animals",
-      "italian": "Aragosta",
-      "english": "Lobster",
-      "notes": "Feminine"
+      "italian": "Pesce rosso",
+      "english": "Goldfish",
+      "notes": "Literally 'red fish'; a pet, unlike pesce (fish as food)"
     },
     {
       "id": "ho_un_cane",
@@ -7364,6 +7364,55 @@
       "italian": "Cercare il pelo nell'uovo",
       "english": "To look for a hair in the egg",
       "notes": "To nitpick"
+    },
+    {
+      "id": "cazzo",
+      "category": "Slang",
+      "italian": "Cazzo",
+      "english": "Fuck / shit",
+      "notes": "THE most common Italian swear word. Very vulgar as an insult. Avoid in polite or formal settings"
+    },
+    {
+      "id": "figata",
+      "category": "Slang",
+      "italian": "Figata",
+      "english": "Awesome / brilliant",
+      "notes": "Informal praise for something great"
+    },
+    {
+      "id": "merda",
+      "category": "Slang",
+      "italian": "Merda!",
+      "english": "Shit!",
+      "notes": "Vulgar interjection. Use with caution"
+    },
+    {
+      "id": "minchia",
+      "category": "Slang",
+      "italian": "Minchia!",
+      "english": "Damn! / bloody hell!",
+      "notes": "Vulgar exclamation. Literally refers to male anatomy. Avoid in polite company"
+    },
+    {
+      "id": "raga",
+      "category": "Slang",
+      "italian": "Raga",
+      "english": "Guys",
+      "notes": "Clipping of 'ragazzi'; very common informal address"
+    },
+    {
+      "id": "rompiscatole",
+      "category": "Slang",
+      "italian": "Rompiscatole",
+      "english": "Pain in the arse / a nuisance",
+      "notes": "Masculine or feminine (invariable)"
+    },
+    {
+      "id": "stronzate",
+      "category": "Slang",
+      "italian": "Stronzate",
+      "english": "Bullshit / nonsense",
+      "notes": "Vulgar; from 'stronzo'. literally 'big dick', used as 'arsehole'. Common among friends but rude with strangers"
     },
     {
       "id": "che_figo",
@@ -7625,13 +7674,6 @@
       "notes": "Informal description of someone"
     },
     {
-      "id": "figata",
-      "category": "Slang",
-      "italian": "Figata",
-      "english": "Awesome / brilliant",
-      "notes": "Informal praise for something great"
-    },
-    {
       "id": "essere_un_poraccio",
       "category": "Slang",
       "italian": "Essere un poraccio",
@@ -7658,13 +7700,6 @@
       "italian": "Bere un bicchietto",
       "english": "To have a little drink",
       "notes": "The diminutive gives a casual, friendly feel"
-    },
-    {
-      "id": "merda",
-      "category": "Slang",
-      "italian": "Merda!",
-      "english": "Shit!",
-      "notes": "Vulgar interjection. Use with caution"
     },
     {
       "id": "costare_un_occhio_della_testa",
@@ -7891,13 +7926,6 @@
       "notes": "Mild exclamation, mainly northern Italy"
     },
     {
-      "id": "cazzo",
-      "category": "Slang",
-      "italian": "Cazzo",
-      "english": "Fuck / shit",
-      "notes": "THE most common Italian swear word. Very vulgar as an insult. Avoid in polite or formal settings"
-    },
-    {
       "id": "coglione",
       "category": "Slang",
       "italian": "Coglione",
@@ -7952,34 +7980,6 @@
       "italian": "Mannaggia!",
       "english": "Damn!",
       "notes": "Mild regional exclamation (Veneto/northern Italy)"
-    },
-    {
-      "id": "minchia",
-      "category": "Slang",
-      "italian": "Minchia!",
-      "english": "Damn! / bloody hell!",
-      "notes": "Vulgar exclamation. Literally refers to male anatomy. Avoid in polite company"
-    },
-    {
-      "id": "raga",
-      "category": "Slang",
-      "italian": "Raga",
-      "english": "Guys",
-      "notes": "Clipping of 'ragazzi'; very common informal address"
-    },
-    {
-      "id": "rompiscatole",
-      "category": "Slang",
-      "italian": "Rompiscatole",
-      "english": "Pain in the arse / a nuisance",
-      "notes": "Masculine or feminine (invariable)"
-    },
-    {
-      "id": "stronzate",
-      "category": "Slang",
-      "italian": "Stronzate",
-      "english": "Bullshit / nonsense",
-      "notes": "Vulgar; from 'stronzo'. literally 'big dick', used as 'arsehole'. Common among friends but rude with strangers"
     },
     {
       "id": "vabe",
@@ -9445,6 +9445,209 @@
       "notes": "Positive business outcome"
     },
     {
+      "id": "l_aquedotto",
+      "category": "Travel & Sightseeing",
+      "italian": "Acquedotto",
+      "english": "The aqueduct",
+      "notes": "Masculine"
+    },
+    {
+      "id": "l_anfiteatro",
+      "category": "Travel & Sightseeing",
+      "italian": "Anfiteatro",
+      "english": "The amphitheatre",
+      "notes": "Masculine"
+    },
+    {
+      "id": "l_arco",
+      "category": "Travel & Sightseeing",
+      "italian": "Arco",
+      "english": "The arch (archway)",
+      "notes": "Masculine"
+    },
+    {
+      "id": "il_balcone",
+      "category": "Travel & Sightseeing",
+      "italian": "Balcone",
+      "english": "The balcony",
+      "notes": "Masculine"
+    },
+    {
+      "id": "la_basilica",
+      "category": "Travel & Sightseeing",
+      "italian": "Basilica",
+      "english": "The basilica",
+      "notes": "Feminine"
+    },
+    {
+      "id": "il_campanile",
+      "category": "Travel & Sightseeing",
+      "italian": "Campanile",
+      "english": "The bell tower",
+      "notes": "Masculine"
+    },
+    {
+      "id": "la_cappella",
+      "category": "Travel & Sightseeing",
+      "italian": "Cappella",
+      "english": "The chapel",
+      "notes": "Feminine"
+    },
+    {
+      "id": "il_castello",
+      "category": "Travel & Sightseeing",
+      "italian": "Castello",
+      "english": "The castle",
+      "notes": "Masculine"
+    },
+    {
+      "id": "la_chiesa",
+      "category": "Travel & Sightseeing",
+      "italian": "Chiesa",
+      "english": "The church",
+      "notes": "Feminine"
+    },
+    {
+      "id": "la_colonna",
+      "category": "Travel & Sightseeing",
+      "italian": "Colonna",
+      "english": "The column",
+      "notes": "Feminine"
+    },
+    {
+      "id": "il_cortile",
+      "category": "Travel & Sightseeing",
+      "italian": "Cortile",
+      "english": "The courtyard",
+      "notes": "Masculine"
+    },
+    {
+      "id": "la_cupola",
+      "category": "Travel & Sightseeing",
+      "italian": "Cupola",
+      "english": "The dome",
+      "notes": "Feminine"
+    },
+    {
+      "id": "il_duomo",
+      "category": "Travel & Sightseeing",
+      "italian": "Duomo",
+      "english": "The cathedral (main church)",
+      "notes": "Masculine"
+    },
+    {
+      "id": "il_faro",
+      "category": "Travel & Sightseeing",
+      "italian": "Faro",
+      "english": "The lighthouse",
+      "notes": "Masculine"
+    },
+    {
+      "id": "la_fontana",
+      "category": "Travel & Sightseeing",
+      "italian": "Fontana",
+      "english": "The fountain",
+      "notes": "Feminine"
+    },
+    {
+      "id": "la_fortezza",
+      "category": "Travel & Sightseeing",
+      "italian": "Fortezza",
+      "english": "The fortress",
+      "notes": "Feminine"
+    },
+    {
+      "id": "il_monumento",
+      "category": "Travel & Sightseeing",
+      "italian": "Monumento",
+      "english": "The monument",
+      "notes": "Masculine"
+    },
+    {
+      "id": "le_mura",
+      "category": "Travel & Sightseeing",
+      "italian": "Mura",
+      "english": "The city walls",
+      "notes": "Feminine plural"
+    },
+    {
+      "id": "il_museo",
+      "category": "Travel & Sightseeing",
+      "italian": "Museo",
+      "english": "The museum",
+      "notes": "Masculine"
+    },
+    {
+      "id": "il_palazzo",
+      "category": "Travel & Sightseeing",
+      "italian": "Palazzo",
+      "english": "The palace (grand townhouse)",
+      "notes": "Masculine"
+    },
+    {
+      "id": "il_ponte",
+      "category": "Travel & Sightseeing",
+      "italian": "Ponte",
+      "english": "The bridge",
+      "notes": "Masculine"
+    },
+    {
+      "id": "il_portone",
+      "category": "Travel & Sightseeing",
+      "italian": "Portone",
+      "english": "The large door (main entrance)",
+      "notes": "Masculine"
+    },
+    {
+      "id": "la_scalinata",
+      "category": "Travel & Sightseeing",
+      "italian": "Scalinata",
+      "english": "The grand staircase",
+      "notes": "Feminine"
+    },
+    {
+      "id": "la_statua",
+      "category": "Travel & Sightseeing",
+      "italian": "Statua",
+      "english": "The statue",
+      "notes": "Feminine"
+    },
+    {
+      "id": "la_strada",
+      "category": "Travel & Sightseeing",
+      "italian": "Strada",
+      "english": "The street (road)",
+      "notes": "Feminine"
+    },
+    {
+      "id": "il_teatro",
+      "category": "Travel & Sightseeing",
+      "italian": "Teatro",
+      "english": "The theatre",
+      "notes": "Masculine"
+    },
+    {
+      "id": "il_tempio",
+      "category": "Travel & Sightseeing",
+      "italian": "Tempio",
+      "english": "The temple",
+      "notes": "Masculine"
+    },
+    {
+      "id": "la_torre",
+      "category": "Travel & Sightseeing",
+      "italian": "Torre",
+      "english": "The tower",
+      "notes": "Feminine"
+    },
+    {
+      "id": "i_vicoli",
+      "category": "Travel & Sightseeing",
+      "italian": "Vicoli",
+      "english": "The narrow alleys",
+      "notes": "Masculine plural"
+    },
+    {
       "id": "mi_sono_perso",
       "category": "Travel & Sightseeing",
       "italian": "Mi sono perso",
@@ -10404,25 +10607,11 @@
       "notes": "Coda = line/queue"
     },
     {
-      "id": "il_duomo",
-      "category": "Travel & Sightseeing",
-      "italian": "Duomo",
-      "english": "The cathedral (main church)",
-      "notes": "Masculine"
-    },
-    {
       "id": "la_piazza_principale",
       "category": "Travel & Sightseeing",
       "italian": "La piazza principale",
       "english": "The main square",
       "notes": "The heart of most Italian towns"
-    },
-    {
-      "id": "i_vicoli",
-      "category": "Travel & Sightseeing",
-      "italian": "Vicoli",
-      "english": "The narrow alleys",
-      "notes": "Masculine plural"
     },
     {
       "id": "le_rovine_romane",
@@ -10458,195 +10647,6 @@
       "italian": "Merita una visita",
       "english": "It's worth a visit",
       "notes": "Merita = it deserves"
-    },
-    {
-      "id": "il_ponte",
-      "category": "Travel & Sightseeing",
-      "italian": "Ponte",
-      "english": "The bridge",
-      "notes": "Masculine"
-    },
-    {
-      "id": "la_torre",
-      "category": "Travel & Sightseeing",
-      "italian": "Torre",
-      "english": "The tower",
-      "notes": "Feminine"
-    },
-    {
-      "id": "il_campanile",
-      "category": "Travel & Sightseeing",
-      "italian": "Campanile",
-      "english": "The bell tower",
-      "notes": "Masculine"
-    },
-    {
-      "id": "la_chiesa",
-      "category": "Travel & Sightseeing",
-      "italian": "Chiesa",
-      "english": "The church",
-      "notes": "Feminine"
-    },
-    {
-      "id": "la_basilica",
-      "category": "Travel & Sightseeing",
-      "italian": "Basilica",
-      "english": "The basilica",
-      "notes": "Feminine"
-    },
-    {
-      "id": "la_cappella",
-      "category": "Travel & Sightseeing",
-      "italian": "Cappella",
-      "english": "The chapel",
-      "notes": "Feminine"
-    },
-    {
-      "id": "la_cupola",
-      "category": "Travel & Sightseeing",
-      "italian": "Cupola",
-      "english": "The dome",
-      "notes": "Feminine"
-    },
-    {
-      "id": "il_museo",
-      "category": "Travel & Sightseeing",
-      "italian": "Museo",
-      "english": "The museum",
-      "notes": "Masculine"
-    },
-    {
-      "id": "il_castello",
-      "category": "Travel & Sightseeing",
-      "italian": "Castello",
-      "english": "The castle",
-      "notes": "Masculine"
-    },
-    {
-      "id": "la_fontana",
-      "category": "Travel & Sightseeing",
-      "italian": "Fontana",
-      "english": "The fountain",
-      "notes": "Feminine"
-    },
-    {
-      "id": "l_arco",
-      "category": "Travel & Sightseeing",
-      "italian": "Arco",
-      "english": "The arch (archway)",
-      "notes": "Masculine"
-    },
-    {
-      "id": "il_monumento",
-      "category": "Travel & Sightseeing",
-      "italian": "Monumento",
-      "english": "The monument",
-      "notes": "Masculine"
-    },
-    {
-      "id": "il_palazzo",
-      "category": "Travel & Sightseeing",
-      "italian": "Palazzo",
-      "english": "The palace (grand townhouse)",
-      "notes": "Masculine"
-    },
-    {
-      "id": "la_statua",
-      "category": "Travel & Sightseeing",
-      "italian": "Statua",
-      "english": "The statue",
-      "notes": "Feminine"
-    },
-    {
-      "id": "l_aquedotto",
-      "category": "Travel & Sightseeing",
-      "italian": "Acquedotto",
-      "english": "The aqueduct",
-      "notes": "Masculine"
-    },
-    {
-      "id": "l_anfiteatro",
-      "category": "Travel & Sightseeing",
-      "italian": "Anfiteatro",
-      "english": "The amphitheatre",
-      "notes": "Masculine"
-    },
-    {
-      "id": "il_tempio",
-      "category": "Travel & Sightseeing",
-      "italian": "Tempio",
-      "english": "The temple",
-      "notes": "Masculine"
-    },
-    {
-      "id": "il_teatro",
-      "category": "Travel & Sightseeing",
-      "italian": "Teatro",
-      "english": "The theatre",
-      "notes": "Masculine"
-    },
-    {
-      "id": "la_colonna",
-      "category": "Travel & Sightseeing",
-      "italian": "Colonna",
-      "english": "The column",
-      "notes": "Feminine"
-    },
-    {
-      "id": "il_cortile",
-      "category": "Travel & Sightseeing",
-      "italian": "Cortile",
-      "english": "The courtyard",
-      "notes": "Masculine"
-    },
-    {
-      "id": "il_balcone",
-      "category": "Travel & Sightseeing",
-      "italian": "Balcone",
-      "english": "The balcony",
-      "notes": "Masculine"
-    },
-    {
-      "id": "la_scalinata",
-      "category": "Travel & Sightseeing",
-      "italian": "Scalinata",
-      "english": "The grand staircase",
-      "notes": "Feminine"
-    },
-    {
-      "id": "il_portone",
-      "category": "Travel & Sightseeing",
-      "italian": "Portone",
-      "english": "The large door (main entrance)",
-      "notes": "Masculine"
-    },
-    {
-      "id": "le_mura",
-      "category": "Travel & Sightseeing",
-      "italian": "Mura",
-      "english": "The city walls",
-      "notes": "Feminine plural"
-    },
-    {
-      "id": "la_fortezza",
-      "category": "Travel & Sightseeing",
-      "italian": "Fortezza",
-      "english": "The fortress",
-      "notes": "Feminine"
-    },
-    {
-      "id": "il_faro",
-      "category": "Travel & Sightseeing",
-      "italian": "Faro",
-      "english": "The lighthouse",
-      "notes": "Masculine"
-    },
-    {
-      "id": "la_strada",
-      "category": "Travel & Sightseeing",
-      "italian": "Strada",
-      "english": "The street (road)",
-      "notes": "Feminine"
     },
     {
       "id": "il_quartiere_storico",
