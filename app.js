@@ -542,7 +542,9 @@
   /* ---------- add-custom-phrase modal ---------- */
   function openAdd() {
     el.addBackdrop.hidden = false;
-    el.addItalian.focus();
+    // focus the close button (not a text field) so the on-screen keyboard
+    // does not pop open and pan the whole window — matches the about modal
+    el.btnAddClose.focus();
   }
 
   function closeAdd() {
