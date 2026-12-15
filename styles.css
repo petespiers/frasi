@@ -87,19 +87,37 @@ body {
   border-radius: 14px;
   background: var(--surface);
   color: var(--text);
-  font-size: 1.25rem;
-  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   transition: color .35s ease, background-color .35s ease;
 }
 .icon-btn:active { background: var(--surface-2); }
-/* glyphs like ⌕ ⤨ ★ ＋ ⓘ render visually smaller than ☰ at the same
-   font size; .lg scales them up to match */
-.icon-btn.lg { font-size: 1.55rem; }
-/* ⌕ and ⤨ are the thinnest glyphs — they need even more scale */
-.icon-btn.xl { font-size: 2.05rem; }
-/* the ⤨ glyph sits low in its em box; padding-bottom nudges it up */
-#btnShuffle { font-size: 2.3rem; padding-bottom: 10px; }
+/* inline SVG icons: identical on every device, inherit currentColor so the
+   pressed / flash-accent / star states below keep working unchanged */
+.icon-btn svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* inline SVG icons in text/action buttons (speak, delete, nav arrows):
+   sized in em so they scale with each button's font size */
+.ghost svg, .conj-speak svg, .li-del svg, .nav svg {
+  width: 1.15em;
+  height: 1.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.2em;
+}
 
 /* shuffle icon flashes green briefly as feedback: instant on, fades out on removal.
    transition:none while the class is present makes the change-in instant; when the
@@ -120,6 +138,7 @@ body {
 
 /* the individual phrase star glows gold when active */
 .icon-btn.star[aria-pressed="true"] { color: var(--star); }
+.icon-btn.star[aria-pressed="true"] svg { fill: currentColor; }
 
 .searchbar input {
   width: 100%;
@@ -282,6 +301,17 @@ body {
   -webkit-user-select: none;
 }
 .list-item .li-star.on { color: var(--star); }
+.list-item .li-star svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.list-item .li-star.on svg { fill: currentColor; }
 .list-item .li-star:focus-visible { outline: 2px solid var(--star); outline-offset: 2px; }
 .list-item .li-star:active { transform: scale(1.15); }
 .list-item .li-actions { display: flex; align-items: center; gap: 6px; }
@@ -337,6 +367,21 @@ body {
 .about-body p { margin: 6px 0; font-size: .9rem; line-height: 1.55; }
 .about-body ul { margin: 6px 0; padding-left: 20px; font-size: .9rem; line-height: 1.55; }
 .about-body li { margin: 4px 0; }
+/* small inline icons in the About feature list: sized to the text (1em),
+   same stroke style as the app's button icons */
+.about-features li svg {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.15em;
+  margin-right: 5px;
+  color: var(--muted);
+}
+.about-features li { list-style: none; margin-left: -20px; }
 .about-keys { list-style: none; padding-left: 0; }
 .about-feedback { color: var(--muted); font-style: italic; }
 .about-copy { margin-top: 20px; color: var(--muted); font-size: .8rem; }

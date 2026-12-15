@@ -20,12 +20,12 @@
     <header class="topbar">
       <h1 class="brand">Frasi</h1>
       <div class="row">
-        <button class="icon-btn xl" id="btnSearch"  aria-label="Search">⌕</button>
-        <button class="icon-btn" id="btnView"    aria-label="Toggle list view">☰</button>
-        <button class="icon-btn xl" id="btnShuffle" aria-label="Shuffle">⤨</button>
-        <button class="icon-btn lg" id="btnFavFilter" aria-label="Favourites only" aria-pressed="false">★</button>
-        <button class="icon-btn lg" id="btnAdd"     aria-label="Add phrase">＋</button>
-        <button class="icon-btn lg" id="btnAbout"   aria-label="About Frasi">ⓘ</button>
+        <button class="icon-btn" id="btnView"    aria-label="Toggle list view"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+        <button class="icon-btn" id="btnSearch"  aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button>
+        <button class="icon-btn" id="btnShuffle" aria-label="Shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg></button>
+        <button class="icon-btn" id="btnFavFilter" aria-label="Favourites only" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6"/></svg></button>
+        <button class="icon-btn" id="btnAdd"     aria-label="Add phrase"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+        <button class="icon-btn" id="btnAbout"   aria-label="About Frasi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16.5"/><line x1="12" y1="7.4" x2="12" y2="7.6"/></svg></button>
       </div>
 
       <div class="searchbar" id="searchbar" hidden>
@@ -42,7 +42,7 @@
       <article class="card" id="card">
         <div class="card-head">
           <span class="chip chip-static" id="chipCategory"></span>
-          <button class="icon-btn star" id="btnFav" aria-pressed="false" aria-label="Favourite">☆</button>
+          <button class="icon-btn star" id="btnFav" aria-pressed="false" aria-label="Favourite"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6"/></svg></button>
         </div>
 
         <p class="italian" id="italian" lang="it"></p>
@@ -56,9 +56,9 @@
         <div class="conjugations" id="conjugations" hidden></div>
 
         <div class="speak-row">
-          <button class="ghost" id="btnSpeakIt">🔊 Italian</button>
+          <button class="ghost" id="btnSpeakIt"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg> Italian</button>
           <button class="ghost" id="btnTenses" hidden>Show tenses</button>
-          <button class="ghost danger" id="btnDeleteCustom" hidden>🗑 Delete</button>
+          <button class="ghost danger" id="btnDeleteCustom" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg> Delete</button>
         </div>
       </article>
 
@@ -71,9 +71,9 @@
     <div class="counter" id="count">–</div>
 
     <footer class="controls">
-      <button class="nav" id="btnPrev" aria-label="Previous phrase">‹</button>
+      <button class="nav" id="btnPrev" aria-label="Previous phrase"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
       <button class="reveal-btn" id="btnReveal">Show translation</button>
-      <button class="nav" id="btnNext" aria-label="Next phrase">›</button>
+      <button class="nav" id="btnNext" aria-label="Next phrase"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
     </footer>
 
   </div>
@@ -82,7 +82,7 @@
     <section class="about" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
       <header class="about-head">
         <h2 id="aboutTitle">About Frasi</h2>
-        <button class="icon-btn" id="btnAboutClose" aria-label="Close">✕</button>
+        <button class="icon-btn" id="btnAboutClose" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
       </header>
       <div class="about-body">
 
@@ -93,17 +93,17 @@
         <p class="about-copy">© 2026 petespiers</p>
 
         <h3>Using the app</h3>
-        <ul>
-          <li><strong>Categories</strong> — select the category by tapping the chips at the top.</li>
-          <li><strong>Translation</strong> — use the button at the bottom or just tap the card to Show or Hide the translation.</li>
-          <li><strong>Navigation</strong> — use the ‹ › buttons or swipe left/right to navigate through the phrases.</li>
-          <li><strong>Favourites</strong> — tap ☆ to select a phrase as favourite. the ★ button in the top bar shows just your selected favourites.</li>
-          <li><strong>Search</strong> — the ⌕ button lets you search in Italian or English. It also searches the notes section and lists relevant results.</li>
-          <li><strong>Shuffle</strong> — the ⤨ button randomises the order of the selected category for practicing.</li>
-          <li><strong>Pronunciation</strong> — the 🔊 button speaks the phrase out loud using your device's built-in voice.</li>
-          <li><strong>Verbs</strong> — verb entries have a “Show tenses” button with full conjugation tables.</li>
-          <li><strong>List view</strong> — the ☰ button shows all matching phrases in a scrollable list.</li>
-          <li><strong>Add phrases</strong> — the ＋ button opens a form where you can add your own phrases (keyboard). They are saved on this device in the My Phrases category. Custom phrases can be removed with the 🗑 Delete button on the card.</li>
+        <ul class="about-features">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg><strong>Categories</strong> — select the category by tapping the chips at the top.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><strong>Translation</strong> — use the button at the bottom or just tap the card to Show or Hide the translation.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 8 22 12 18 16"/><polyline points="6 8 2 12 6 16"/><line x1="2" y1="12" x2="22" y2="12"/></svg><strong>Navigation</strong> — use the previous/next arrow buttons or swipe left/right to navigate through the phrases.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6"/></svg><strong>Favourites</strong> — tap the star to select a phrase as favourite. the star button in the top bar shows just your selected favourites.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><strong>Search</strong> — the magnifying-glass button lets you search in Italian or English. It also searches the notes section and lists relevant results.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg><strong>Shuffle</strong> — the shuffle button randomises the order of the selected category for practicing.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><strong>Pronunciation</strong> — the speaker button speaks the phrase out loud using your device's built-in voice.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><strong>Verbs</strong> — verb entries have a “Show tenses” button with full conjugation tables.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg><strong>List view</strong> — the menu button shows all matching phrases in a scrollable list.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg><strong>Add phrases</strong> — the plus button opens a form where you can add your own phrases (keyboard). They are saved on this device in the My Phrases category. Custom phrases can be removed with the trash Delete button on the card.</li>
         </ul>
 
         <h3>Keyboard shortcuts (for desktop or laptop)</h3>
@@ -124,7 +124,7 @@
     <section class="about" role="dialog" aria-modal="true" aria-labelledby="addTitle">
       <header class="about-head">
         <h2 id="addTitle">Add a Custom Phrase</h2>
-        <button class="icon-btn" id="btnAddClose" aria-label="Close">✕</button>
+        <button class="icon-btn" id="btnAddClose" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
       </header>
       <div class="about-body add-body">
 

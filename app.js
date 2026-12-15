@@ -5,6 +5,12 @@
   'use strict';
 
   const DATA_URL = 'phrases.json';
+
+  // inline SVG star used for favourite toggles — identical on every device,
+  // unlike the ★/☆ text glyphs which depend on the system font
+  const STAR_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6"/></svg>';
+  const SPEAKER_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+  const TRASH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg>';
   const LS = {
     fav:   'frasi.favourites',
     theme: 'frasi.theme',
@@ -218,7 +224,7 @@
     renderConjugations(p);
 
     const isFav = state.favourites.has(p.id);
-    el.btnFav.textContent = isFav ? '★' : '☆';
+    // the star's filled/outline look is driven by CSS on [aria-pressed]
     el.btnFav.setAttribute('aria-pressed', String(isFav));
 
     document.documentElement.lang = 'it';
@@ -266,7 +272,7 @@
       }
       const speakBtn = document.createElement('button');
       speakBtn.className = 'conj-speak';
-      speakBtn.textContent = '🔊';
+      speakBtn.innerHTML = SPEAKER_SVG;
       speakBtn.setAttribute('aria-label', `Speak ${tense.label || key}`);
       speakBtn.addEventListener('click', () => {
         speak(Object.values(tense.forms || {}).join(', '), 'it-IT');
@@ -311,7 +317,7 @@
 
       const star = document.createElement('span');
       star.className = 'li-star' + (state.favourites.has(p.id) ? ' on' : '');
-      star.textContent = state.favourites.has(p.id) ? '★' : '☆';
+      star.innerHTML = STAR_SVG;
       star.setAttribute('role', 'button');
       star.setAttribute('tabindex', '0');
       star.setAttribute('aria-pressed', String(state.favourites.has(p.id)));
@@ -319,7 +325,6 @@
       const syncStar = () => {
         const on = state.favourites.has(p.id);
         star.classList.toggle('on', on);
-        star.textContent = on ? '★' : '☆';
         star.setAttribute('aria-pressed', String(on));
       };
       const starActivate = (e) => {
@@ -337,7 +342,7 @@
       if (p.custom) {
         const del = document.createElement('span');
         del.className = 'li-del';
-        del.textContent = '🗑';
+        del.innerHTML = TRASH_SVG;
         del.setAttribute('role', 'button');
         del.setAttribute('tabindex', '0');
         del.setAttribute('aria-label', 'Delete custom phrase');
