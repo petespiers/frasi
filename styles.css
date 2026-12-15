@@ -96,6 +96,8 @@ body {
 /* glyphs like ⌕ ⤨ ★ ＋ ⓘ render visually smaller than ☰ at the same
    font size; .lg scales them up to match */
 .icon-btn.lg { font-size: 1.55rem; }
+/* ⌕ and ⤨ are the thinnest glyphs — they need even more scale */
+.icon-btn.xl { font-size: 1.85rem; }
 
 /* shuffle icon flashes green briefly as feedback: instant on, fades out on removal.
    transition:none while the class is present makes the change-in instant; when the
