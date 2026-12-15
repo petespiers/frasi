@@ -71,7 +71,7 @@ The ＋ button in the top bar opens the **Add Custom Phrase** form:
 
 - **Italian / English** — typed with the keyboard.
 - **Notes** — optional free text.
-- **Save phrase** stores it in `localStorage` under `frasi.customPhrases`, always in the **Custom** category (its chip sits just after Verbs). Custom phrases are merged into the phrase book on screen (search, chips, shuffle and list view all include them). Each saved phrase is flagged `custom: true` so user additions can be identified and exported back into `phrases.json` later.
+- **Save phrase** stores it in `localStorage` under `frasi.customPhrases`, always in the **Custom** category (its chip sits just after Verbs). Custom phrases are merged into the phrase book on screen (search, chips, shuffle and list view all include them). Each saved phrase is flagged `custom: true` so user additions can be identified and exported back into `phrases.json` later. After saving, the app switches to the Custom category and displays the newly added phrase.
 - **Deleting** — custom phrases can be removed with the 🗑 Delete button on the card, or the 🗑 button next to a row in list view. Deletion asks for confirmation and only applies to user-added phrases.
 
 ## Editing the phrase book
