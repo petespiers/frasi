@@ -554,25 +554,7 @@
     el.addItalian.value = '';
     el.addEnglish.value = '';
     el.addNotes.value = '';
-    lockAddInputs();
   }
-
-  // Chrome on Android shows autofill icons (key / wallet / address) on
-  // focused text inputs even with autocomplete="off". Keeping the fields
-  // readonly until they are tapped stops Chrome classifying them as
-  // autofill targets; they unlock on pointerdown/touchstart/focus so the
-  // keyboard still opens on the first tap.
-  function lockAddInputs() {
-    el.addItalian.readOnly = true;
-    el.addEnglish.readOnly = true;
-  }
-  [el.addItalian, el.addEnglish].forEach((input) => {
-    const unlock = () => { input.readOnly = false; };
-    input.addEventListener('pointerdown', unlock);
-    input.addEventListener('touchstart', unlock);
-    input.addEventListener('focus', unlock);
-    input.addEventListener('blur', () => { if (!input.value) lockAddInputs(); });
-  });
 
   function saveCustomPhrase() {
     const italian = el.addItalian.value.trim();
