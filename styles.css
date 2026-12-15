@@ -338,7 +338,7 @@ body {
   padding: 14px 14px 4px 18px;
 }
 .about-head h2 { margin: 0; font-size: 1.1rem; }
-.about-body { padding: 4px 18px 18px; overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
+.about-body { padding: 4px 18px 18px; overflow-y: auto; }
 .about-body h3 { margin: 18px 0 6px; font-size: .95rem; color: var(--accent); }
 .about-body p { margin: 6px 0; font-size: .9rem; line-height: 1.55; }
 .about-body ul { margin: 6px 0; padding-left: 20px; font-size: .9rem; line-height: 1.55; }
