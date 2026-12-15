@@ -178,14 +178,26 @@
         state.pos = 0;
         save(LS.cat, cat);
         rebuildView();
-        // the chips are rebuilt by render(), so find the newly selected one
-        // and scroll it fully into view (it may be half off-screen)
-        const active = el.chips.querySelector('[aria-pressed="true"]');
-        if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+        // the chips are rebuilt by render(), so centre the newly selected one
+        centerChip();
       });
       el.chips.appendChild(b);
     });
     updateChipFade();
+  }
+
+  // centre the selected category chip in the scrollable row; does nothing
+  // when all chips fit on screen
+  function centerChip() {
+    const c = el.chips;
+    const active = c.querySelector('[aria-pressed="true"]');
+    if (!active) return;
+    const max = c.scrollWidth - c.clientWidth;
+    if (max <= 0) return;   // everything fits, nothing to scroll
+    const target = c.scrollLeft
+      + (active.getBoundingClientRect().left - c.getBoundingClientRect().left)
+      - (c.clientWidth - active.offsetWidth) / 2;
+    c.scrollTo({ left: Math.max(0, Math.min(max, target)), behavior: 'smooth' });
   }
 
   // fade the chip row edges while there is more content to scroll to,
@@ -615,9 +627,8 @@
     // clamped position from rebuildView
     const idx = state.view.indexOf(phrase);
     if (idx >= 0) { state.pos = idx; render(); }
-    // scroll the newly selected Custom chip fully into view (same as tapping it)
-    const active = el.chips.querySelector('[aria-pressed="true"]');
-    if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+    // centre the newly selected Custom chip (same as tapping it)
+    centerChip();
     clearAddForm();
     closeAdd();
   }
