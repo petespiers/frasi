@@ -493,6 +493,8 @@
       state.listView = true;
       state.pos = 0;
       rebuildView();
+      // jump the category row back to the All chip
+      centerChip(false);
       el.stage.scrollTop = 0;
       el.search.focus();
     } else {
