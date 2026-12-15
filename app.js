@@ -543,6 +543,9 @@
   /* ---------- add-custom-phrase modal ---------- */
   function openAdd() {
     el.addBackdrop.hidden = false;
+    // clear any leftover error flash: animations replay when the modal
+    // becomes visible again, so the class must be removed on open
+    el.addItalian.classList.remove('flash-error');
     // revert all fields to their original size each time the modal opens
     [el.addItalian, el.addEnglish, el.addNotes].forEach((ta) => { ta.style.height = ''; autoGrow(ta); });
     // always start at the top, even if it was scrolled last time
