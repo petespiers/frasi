@@ -6,301 +6,98 @@
       "category": "Alphabet",
       "italian": "A: B: C: D: E: F: G: H: I: L: M: N: O: P: Q: R: S: T: U: V: Z",
       "english": "The traditional Italian alphabet",
-      "notes": "The traditional 21-letter Italian alphabet. The letters J, K, W, X and Y are excluded as they are only used in foreign words and names. Tap the Italian pronunciation button below to hear it read out"
+      "notes": "J, K, W, X and Y are excluded and only used in foreign words and names."
     },
     {
       "id": "alfabeto_completo",
       "category": "Alphabet",
       "italian": "A: B: C: D: E: F: G: H: I: J: K: L: M: N: O: P: Q: R: S: T: U: V: W: X: Y: Z",
       "english": "The complete alphabet",
-      "notes": "The full 26-letter alphabet. The letters J, K, W, X and Y are only used in foreign words and names. Tap the Italian pronunciation button below to hear it read out"
-    },
-    {
-      "id": "lettera_a",
-      "category": "Alphabet",
-      "italian": "A",
-      "english": "A",
-      "notes": "pronounced: ah"
-    },
-    {
-      "id": "lettera_b",
-      "category": "Alphabet",
-      "italian": "B",
-      "english": "B",
-      "notes": "pronounced: bee"
-    },
-    {
-      "id": "lettera_c",
-      "category": "Alphabet",
-      "italian": "C",
-      "english": "C",
-      "notes": "pronounced: chee"
-    },
-    {
-      "id": "lettera_d",
-      "category": "Alphabet",
-      "italian": "D",
-      "english": "D",
-      "notes": "pronounced: dee"
-    },
-    {
-      "id": "lettera_e",
-      "category": "Alphabet",
-      "italian": "E",
-      "english": "E",
-      "notes": "pronounced: eh"
-    },
-    {
-      "id": "lettera_f",
-      "category": "Alphabet",
-      "italian": "F",
-      "english": "F",
-      "notes": "pronounced: ef-feh"
-    },
-    {
-      "id": "lettera_g",
-      "category": "Alphabet",
-      "italian": "G",
-      "english": "G",
-      "notes": "pronounced: jee"
-    },
-    {
-      "id": "lettera_h",
-      "category": "Alphabet",
-      "italian": "H",
-      "english": "H",
-      "notes": "pronounced: ah-kah"
-    },
-    {
-      "id": "lettera_i",
-      "category": "Alphabet",
-      "italian": "I",
-      "english": "I",
-      "notes": "pronounced: ee"
-    },
-    {
-      "id": "lettera_j",
-      "category": "Alphabet",
-      "italian": "J",
-      "english": "J",
-      "notes": "pronounced: ee-loon-gah"
-    },
-    {
-      "id": "lettera_k",
-      "category": "Alphabet",
-      "italian": "K",
-      "english": "K",
-      "notes": "pronounced: kah-pah"
-    },
-    {
-      "id": "lettera_l",
-      "category": "Alphabet",
-      "italian": "L",
-      "english": "L",
-      "notes": "pronounced: el-leh"
-    },
-    {
-      "id": "lettera_m",
-      "category": "Alphabet",
-      "italian": "M",
-      "english": "M",
-      "notes": "pronounced: em-meh"
-    },
-    {
-      "id": "lettera_n",
-      "category": "Alphabet",
-      "italian": "N",
-      "english": "N",
-      "notes": "pronounced: en-neh"
-    },
-    {
-      "id": "lettera_o",
-      "category": "Alphabet",
-      "italian": "O",
-      "english": "O",
-      "notes": "pronounced: oh"
-    },
-    {
-      "id": "lettera_p",
-      "category": "Alphabet",
-      "italian": "P",
-      "english": "P",
-      "notes": "pronounced: pee"
-    },
-    {
-      "id": "lettera_q",
-      "category": "Alphabet",
-      "italian": "Q",
-      "english": "Q",
-      "notes": "pronounced: coo"
-    },
-    {
-      "id": "lettera_r",
-      "category": "Alphabet",
-      "italian": "R",
-      "english": "R",
-      "notes": "pronounced: er-reh, with a rolled R"
-    },
-    {
-      "id": "lettera_s",
-      "category": "Alphabet",
-      "italian": "S",
-      "english": "S",
-      "notes": "pronounced: es-seh"
-    },
-    {
-      "id": "lettera_t",
-      "category": "Alphabet",
-      "italian": "T",
-      "english": "T",
-      "notes": "pronounced: tee"
-    },
-    {
-      "id": "lettera_u",
-      "category": "Alphabet",
-      "italian": "U",
-      "english": "U",
-      "notes": "pronounced: oo"
-    },
-    {
-      "id": "lettera_v",
-      "category": "Alphabet",
-      "italian": "V",
-      "english": "V",
-      "notes": "pronounced: voo, vee"
-    },
-    {
-      "id": "lettera_w",
-      "category": "Alphabet",
-      "italian": "W",
-      "english": "W",
-      "notes": "pronounced: voo-dohp-yah"
-    },
-    {
-      "id": "lettera_x",
-      "category": "Alphabet",
-      "italian": "X",
-      "english": "X",
-      "notes": "pronounced: eeks"
-    },
-    {
-      "id": "lettera_y",
-      "category": "Alphabet",
-      "italian": "Y",
-      "english": "Y",
-      "notes": "pronounced: eep-see-lohn"
-    },
-    {
-      "id": "lettera_z",
-      "category": "Alphabet",
-      "italian": "Z",
-      "english": "Z",
-      "notes": "pronounced: tseh-tah"
+      "notes": "J, K, W, X and Y are only used in foreign words and names."
     },
     {
       "id": "bianco",
       "category": "Colours",
       "italian": "Bianco",
       "english": "White",
-      "notes": "Lightest colour"
+      "notes": ""
     },
     {
       "id": "nero",
       "category": "Colours",
       "italian": "Nero",
       "english": "Black",
-      "notes": "Darkest colour"
-    },
-    {
-      "id": "rosso",
-      "category": "Colours",
-      "italian": "Rosso",
-      "english": "Red",
-      "notes": "A primary colour"
-    },
-    {
-      "id": "blu",
-      "category": "Colours",
-      "italian": "Blu",
-      "english": "Blue",
-      "notes": "A primary colour"
-    },
-    {
-      "id": "blu_navy",
-      "category": "Colours",
-      "italian": "Blu navy",
-      "english": "Navy blue",
       "notes": ""
-    },
-    {
-      "id": "verde",
-      "category": "Colours",
-      "italian": "Verde",
-      "english": "Green",
-      "notes": "A common colour in nature"
-    },
-    {
-      "id": "verde_militare",
-      "category": "Colours",
-      "italian": "Verde militare",
-      "english": "Olive / military green",
-      "notes": ""
-    },
-    {
-      "id": "giallo",
-      "category": "Colours",
-      "italian": "Giallo",
-      "english": "Yellow",
-      "notes": "A primary colour"
-    },
-    {
-      "id": "marrone",
-      "category": "Colours",
-      "italian": "Marrone",
-      "english": "Brown",
-      "notes": "Common earth tone"
-    },
-    {
-      "id": "rosa",
-      "category": "Colours",
-      "italian": "Rosa",
-      "english": "Pink",
-      "notes": "A very common colour"
     },
     {
       "id": "grigio",
       "category": "Colours",
       "italian": "Grigio",
       "english": "Grey",
-      "notes": "Between black and white"
+      "notes": ""
     },
     {
-      "id": "grigio_perla",
+      "id": "rosso",
       "category": "Colours",
-      "italian": "Grigio perla",
-      "english": "Pearl grey",
-      "notes": ""
+      "italian": "Rosso",
+      "english": "Red",
+      "notes": "The primary colour"
+    },
+    {
+      "id": "giallo",
+      "category": "Colours",
+      "italian": "Giallo",
+      "english": "Yellow",
+      "notes": "The primary colour"
+    },
+    {
+      "id": "verde",
+      "category": "Colours",
+      "italian": "Verde",
+      "english": "Green",
+      "notes": "The primary colour"
+    },
+    {
+      "id": "blu",
+      "category": "Colours",
+      "italian": "Blu",
+      "english": "Blue",
+      "notes": "The primary colour"
     },
     {
       "id": "arancione",
       "category": "Colours",
       "italian": "Arancione",
       "english": "Orange",
-      "notes": "Both a colour and a fruit"
+      "notes": "The colour and the fruit"
     },
     {
       "id": "viola",
       "category": "Colours",
       "italian": "Viola",
       "english": "Purple",
-      "notes": "A common secondary colour"
+      "notes": ""
+    },
+    {
+      "id": "marrone",
+      "category": "Colours",
+      "italian": "Marrone",
+      "english": "Brown",
+      "notes": ""
+    },
+    {
+      "id": "rosa",
+      "category": "Colours",
+      "italian": "Rosa",
+      "english": "Pink",
+      "notes": ""
     },
     {
       "id": "azzurro",
       "category": "Colours",
       "italian": "Azzurro",
       "english": "Light blue",
-      "notes": "Very common in Italian; colour of the Italian national sports teams"
+      "notes": "Common in Italian; colour of the Italian national sports teams"
     },
     {
       "id": "celeste",
@@ -352,18 +149,39 @@
       "notes": ""
     },
     {
+      "id": "blu_navy",
+      "category": "Colours",
+      "italian": "Blu navy",
+      "english": "Navy blue",
+      "notes": ""
+    },
+    {
+      "id": "verde_militare",
+      "category": "Colours",
+      "italian": "Verde militare",
+      "english": "Olive / military green",
+      "notes": ""
+    },
+    {
+      "id": "grigio_perla",
+      "category": "Colours",
+      "italian": "Grigio perla",
+      "english": "Pearl grey",
+      "notes": ""
+    },
+    {
       "id": "oro",
       "category": "Colours",
       "italian": "Oro",
       "english": "Gold",
-      "notes": "Metallic colour"
+      "notes": "Metallic"
     },
     {
       "id": "argento",
       "category": "Colours",
       "italian": "Argento",
       "english": "Silver",
-      "notes": "Metallic colour"
+      "notes": "Metallic"
     },
     {
       "id": "colorato",
@@ -8077,7 +7895,7 @@
       "category": "Slang",
       "italian": "Cazzo",
       "english": "Fuck / shit",
-      "notes": "THE most common Italian swear word. Very vulgar as an insult, but in some regions (esp. Rome) it is used as a filler or intensifier ('Che cazzo!', 'un cazzo di...'). Avoid in polite or formal settings"
+      "notes": "THE most common Italian swear word. Very vulgar as an insult. Avoid in polite or formal settings"
     },
     {
       "id": "coglione",
@@ -8140,7 +7958,7 @@
       "category": "Slang",
       "italian": "Minchia!",
       "english": "Damn! / bloody hell!",
-      "notes": "Vulgar exclamation, especially Roman. Literally refers to male anatomy, but widely used as an intensifier among friends. Avoid in polite company"
+      "notes": "Vulgar exclamation. Literally refers to male anatomy. Avoid in polite company"
     },
     {
       "id": "raga",
@@ -8161,7 +7979,7 @@
       "category": "Slang",
       "italian": "Stronzate",
       "english": "Bullshit / nonsense",
-      "notes": "Vulgar; from 'stronzo' (literally 'big dick', used as 'arsehole'). Common among friends but rude with strangers"
+      "notes": "Vulgar; from 'stronzo'. literally 'big dick', used as 'arsehole'. Common among friends but rude with strangers"
     },
     {
       "id": "vabe",
@@ -8175,7 +7993,7 @@
       "category": "Slang",
       "italian": "Vaffanculo",
       "english": "Fuck off",
-      "notes": "STRONG swear word. Very offensive dismissal; also used as an intense exclamation of frustration. Avoid in any polite setting"
+      "notes": "STRONG swear word. Very offensive dismissal; also used as an intense exclamation of frustration. Avoid in polite company"
     },
     {
       "id": "uso_il_computer",
