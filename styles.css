@@ -372,7 +372,13 @@ kbd {
 .add-field textarea { resize: vertical; min-height: 72px; }
 /* Italian / English fields are textareas (Chrome never autofills them,
    so no autofill icons appear); styled to look like single-line inputs */
-.add-field textarea.single-line { resize: none; min-height: var(--tap); }
+.add-field textarea.single-line {
+  resize: none;
+  min-height: var(--tap);
+  /* centre the single line vertically: field height (--tap) minus the
+     10px top + 10px bottom padding from the shared field rule */
+  line-height: calc(var(--tap) - 20px);
+}
 .add-field input:focus,
 .add-field textarea:focus { outline: 2px solid var(--accent); }
 .add-actions { display: flex; gap: 8px; align-items: center; margin-top: 2px; }
