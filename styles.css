@@ -93,6 +93,9 @@ body {
   transition: color .35s ease, background-color .35s ease;
 }
 .icon-btn:active { background: var(--surface-2); }
+/* glyphs like ⌕ ⤨ ★ ＋ ⓘ render visually smaller than ☰ at the same
+   font size; .lg scales them up to match */
+.icon-btn.lg { font-size: 1.55rem; }
 
 /* shuffle icon flashes green briefly as feedback: instant on, fades out on removal.
    transition:none while the class is present makes the change-in instant; when the
