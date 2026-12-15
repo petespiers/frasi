@@ -186,8 +186,8 @@
   }
 
   // centre the selected category chip in the scrollable row; does nothing
-  // when all chips fit on screen
-  function centerChip() {
+  // when all chips fit on screen. Pass smooth=false to jump instantly.
+  function centerChip(smooth = true) {
     const c = el.chips;
     const active = c.querySelector('[aria-pressed="true"]');
     if (!active) return;
@@ -196,7 +196,7 @@
     const target = c.scrollLeft
       + (active.getBoundingClientRect().left - c.getBoundingClientRect().left)
       - (c.clientWidth - active.offsetWidth) / 2;
-    c.scrollTo({ left: Math.max(0, Math.min(max, target)), behavior: 'smooth' });
+    c.scrollTo({ left: Math.max(0, Math.min(max, target)), behavior: smooth ? 'smooth' : 'auto' });
   }
 
   function renderCard() {
@@ -614,8 +614,8 @@
     // clamped position from rebuildView
     const idx = state.view.indexOf(phrase);
     if (idx >= 0) { state.pos = idx; render(); }
-    // centre the newly selected Custom chip (same as tapping it)
-    centerChip();
+    // jump straight to the Custom chip (no smooth scroll — it feels jarring here)
+    centerChip(false);
     clearAddForm();
     closeAdd();
   }
