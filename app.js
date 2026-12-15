@@ -509,6 +509,8 @@
         searchPrev = null;
       }
       rebuildView();
+      // jump the category row back to the restored category
+      centerChip(false);
     }
   });
 
