@@ -530,7 +530,12 @@
   }, { passive: false });
 
   /* ---------- about overlay ---------- */
-  const openAbout = () => { el.aboutBackdrop.hidden = false; el.btnAboutClose.focus(); };
+  const openAbout = () => {
+    el.aboutBackdrop.hidden = false;
+    // always start at the top, even if it was scrolled last time
+    el.aboutBackdrop.querySelector('.about-body').scrollTop = 0;
+    el.btnAboutClose.focus();
+  };
   const closeAbout = () => { el.aboutBackdrop.hidden = true; el.btnAbout.focus(); };
   el.btnAbout.addEventListener('click', openAbout);
   el.btnAboutClose.addEventListener('click', closeAbout);
@@ -540,6 +545,8 @@
     el.addBackdrop.hidden = false;
     // revert all fields to their original size each time the modal opens
     [el.addItalian, el.addEnglish, el.addNotes].forEach((ta) => { ta.style.height = ''; autoGrow(ta); });
+    // always start at the top, even if it was scrolled last time
+    el.addBackdrop.querySelector('.about-body').scrollTop = 0;
     el.addItalian.focus();
   }
 
