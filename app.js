@@ -397,7 +397,6 @@
   // remove a user-added phrase from the Custom category
   function deleteCustomPhrase(p) {
     if (!p || !p.custom) return;
-    if (!confirm(`Delete “${p.italian}” from your custom phrases?`)) return;
     state.custom = state.custom.filter(c => c.id !== p.id);
     save(LS.custom, state.custom);
     state.all = state.all.filter(x => x.id !== p.id);
