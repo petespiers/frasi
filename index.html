@@ -18,13 +18,13 @@
   <div class="app">
 
     <header class="topbar">
+      <h1 class="brand">Frasi</h1>
       <div class="row">
-        <h1 class="brand">Frasi</h1>
-        <span class="spacer"></span>
         <button class="icon-btn" id="btnSearch"  aria-label="Search">⌕</button>
         <button class="icon-btn" id="btnFavFilter" aria-label="Favourites only" aria-pressed="false">★</button>
         <button class="icon-btn" id="btnShuffle" aria-label="Shuffle">⤨</button>
         <button class="icon-btn" id="btnView"    aria-label="Toggle list view">☰</button>
+        <button class="icon-btn" id="btnAdd"     aria-label="Add phrase">＋</button>
         <button class="icon-btn" id="btnAbout"   aria-label="About Frasi">ⓘ</button>
       </div>
 
@@ -58,6 +58,7 @@
         <div class="speak-row">
           <button class="ghost" id="btnSpeakIt">🔊 Italian</button>
           <button class="ghost" id="btnTenses" hidden>Show tenses</button>
+          <button class="ghost danger" id="btnDeleteCustom" hidden>🗑 Delete</button>
         </div>
       </article>
 
@@ -102,6 +103,7 @@
           <li><strong>Pronunciation</strong> — the 🔊 button speaks the phrase out loud using your device's built-in voice.</li>
           <li><strong>Verbs</strong> — verb entries have a “Show tenses” button with full conjugation tables.</li>
           <li><strong>List view</strong> — the ☰ button shows all matching phrases in a scrollable list.</li>
+          <li><strong>Add phrases</strong> — the ＋ button opens a form where you can add your own phrases (keyboard). They are saved on this device in the Custom category. Custom phrases can be removed with the 🗑 Delete button on the card.</li>
         </ul>
 
         <h3>Keyboard shortcuts (for desktop or laptop)</h3>
@@ -113,6 +115,39 @@
           <li><kbd>Esc</kbd> — clear the search</li>
           <li><kbd>Shift</kbd> + mouse wheel — scroll the category chips</li>
         </ul>
+
+      </div>
+    </section>
+  </div>
+
+  <div class="about-backdrop" id="addBackdrop" hidden>
+    <section class="about" role="dialog" aria-modal="true" aria-labelledby="addTitle">
+      <header class="about-head">
+        <h2 id="addTitle">Add Custom Phrase</h2>
+        <button class="icon-btn" id="btnAddClose" aria-label="Close">✕</button>
+      </header>
+      <div class="about-body add-body">
+
+        <div class="add-field">
+          <label for="addItalian">Italian</label>
+          <input id="addItalian" type="text" lang="it" placeholder="Type the Italian phrase…" autocomplete="off" />
+        </div>
+
+        <div class="add-field">
+          <label for="addEnglish">English</label>
+          <input id="addEnglish" type="text" lang="en" placeholder="Type the English translation…" autocomplete="off" />
+        </div>
+
+        <div class="add-field">
+          <label for="addNotes">Notes</label>
+          <textarea id="addNotes" rows="3" placeholder="Optional notes"></textarea>
+        </div>
+
+        <div class="add-actions">
+          <span class="spacer"></span>
+          <button class="ghost" id="btnAddDiscard">Discard</button>
+          <button class="ghost" id="btnAddSave">Save phrase</button>
+        </div>
 
       </div>
     </section>

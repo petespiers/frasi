@@ -130,6 +130,20 @@ body {
 
 .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
 .chips::-webkit-scrollbar { display: none; }
+/* edge fades hint that the chips scroll horizontally; classes are toggled
+   by JS depending on scroll position (see updateChipFade in app.js) */
+.chips.fade-r {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 44px), transparent);
+}
+.chips.fade-l {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 44px);
+  mask-image: linear-gradient(to right, transparent, #000 44px);
+}
+.chips.fade-l.fade-r {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 44px, #000 calc(100% - 44px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 44px, #000 calc(100% - 44px), transparent);
+}
 
 .chip {
   flex: 0 0 auto;
@@ -242,6 +256,8 @@ body {
   font-size: .9rem;
   cursor: pointer;
 }
+.ghost.danger { color: #e5484d; border-color: rgba(229, 72, 77, .35); }
+.ghost.danger:active { background: rgba(229, 72, 77, .12); }
 
 /* ---------- list view ---------- */
 .list { display: grid; gap: 8px; }
@@ -275,19 +291,34 @@ body {
 .list-item .li-star.on { color: var(--star); }
 .list-item .li-star:focus-visible { outline: 2px solid var(--star); outline-offset: 2px; }
 .list-item .li-star:active { transform: scale(1.15); }
+.list-item .li-actions { display: flex; align-items: center; gap: 6px; }
+.list-item .li-del {
+  font-size: 1.05rem;
+  color: #e5484d;
+  cursor: pointer;
+  padding: 6px 8px;
+  margin: -6px -8px;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.list-item .li-del:focus-visible { outline: 2px solid #e5484d; outline-offset: 2px; }
+.list-item .li-del:active { transform: scale(1.15); }
 
 .empty { text-align: center; color: var(--muted); padding: 40px 0; }
 
 /* ---------- about overlay ---------- */
+/* both overlays open pinned near the top: the "Frasi" title stays fully
+   visible above them while the button row is covered */
 .about-backdrop {
   position: fixed;
   inset: 0;
   z-index: 50;
   background: rgba(0, 0, 0, .55);
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 18px;
+  padding: calc(var(--safe-t) + 40px) 18px 18px;
 }
 .about {
   background: var(--surface);
@@ -322,6 +353,26 @@ kbd {
   border-radius: 6px;
   padding: 1px 6px;
 }
+
+/* ---------- add-phrase modal ---------- */
+.add-body { display: grid; gap: 12px; }
+.add-field { display: grid; gap: 5px; }
+.add-field > label { font-size: .8rem; color: var(--muted); }
+.add-field input[type="text"],
+.add-field textarea {
+  width: 100%;
+  min-height: var(--tap);
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+}
+.add-field textarea { resize: vertical; min-height: 72px; }
+.add-field input:focus,
+.add-field textarea:focus { outline: 2px solid var(--accent); }
+.add-actions { display: flex; gap: 8px; align-items: center; margin-top: 2px; }
 
 /* ---------- bottom controls ---------- */
 .controls {
@@ -358,18 +409,22 @@ kbd {
 .reveal-btn:active { background: var(--surface-2); }
 
 /* ---------- toast ---------- */
+/* sits over the topbar button row: 6 buttons (--tap wide) + 5 gaps of 6px */
 .toast {
   position: fixed;
-  left: 50%;
-  bottom: calc(90px + var(--safe-b));
-  transform: translateX(-50%);
-  max-width: 90vw;
+  top: calc(var(--safe-t) + 10px);
+  left: calc(var(--safe-l) + 14px);
+  box-sizing: border-box;
+  width: calc(6 * var(--tap) + 30px);
+  max-width: calc(100vw - 28px);
   padding: 10px 16px;
-  border-radius: 12px;
+  border-radius: 14px;
   background: #ce2b37;
   color: #fff;
   font-size: .9rem;
+  text-align: center;
   z-index: 10;
+  pointer-events: none;   /* click-through: the buttons underneath stay usable */
 }
 
 /* ---------- landscape / tablets ---------- */

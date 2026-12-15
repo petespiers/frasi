@@ -12,6 +12,7 @@
     cat:   'frasi.category',
     reveal: 'frasi.revealMode',
     data:  'frasi.lastGoodData',
+    custom:'frasi.customPhrases',
   };
 
   const state = {
@@ -24,6 +25,7 @@
     favOnly: false,
     query: '',
     listView: false,
+    custom: [],   // phrases added by the user via the ＋ button
   };
 
   /* ---------- tiny DOM helpers ---------- */
@@ -38,8 +40,12 @@
     btnFav: $('btnFav'), btnFavFilter: $('btnFavFilter'), btnShuffle: $('btnShuffle'),
     btnView: $('btnView'), btnSearch: $('btnSearch'),
     btnSpeakIt: $('btnSpeakIt'),
+    btnDeleteCustom: $('btnDeleteCustom'),
     btnTenses: $('btnTenses'), conj: $('conjugations'),
     btnAbout: $('btnAbout'), btnAboutClose: $('btnAboutClose'), aboutBackdrop: $('aboutBackdrop'),
+    btnAdd: $('btnAdd'), addBackdrop: $('addBackdrop'), btnAddClose: $('btnAddClose'),
+    addItalian: $('addItalian'), addEnglish: $('addEnglish'), addNotes: $('addNotes'),
+    btnAddDiscard: $('btnAddDiscard'), btnAddSave: $('btnAddSave'),
     toast: $('toast'),
   };
 
@@ -107,7 +113,15 @@
   /* ---------- filtering ---------- */
   function categories() {
     const set = new Set(state.all.map(p => p.category));
-    return ['All', ...[...set].sort((a, b) => a.localeCompare(b))];
+    set.add('Custom');   // always present, even while empty
+    const cats = ['All', ...[...set].sort((a, b) => a.localeCompare(b))];
+    // pin the Custom category just after Verbs rather than in alphabetical position
+    const verbs = cats.indexOf('Verbs');
+    if (verbs !== -1) {
+      cats.splice(cats.indexOf('Custom'), 1);
+      cats.splice(verbs + 1, 0, 'Custom');
+    }
+    return cats;
   }
 
   function rebuildView() {
@@ -171,6 +185,16 @@
       });
       el.chips.appendChild(b);
     });
+    updateChipFade();
+  }
+
+  // fade the chip row edges while there is more content to scroll to,
+  // hinting that the categories scroll horizontally
+  function updateChipFade() {
+    const c = el.chips;
+    const max = c.scrollWidth - c.clientWidth;
+    c.classList.toggle('fade-l', c.scrollLeft > 4);
+    c.classList.toggle('fade-r', c.scrollLeft < max - 4);
   }
 
   function renderCard() {
@@ -185,6 +209,9 @@
 
     el.reveal.hidden = !state.revealed;
     el.btnReveal.textContent = state.revealed ? 'Hide translation' : 'Show translation';
+
+    // only user-added phrases can be deleted from the card
+    el.btnDeleteCustom.hidden = !p.custom;
 
     renderConjugations(p);
 
@@ -277,6 +304,9 @@
       en.className = 'li-en'; en.lang = 'en'; en.textContent = p.english;
       text.append(it, en);
 
+      const actions = document.createElement('div');
+      actions.className = 'li-actions';
+
       const star = document.createElement('span');
       star.className = 'li-star' + (state.favourites.has(p.id) ? ' on' : '');
       star.textContent = state.favourites.has(p.id) ? '★' : '☆';
@@ -300,8 +330,27 @@
       star.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); starActivate(e); }
       });
+      actions.appendChild(star);
 
-      row.append(text, star);
+      if (p.custom) {
+        const del = document.createElement('span');
+        del.className = 'li-del';
+        del.textContent = '🗑';
+        del.setAttribute('role', 'button');
+        del.setAttribute('tabindex', '0');
+        del.setAttribute('aria-label', 'Delete custom phrase');
+        const delActivate = (e) => {
+          e.stopPropagation();
+          deleteCustomPhrase(p);
+        };
+        del.addEventListener('click', delActivate);
+        del.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); delActivate(e); }
+        });
+        actions.appendChild(del);
+      }
+
+      row.append(text, actions);
       row.addEventListener('click', () => {
         state.pos = i;
         state.listView = false;
@@ -343,6 +392,18 @@
   function toggleFavFor(p) {
     state.favourites.has(p.id) ? state.favourites.delete(p.id) : state.favourites.add(p.id);
     save(LS.fav, [...state.favourites]);
+  }
+
+  // remove a user-added phrase from the Custom category
+  function deleteCustomPhrase(p) {
+    if (!p || !p.custom) return;
+    if (!confirm(`Delete “${p.italian}” from your custom phrases?`)) return;
+    state.custom = state.custom.filter(c => c.id !== p.id);
+    save(LS.custom, state.custom);
+    state.all = state.all.filter(x => x.id !== p.id);
+    if (state.favourites.delete(p.id)) save(LS.fav, [...state.favourites]);
+    rebuildView();   // clamps state.pos if the list shrank
+    toast('Deleted from Custom.');
   }
 
   function toggleFavourite() {
@@ -395,6 +456,7 @@
   el.btnNext.addEventListener('click', () => go(1));
   el.btnFav.addEventListener('click', toggleFavourite);
   el.btnSpeakIt.addEventListener('click', () => speak(state.view[state.pos]?.italian, 'it-IT'));
+  el.btnDeleteCustom.addEventListener('click', () => deleteCustomPhrase(state.view[state.pos]));
   el.btnTenses.addEventListener('click', () => {
     const id = state.view[state.pos]?.id;
     tensesFor = (tensesFor === id) ? null : id;
@@ -458,6 +520,9 @@
     }, 140);
   });
 
+  el.chips.addEventListener('scroll', updateChipFade, { passive: true });
+  window.addEventListener('resize', updateChipFade);
+
   // mouse wheel / vertical trackpad scroll moves the category chips sideways
   el.chips.addEventListener('wheel', (e) => {
     if (e.deltaX === 0 && e.deltaY !== 0) {
@@ -473,6 +538,52 @@
   el.btnAboutClose.addEventListener('click', closeAbout);
   // click on the dimmed backdrop (but not the panel itself) closes it
   el.aboutBackdrop.addEventListener('click', (e) => { if (e.target === el.aboutBackdrop) closeAbout(); });
+
+  /* ---------- add-custom-phrase modal ---------- */
+  function openAdd() {
+    el.addBackdrop.hidden = false;
+    el.addItalian.focus();
+  }
+
+  function closeAdd() {
+    el.addBackdrop.hidden = true;
+    el.btnAdd.focus();
+  }
+
+  function clearAddForm() {
+    el.addItalian.value = '';
+    el.addEnglish.value = '';
+    el.addNotes.value = '';
+  }
+
+  function saveCustomPhrase() {
+    const italian = el.addItalian.value.trim();
+    if (!italian) { toast('The Italian phrase is required.'); el.addItalian.focus(); return; }
+    const category = 'Custom';   // custom phrases always live in their own category
+    const phrase = {
+      id: `custom_${Date.now()}`,
+      category,
+      italian,
+      english: el.addEnglish.value.trim(),
+      notes: el.addNotes.value.trim(),
+      tags: [],
+      conjugations: null,
+      custom: true,   // marks user-added phrases so they can be exported later
+    };
+    state.custom.push(phrase);
+    save(LS.custom, state.custom);
+    state.all.push(phrase);
+    rebuildView();
+    clearAddForm();
+    closeAdd();
+    toast(`Added to ${category}.`);
+  }
+
+  el.btnAdd.addEventListener('click', openAdd);
+  el.btnAddClose.addEventListener('click', closeAdd);
+  el.addBackdrop.addEventListener('click', (e) => { if (e.target === el.addBackdrop) closeAdd(); });
+  el.btnAddSave.addEventListener('click', saveCustomPhrase);
+  el.btnAddDiscard.addEventListener('click', () => { clearAddForm(); closeAdd(); });
 
   // tap the card body to reveal
   el.card.addEventListener('click', (e) => {
@@ -493,6 +604,9 @@
 
   // hardware keyboard / bluetooth remote
   document.addEventListener('keydown', (e) => {
+    // while the add-phrase modal is open, only Escape reaches the app
+    // (typing in its fields must not trigger the global shortcuts)
+    if (!el.addBackdrop.hidden) { if (e.key === 'Escape') closeAdd(); return; }
     // while the about overlay is open, only Escape reaches the app
     if (!el.aboutBackdrop.hidden && e.key !== 'Escape') return;
     if (e.target === el.search && e.key !== 'Escape') return;
@@ -521,8 +635,12 @@
     state.favourites = new Set(load(LS.fav, []));
     state.category   = load(LS.cat, 'All');
     state.revealed   = load(LS.reveal, false) === true;
+    state.custom     = normalise(load(LS.custom, [])).map(p => ({ ...p, custom: true }));
 
     await loadPhrases();
+
+    // user-added phrases ride along with the master data set
+    state.all.push(...state.custom);
 
     // if the saved category no longer exists in the data (e.g. categories were
     // renamed or merged), fall back to 'All' instead of showing an empty view

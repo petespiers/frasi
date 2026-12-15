@@ -7,6 +7,7 @@ A personal book of Italian phrases with English translations — a tiny, zero-de
 ## Features
 
 - 📚 **1,600+ phrases** across 16 categories (General Conversation, Travel & Sightseeing, Food & Shopping, Technology & Computing, Verbs, Numbers, Slang, and more)
+- ➕ **Add your own phrases** — the ＋ button opens a form where you can type a phrase (Italian, English translation and notes) and save it to your device in the Custom category
 - 🔍 **Instant search** across Italian, English, notes, and conjugated verb forms
 - ⭐ **Favourites** — star phrases you want to practise and filter to just those
 - 🔊 **Text-to-speech** pronunciation using the browser's built-in speech synthesis (Italian voice)
@@ -63,6 +64,15 @@ frasi/
 └── tools/
     └── make-icons.html   # Utility page for generating icon sizes
 ```
+
+## Adding phrases in the app
+
+The ＋ button in the top bar opens the **Add Custom Phrase** form:
+
+- **Italian / English** — typed with the keyboard.
+- **Notes** — optional free text.
+- **Save phrase** stores it in `localStorage` under `frasi.customPhrases`, always in the **Custom** category (its chip sits just after Verbs). Custom phrases are merged into the phrase book on screen (search, chips, shuffle and list view all include them). Each saved phrase is flagged `custom: true` so user additions can be identified and exported back into `phrases.json` later.
+- **Deleting** — custom phrases can be removed with the 🗑 Delete button on the card, or the 🗑 button next to a row in list view. Deletion asks for confirmation and only applies to user-added phrases.
 
 ## Editing the phrase book
 
