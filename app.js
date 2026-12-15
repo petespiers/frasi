@@ -534,8 +534,6 @@
   const closeAbout = () => { el.aboutBackdrop.hidden = true; el.btnAbout.focus(); };
   el.btnAbout.addEventListener('click', openAbout);
   el.btnAboutClose.addEventListener('click', closeAbout);
-  // click on the dimmed backdrop (but not the panel itself) closes it
-  el.aboutBackdrop.addEventListener('click', (e) => { if (e.target === el.aboutBackdrop) closeAbout(); });
 
   /* ---------- add-custom-phrase modal ---------- */
   function openAdd() {
@@ -609,7 +607,6 @@
 
   el.btnAdd.addEventListener('click', openAdd);
   el.btnAddClose.addEventListener('click', closeAdd);
-  el.addBackdrop.addEventListener('click', (e) => { if (e.target === el.addBackdrop) closeAdd(); });
   el.btnAddSave.addEventListener('click', saveCustomPhrase);
   el.btnAddDiscard.addEventListener('click', () => { clearAddForm(); closeAdd(); });
 
@@ -632,11 +629,10 @@
 
   // hardware keyboard / bluetooth remote
   document.addEventListener('keydown', (e) => {
-    // while the add-phrase modal is open, only Escape reaches the app
-    // (typing in its fields must not trigger the global shortcuts)
-    if (!el.addBackdrop.hidden) { if (e.key === 'Escape') closeAdd(); return; }
-    // while the about overlay is open, only Escape reaches the app
-    if (!el.aboutBackdrop.hidden && e.key !== 'Escape') return;
+    // while a modal is open it can only be closed with its buttons,
+    // so no keys reach the app behind it
+    if (!el.addBackdrop.hidden) return;
+    if (!el.aboutBackdrop.hidden) return;
     if (e.target === el.search && e.key !== 'Escape') return;
     switch (e.key) {
       case ' ': case 'Enter': e.preventDefault(); toggleReveal(); break;
@@ -647,7 +643,6 @@
       case 'f': toggleFavourite(); break;
       case 's': shuffle(); break;
       case 'Escape':
-        if (!el.aboutBackdrop.hidden) { closeAbout(); break; }
         el.search.value = ''; state.query = ''; rebuildView(); break;
     }
   });
