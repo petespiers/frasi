@@ -542,6 +542,8 @@
   /* ---------- add-custom-phrase modal ---------- */
   function openAdd() {
     el.addBackdrop.hidden = false;
+    // revert all fields to their original size each time the modal opens
+    [el.addItalian, el.addEnglish, el.addNotes].forEach((ta) => { ta.style.height = ''; autoGrow(ta); });
     el.addItalian.focus();
   }
 
@@ -561,6 +563,16 @@
   // stay on a single line.
   [el.addItalian, el.addEnglish].forEach((ta) => {
     ta.addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault(); });
+  });
+
+  // All three fields auto-grow as text fills them (and shrink back as
+  // text is deleted)
+  function autoGrow(ta) {
+    ta.style.height = 'auto';
+    ta.style.height = ta.scrollHeight + 'px';
+  }
+  [el.addItalian, el.addEnglish, el.addNotes].forEach((ta) => {
+    ta.addEventListener('input', () => autoGrow(ta));
   });
 
   function saveCustomPhrase() {
