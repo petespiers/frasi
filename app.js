@@ -556,15 +556,22 @@
     el.addNotes.value = '';
   }
 
+  // The Italian / English fields are textareas (Chrome never autofills
+  // textareas, so no autofill icons appear). Block Enter so phrases
+  // stay on a single line.
+  [el.addItalian, el.addEnglish].forEach((ta) => {
+    ta.addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault(); });
+  });
+
   function saveCustomPhrase() {
-    const italian = el.addItalian.value.trim();
+    const italian = el.addItalian.value.replace(/[\r\n]+/g, ' ').trim();
     if (!italian) { toast('The Italian phrase is required.'); el.addItalian.focus(); return; }
     const category = 'Custom';   // custom phrases always live in their own category
     const phrase = {
       id: `custom_${Date.now()}`,
       category,
       italian,
-      english: el.addEnglish.value.trim(),
+      english: el.addEnglish.value.replace(/[\r\n]+/g, ' ').trim(),
       notes: el.addNotes.value.trim(),
       tags: [],
       conjugations: null,

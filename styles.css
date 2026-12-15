@@ -370,6 +370,9 @@ kbd {
   font: inherit;
 }
 .add-field textarea { resize: vertical; min-height: 72px; }
+/* Italian / English fields are textareas (Chrome never autofills them,
+   so no autofill icons appear); styled to look like single-line inputs */
+.add-field textarea.single-line { resize: none; min-height: var(--tap); }
 .add-field input:focus,
 .add-field textarea:focus { outline: 2px solid var(--accent); }
 .add-actions { display: flex; gap: 8px; align-items: center; margin-top: 2px; }
