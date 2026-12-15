@@ -46,10 +46,12 @@
     btnFav: $('btnFav'), btnFavFilter: $('btnFavFilter'), btnShuffle: $('btnShuffle'),
     btnView: $('btnView'), btnSearch: $('btnSearch'),
     btnSpeakIt: $('btnSpeakIt'),
+    btnEditCustom: $('btnEditCustom'),
     btnDeleteCustom: $('btnDeleteCustom'),
     btnTenses: $('btnTenses'), conj: $('conjugations'),
     btnAbout: $('btnAbout'), btnAboutClose: $('btnAboutClose'), aboutBackdrop: $('aboutBackdrop'),
     btnAdd: $('btnAdd'), addBackdrop: $('addBackdrop'), btnAddClose: $('btnAddClose'),
+    addTitle: $('addTitle'),
     addItalian: $('addItalian'), addEnglish: $('addEnglish'), addNotes: $('addNotes'),
     btnAddDiscard: $('btnAddDiscard'), btnAddSave: $('btnAddSave'),
     toast: $('toast'),
@@ -218,7 +220,8 @@
     el.reveal.hidden = !state.revealed;
     el.btnReveal.textContent = state.revealed ? 'Hide translation' : 'Show translation';
 
-    // only user-added phrases can be deleted from the card
+    // only user-added phrases can be edited or deleted from the card
+    el.btnEditCustom.hidden = !p.custom;
     el.btnDeleteCustom.hidden = !p.custom;
 
     renderConjugations(p);
@@ -461,6 +464,7 @@
   el.btnNext.addEventListener('click', () => go(1));
   el.btnFav.addEventListener('click', toggleFavourite);
   el.btnSpeakIt.addEventListener('click', () => speak(state.view[state.pos]?.italian, 'it-IT'));
+  el.btnEditCustom.addEventListener('click', () => openEdit(state.view[state.pos]));
   el.btnDeleteCustom.addEventListener('click', () => deleteCustomPhrase(state.view[state.pos]));
   el.btnTenses.addEventListener('click', () => {
     const id = state.view[state.pos]?.id;
@@ -549,7 +553,14 @@
   el.btnAboutClose.addEventListener('click', closeAbout);
 
   /* ---------- add-custom-phrase modal ---------- */
+  // id of the custom phrase currently being edited (null = adding a new one)
+  let editingId = null;
+
   function openAdd() {
+    editingId = null;
+    el.addTitle.textContent = 'Add a Custom Phrase';
+    el.btnAddSave.textContent = 'Save phrase';
+    clearAddForm();
     el.addBackdrop.hidden = false;
     // clear any leftover error flash: animations replay when the modal
     // becomes visible again, so the class must be removed on open
@@ -596,9 +607,50 @@
     ta.classList.add('flash-error');
   }
 
+  // open the modal pre-filled with an existing custom phrase for editing
+  function openEdit(p) {
+    if (!p || !p.custom) return;
+    editingId = p.id;
+    el.addTitle.textContent = 'Edit Phrase';
+    el.btnAddSave.textContent = 'Save changes';
+    el.addItalian.value = p.italian;
+    el.addEnglish.value = p.english;
+    el.addNotes.value = p.notes || '';
+    el.addBackdrop.hidden = false;
+    // clear any leftover error flash: animations replay when the modal
+    // becomes visible again, so the class must be removed on open
+    el.addItalian.classList.remove('flash-error');
+    // revert all fields to their original size each time the modal opens
+    [el.addItalian, el.addEnglish, el.addNotes].forEach((ta) => { ta.style.height = ''; autoGrow(ta); });
+    // always start at the top, even if it was scrolled last time
+    el.addBackdrop.querySelector('.about-body').scrollTop = 0;
+    el.addItalian.focus();
+  }
+
   function saveCustomPhrase() {
     const italian = el.addItalian.value.replace(/[\r\n]+/g, ' ').trim();
     if (!italian) { flashError(el.addItalian); return; }   // cue + ignore invalid input
+
+    // editing an existing custom phrase: update it in place
+    if (editingId) {
+      const p = state.custom.find(c => c.id === editingId);
+      if (p) {
+        p.italian = italian;
+        p.english = el.addEnglish.value.replace(/[\r\n]+/g, ' ').trim();
+        p.notes = el.addNotes.value.trim();
+        save(LS.custom, state.custom);
+        editingId = null;
+        rebuildView();
+        // keep the edited phrase on screen
+        const idx = state.view.indexOf(p);
+        if (idx >= 0) { state.pos = idx; render(); }
+        clearAddForm();
+        closeAdd();
+        return;
+      }
+      editingId = null;   // phrase vanished (e.g. deleted elsewhere) — fall through to add
+    }
+
     const category = 'My Phrases';   // user-added phrases always live in their own category
     const phrase = {
       id: `custom_${Date.now()}`,
