@@ -596,6 +596,11 @@
     state.pos = 0;
     save(LS.cat, category);
     rebuildView();
+    // display the newly added phrase itself (it sits at the end of the
+    // Custom view); if a search or favourites filter hides it, keep the
+    // clamped position from rebuildView
+    const idx = state.view.indexOf(phrase);
+    if (idx >= 0) { state.pos = idx; render(); }
     // scroll the newly selected Custom chip fully into view (same as tapping it)
     const active = el.chips.querySelector('[aria-pressed="true"]');
     if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
