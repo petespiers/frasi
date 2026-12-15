@@ -99,7 +99,7 @@ body {
 /* ⌕ and ⤨ are the thinnest glyphs — they need even more scale */
 .icon-btn.xl { font-size: 2.05rem; }
 /* the ⤨ glyph sits low in its em box; padding-bottom nudges it up */
-#btnShuffle { padding-bottom: 6px; }
+#btnShuffle { font-size: 2.3rem; padding-bottom: 10px; }
 
 /* shuffle icon flashes green briefly as feedback: instant on, fades out on removal.
    transition:none while the class is present makes the change-in instant; when the
