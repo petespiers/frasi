@@ -1320,23 +1320,23 @@
     {
       "id": "arance",
       "category": "Food & Shopping",
-      "italian": "Arance",
-      "english": "Oranges",
-      "notes": "Feminine plural"
+      "italian": "Arancia",
+      "english": "Orange",
+      "notes": "Feminine"
     },
     {
       "id": "biscotti",
       "category": "Food & Shopping",
-      "italian": "Biscotti",
-      "english": "Biscuits",
-      "notes": "Masculine plural"
+      "italian": "Biscotto",
+      "english": "Biscuit",
+      "notes": "Masculine"
     },
     {
       "id": "broccoli",
       "category": "Food & Shopping",
-      "italian": "Broccoli",
+      "italian": "Broccolo",
       "english": "Broccoli",
-      "notes": "Masculine plural"
+      "notes": "Masculine"
     },
     {
       "id": "burro",
@@ -1348,16 +1348,16 @@
     {
       "id": "carote",
       "category": "Food & Shopping",
-      "italian": "Carote",
-      "english": "Carrots",
-      "notes": "Feminine plural"
+      "italian": "Carota",
+      "english": "Carrot",
+      "notes": "Feminine"
     },
     {
       "id": "ceci",
       "category": "Food & Shopping",
-      "italian": "Ceci",
-      "english": "Chickpeas",
-      "notes": "Masculine plural"
+      "italian": "Cece",
+      "english": "Chickpea",
+      "notes": "Masculine"
     },
     {
       "id": "cetriolo",
@@ -1369,9 +1369,9 @@
     {
       "id": "fagioli",
       "category": "Food & Shopping",
-      "italian": "Fagioli",
-      "english": "Beans",
-      "notes": "Masculine plural"
+      "italian": "Fagiolo",
+      "english": "Bean",
+      "notes": "Masculine"
     },
     {
       "id": "farina",
@@ -1383,23 +1383,23 @@
     {
       "id": "fragole",
       "category": "Food & Shopping",
-      "italian": "Fragole",
-      "english": "Strawberries",
-      "notes": "Feminine plural"
+      "italian": "Fragola",
+      "english": "Strawberry",
+      "notes": "Feminine"
     },
     {
       "id": "funghi",
       "category": "Food & Shopping",
-      "italian": "Funghi",
-      "english": "Mushrooms",
-      "notes": "Masculine plural"
+      "italian": "Fungo",
+      "english": "Mushroom",
+      "notes": "Masculine"
     },
     {
       "id": "gamberi",
       "category": "Food & Shopping",
-      "italian": "Gamberi",
-      "english": "Prawns",
-      "notes": "Masculine plural"
+      "italian": "Gambero",
+      "english": "Prawn",
+      "notes": "Masculine"
     },
     {
       "id": "insalata",
@@ -1411,23 +1411,23 @@
     {
       "id": "lenticchie",
       "category": "Food & Shopping",
-      "italian": "Lenticchie",
-      "english": "Lentils",
-      "notes": "Feminine plural"
+      "italian": "Lenticchia",
+      "english": "Lentil",
+      "notes": "Feminine"
     },
     {
       "id": "limoni",
       "category": "Food & Shopping",
-      "italian": "Limoni",
-      "english": "Lemons",
-      "notes": "Masculine plural"
+      "italian": "Limone",
+      "english": "Lemon",
+      "notes": "Masculine"
     },
     {
       "id": "mandorle",
       "category": "Food & Shopping",
-      "italian": "Mandorle",
-      "english": "Almonds",
-      "notes": "Feminine plural"
+      "italian": "Mandorla",
+      "english": "Almond",
+      "notes": "Feminine"
     },
     {
       "id": "marmellata",
@@ -1439,9 +1439,9 @@
     {
       "id": "melanzane",
       "category": "Food & Shopping",
-      "italian": "Melanzane",
-      "english": "Aubergines",
-      "notes": "Feminine plural"
+      "italian": "Melanzana",
+      "english": "Aubergine",
+      "notes": "Feminine"
     },
     {
       "id": "miele",
@@ -1453,37 +1453,44 @@
     {
       "id": "nocciole",
       "category": "Food & Shopping",
-      "italian": "Nocciole",
-      "english": "Hazelnuts",
-      "notes": "Feminine plural"
+      "italian": "Nocciola",
+      "english": "Hazelnut",
+      "notes": "Feminine"
     },
     {
       "id": "noci",
       "category": "Food & Shopping",
-      "italian": "Noci",
-      "english": "Walnuts",
-      "notes": "Feminine plural"
+      "italian": "Noce",
+      "english": "Walnut",
+      "notes": "Feminine"
     },
     {
       "id": "olive",
       "category": "Food & Shopping",
-      "italian": "Olive",
-      "english": "Olives",
-      "notes": "Feminine plural"
+      "italian": "Oliva",
+      "english": "Olive",
+      "notes": "Feminine"
     },
     {
       "id": "patate",
       "category": "Food & Shopping",
-      "italian": "Patate",
-      "english": "Potatoes",
-      "notes": "Feminine plural"
+      "italian": "Patata",
+      "english": "Potato",
+      "notes": "Feminine"
     },
     {
       "id": "peperoni",
       "category": "Food & Shopping",
-      "italian": "Peperoni",
-      "english": "Bell peppers",
-      "notes": "Masculine plural"
+      "italian": "Peperone",
+      "english": "Bell pepper",
+      "notes": "Masculine"
+    },
+    {
+      "id": "pesche",
+      "category": "Food & Shopping",
+      "italian": "Pesca",
+      "english": "Peach",
+      "notes": "Feminine"
     },
     {
       "id": "pesce",
@@ -1491,13 +1498,6 @@
       "italian": "Pesce",
       "english": "Fish",
       "notes": "Masculine"
-    },
-    {
-      "id": "pesche",
-      "category": "Food & Shopping",
-      "italian": "Pesche",
-      "english": "Peaches",
-      "notes": "Feminine plural"
     },
     {
       "id": "prosciutto",
@@ -1509,9 +1509,9 @@
     {
       "id": "prugne",
       "category": "Food & Shopping",
-      "italian": "Prugne",
-      "english": "Plums",
-      "notes": "Feminine plural"
+      "italian": "Prugna",
+      "english": "Plum",
+      "notes": "Feminine"
     },
     {
       "id": "salame",
@@ -1565,9 +1565,9 @@
     {
       "id": "zucchine",
       "category": "Food & Shopping",
-      "italian": "Zucchine",
-      "english": "Courgettes",
-      "notes": "Feminine plural"
+      "italian": "Zucchina",
+      "english": "Courgette",
+      "notes": "Feminine"
     },
     {
       "id": "quanto_costa",
