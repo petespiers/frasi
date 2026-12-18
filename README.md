@@ -10,7 +10,7 @@ A personal book of Italian phrases with English translations — a tiny, zero-de
 - ➕ **Add your own phrases** — the ＋ button opens a form where you can type a phrase (Italian, English translation and notes) and save it to your device in the My Phrases category
 - 🔍 **Instant search** across Italian, English, notes, and conjugated verb forms
 - ⭐ **Favourites** — star phrases you want to practise and filter to just those
-- 🔊 **Text-to-speech** pronunciation using the browser's built-in speech synthesis (Italian voice)
+- 🔊 **Text-to-speech** pronunciation using the browser's built-in speech synthesis (Italian voice) — works on iPhone speakers even with the Ring/Silent switch set to silent
 - 📖 **Verb conjugation tables** — expandable tense grids (presente, passato prossimo, etc.) with per-tense audio
 - 🃏 **Card view** with tap-to-reveal translations, plus a **list view** for browsing
 - ⤨ **Shuffle** mode for spaced repetition-style drilling
