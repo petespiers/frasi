@@ -475,7 +475,12 @@
 
   function speak(text, lang) {
     if (!text || !('speechSynthesis' in window)) return;
-    speechSynthesis.cancel();
+    // iOS Safari can drop an utterance spoken immediately after cancel(),
+    // so only cancel when something is actually playing or queued
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+    // iOS sometimes leaves the synthesizer paused (e.g. after the page was
+    // backgrounded); resume() from the tap un-sticks it
+    speechSynthesis.resume();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang;
     u.rate = 0.9;

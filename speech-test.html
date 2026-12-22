@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frasi — speech diagnostics</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0; padding: 16px; padding-top: max(16px, env(safe-area-inset-top));
+    max-width: 640px; margin-inline: auto; line-height: 1.45;
+  }
+  h1 { font-size: 1.3rem; margin: 0 0 4px; }
+  .hint { font-size: 0.9rem; opacity: 0.8; margin: 0 0 16px; }
+  section { border: 1px solid rgba(128,128,128,0.35); border-radius: 12px; padding: 12px; margin: 0 0 14px; }
+  h2 { font-size: 1rem; margin: 0 0 8px; }
+  button {
+    display: block; width: 100%; margin: 6px 0; padding: 14px;
+    font-size: 1rem; border-radius: 10px; border: 1px solid rgba(128,128,128,0.5);
+    background: rgba(128,128,128,0.12); color: inherit; cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:active { background: rgba(128,128,128,0.3); }
+  #log { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.8rem; white-space: pre-wrap; word-break: break-word; }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 0.85rem; }
+  .kv dt { font-weight: 600; }
+  .kv dd { margin: 0; word-break: break-all; }
+  ol { margin: 0 0 10px; padding-left: 20px; font-size: 0.9rem; }
+  .warn { color: #b00020; }
+  @media (prefers-color-scheme: dark) { .warn { color: #ff6b6b; } }
+</style>
+</head>
+<body>
+<h1>Frasi — speech diagnostics</h1>
+<p class="hint">
+  Open this page in <strong>Safari</strong> on the iPhone that has no speaker audio.
+  Work through the tests below and note, for each one, whether you hear anything
+  <strong>from the phone's speaker</strong> (not headphones).
+</p>
+
+<section>
+  <h2>How to test</h2>
+  <ol>
+    <li>Set the <strong>Ring/Silent switch</strong> (left side, above the volume keys) to <strong>silent</strong> — orange showing.</li>
+    <li>Tap each test button in turn. Write down which ones produce sound from the speaker.</li>
+    <li>Flip the switch to <strong>ring</strong> and repeat.</li>
+    <li>Optionally repeat both rounds with headphones plugged in.</li>
+    <li>Send the results (a photo of the log at the bottom works).</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Device info</h2>
+  <dl class="kv" id="env"></dl>
+</section>
+
+<section>
+  <h2>Speech engine</h2>
+  <dl class="kv" id="engine"></dl>
+  <button id="btnVoices">Refresh voice list</button>
+</section>
+
+<section>
+  <h2>Audio session</h2>
+  <dl class="kv" id="session"></dl>
+  <button id="btnSetPlayback">Set navigator.audioSession.type = "playback"</button>
+  <button id="btnSetAuto">Set navigator.audioSession.type = "auto"</button>
+</section>
+
+<section>
+  <h2>Tests — tap each one and listen</h2>
+  <button id="t1">1. Speak (plain speechSynthesis)</button>
+  <button id="t2">2. Speak after setting audioSession "playback"</button>
+  <button id="t3">3. Speak with silent-loop keep-alive (the app's workaround)</button>
+  <button id="t4">4. Web Audio tone (440 Hz, 1 s)</button>
+  <button id="t5">5. HTMLAudio tone (440 Hz, 1 s)</button>
+  <button id="t6">6. Speak while a tone loops (media unlock test)</button>
+  <button id="t7">7. resume() then speak</button>
+  <button id="t8">8. Check what the service worker is serving</button>
+</section>
+
+<section>
+  <h2>Log</h2>
+  <div id="log"></div>
+</section>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const logEl = $('log');
+
+  function log(msg) {
+    const t = new Date().toTimeString().slice(0, 8);
+    logEl.textContent += `[${t}] ${msg}\n`;
+    logEl.scrollTop = logEl.scrollHeight;
+    console.log(msg);
+  }
+
+  function kv(dl, k, v) {
+    const dt = document.createElement('dt'); dt.textContent = k;
+    const dd = document.createElement('dd'); dd.textContent = v;
+    dl.append(dt, dd);
+  }
+
+  /* ---------- device info ---------- */
+  const env = $('env');
+  kv(env, 'userAgent', navigator.userAgent);
+  kv(env, 'platform', navigator.platform);
+  kv(env, 'maxTouchPoints', navigator.maxTouchPoints);
+  kv(env, 'screen', `${screen.width}x${screen.height} @${devicePixelRatio}x`);
+  kv(env, 'online', navigator.onLine);
+  kv(env, 'secure context', window.isSecureContext);
+
+  /* ---------- speech engine ---------- */
+  const engine = $('engine');
+  const hasTTS = 'speechSynthesis' in window;
+  kv(engine, 'speechSynthesis', hasTTS ? 'available' : 'MISSING');
+
+  function showVoices() {
+    engine.querySelectorAll('[data-voices]').forEach(n => n.remove());
+    if (!hasTTS) return;
+    const voices = speechSynthesis.getVoices();
+    const it = voices.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith('it'));
+    kv2('voices total', voices.length);
+    kv2('Italian voices', it.length ? it.map(v => `${v.name} (${v.lang})${v.default ? ' [default]' : ''}`).join(', ') : 'none');
+    kv2('synth.speaking/paused', `${speechSynthesis.speaking}/${speechSynthesis.paused}`);
+    function kv2(k, v) {
+      const dt = document.createElement('dt'); dt.textContent = k; dt.dataset.voices = '1';
+      const dd = document.createElement('dd'); dd.textContent = v; dd.dataset.voices = '1';
+      engine.append(dt, dd);
+    }
+  }
+  $('btnVoices').addEventListener('click', () => { showVoices(); log('voice list refreshed'); });
+  if (hasTTS && 'onvoiceschanged' in speechSynthesis) speechSynthesis.onvoiceschanged = showVoices;
+  showVoices();
+  setTimeout(showVoices, 1000); // iOS loads voices asynchronously
+
+  /* ---------- audio session ---------- */
+  const session = $('session');
+  function showSession() {
+    session.querySelectorAll('[data-s]').forEach(n => n.remove());
+    const supported = 'audioSession' in navigator;
+    const t = supported ? navigator.audioSession.type : '(not supported)';
+    const dt = document.createElement('dt'); dt.textContent = 'audioSession.type'; dt.dataset.s = '1';
+    const dd = document.createElement('dd'); dd.textContent = t; dd.dataset.s = '1';
+    session.append(dt, dd);
+    log(`audioSession.type = ${t}`);
+  }
+  $('btnSetPlayback').addEventListener('click', () => {
+    try { navigator.audioSession.type = 'playback'; log('set audioSession.type = "playback"'); }
+    catch (e) { log('setting "playback" failed: ' + e); }
+    showSession();
+  });
+  $('btnSetAuto').addEventListener('click', () => {
+    try { navigator.audioSession.type = 'auto'; log('set audioSession.type = "auto"'); }
+    catch (e) { log('setting "auto" failed: ' + e); }
+    showSession();
+  });
+  showSession();
+
+  /* ---------- generated audio ---------- */
+  function wavUrl(samples, rate, silent) {
+    const buf = new ArrayBuffer(44 + samples * 2);
+    const v = new DataView(buf);
+    const str = (off, s) => { for (let i = 0; i < s.length; i++) v.setUint8(off + i, s.charCodeAt(i)); };
+    str(0, 'RIFF'); v.setUint32(4, 36 + samples * 2, true); str(8, 'WAVE');
+    str(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
+    v.setUint16(22, 1, true); v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true);
+    v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+    str(36, 'data'); v.setUint32(40, samples * 2, true);
+    if (!silent) {
+      for (let i = 0; i < samples; i++) {
+        // 440 Hz tone with a short fade in/out to avoid clicks
+        const env = Math.min(1, i / 200, (samples - i) / 200);
+        v.setInt16(44 + i * 2, Math.round(Math.sin(2 * Math.PI * 440 * i / rate) * 12000 * env), true);
+      }
+    }
+    return URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+  }
+  const RATE = 8000;
+  const silentUrl = wavUrl(RATE / 2, RATE, true);   // 0.5 s silence
+  const toneUrl = wavUrl(RATE, RATE, false);        // 1 s 440 Hz tone
+
+  let keepAlive = null;
+  function startSilentLoop() {
+    stopSilentLoop();
+    const a = new Audio(silentUrl);
+    a.loop = true;
+    keepAlive = a;
+    a.play().then(() => log('silent loop: playing')).catch(e => log('silent loop: play() rejected — ' + e));
+    return a;
+  }
+  function stopSilentLoop() {
+    if (!keepAlive) return;
+    const a = keepAlive; keepAlive = null;
+    a.pause(); a.src = '';
+    log('silent loop: stopped');
+  }
+
+  let toneLoop = null;
+  function startToneLoop() {
+    stopToneLoop();
+    const a = new Audio(toneUrl);
+    a.loop = true;
+    toneLoop = a;
+    a.play().then(() => log('tone loop: playing')).catch(e => log('tone loop: play() rejected — ' + e));
+    return a;
+  }
+  function stopToneLoop() {
+    if (!toneLoop) return;
+    const a = toneLoop; toneLoop = null;
+    a.pause(); a.src = '';
+    log('tone loop: stopped');
+  }
+
+  /* ---------- speech tests ---------- */
+  const PHRASE = 'Ciao, this is a speech test. One, two, three. Buonasera.';
+
+  function speak(utteranceLabel, opts = {}) {
+    if (!hasTTS) { log('speechSynthesis not available'); return; }
+    // same guards the app now uses: cancel only when busy, resume when stuck
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+    speechSynthesis.resume();
+    const u = new SpeechSynthesisUtterance(PHRASE);
+    u.lang = 'it-IT';
+    u.rate = 0.9;
+    const voices = speechSynthesis.getVoices();
+    const voice = voices.find(v => v.lang.toLowerCase() === 'it-it')
+               || voices.find(v => v.lang.toLowerCase().replace('_', '-').startsWith('it'));
+    if (voice) u.voice = voice;
+    log(`speak (${utteranceLabel}): lang=${u.lang}, voice=${voice ? voice.name : 'none'}, voices=${voices.length}`);
+    u.onstart = () => log(`speak (${utteranceLabel}): onstart`);
+    u.onend = () => { log(`speak (${utteranceLabel}): onend`); if (opts.afterEnd) opts.afterEnd(); };
+    u.onerror = (e) => { log(`speak (${utteranceLabel}): onerror — ${e.error}`); if (opts.afterEnd) opts.afterEnd(); };
+    speechSynthesis.speak(u);
+  }
+
+  $('t1').addEventListener('click', () => speak('plain'));
+
+  $('t2').addEventListener('click', () => {
+    try { navigator.audioSession.type = 'playback'; log('set audioSession.type = "playback"'); }
+    catch (e) { log('audioSession not settable: ' + e); }
+    showSession();
+    speak('playback-session');
+  });
+
+  $('t3').addEventListener('click', () => {
+    const ka = startSilentLoop();
+    speak('silent-loop', { afterEnd: () => { if (ka && keepAlive === ka) stopSilentLoop(); } });
+  });
+
+  $('t4').addEventListener('click', () => {
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      const ctx = new Ctx();
+      log('AudioContext state: ' + ctx.state);
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.frequency.value = 440;
+      gain.gain.value = 0.5;
+      osc.connect(gain).connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 1);
+      osc.onended = () => { log('Web Audio tone: ended'); ctx.close(); };
+      ctx.resume().then(() => log('Web Audio tone: playing (1 s)'));
+    } catch (e) { log('Web Audio failed: ' + e); }
+  });
+
+  $('t5').addEventListener('click', () => {
+    const a = new Audio(toneUrl);
+    a.play().then(() => { log('HTMLAudio tone: playing (1 s)'); a.onended = () => log('HTMLAudio tone: ended'); })
+              .catch(e => log('HTMLAudio tone: play() rejected — ' + e));
+  });
+
+  $('t6').addEventListener('click', () => {
+    const tl = startToneLoop();
+    speak('with-tone-loop', { afterEnd: () => { if (tl && toneLoop === tl) stopToneLoop(); } });
+  });
+
+  $('t7').addEventListener('click', () => {
+    if (hasTTS) { speechSynthesis.resume(); log('called speechSynthesis.resume()'); }
+    speak('after-resume');
+  });
+
+  /* ---------- service worker check ---------- */
+  $('t8').addEventListener('click', async () => {
+    log('--- service worker check ---');
+    try {
+      const reg = await navigator.serviceWorker?.getRegistration();
+      log('SW registration: ' + (reg ? 'active, scope ' + reg.scope : 'none'));
+      if (reg) {
+        const keys = await caches.keys();
+        log('cache names: ' + keys.join(', '));
+        for (const name of keys) {
+          const c = await caches.open(name);
+          const hit = await c.match('app.js') || await c.match(new URL('app.js', location).href);
+          if (hit) {
+            const txt = await hit.text();
+            log(`cache "${name}": app.js ${txt.includes('startKeepAlive') ? 'CONTAINS the fix' : 'is the OLD build'}`);
+          } else {
+            log(`cache "${name}": no app.js entry`);
+          }
+        }
+      }
+      const fresh = await fetch('app.js?probe=' + Date.now(), { cache: 'no-store' });
+      const txt = await fresh.text();
+      log(`network app.js: HTTP ${fresh.status}, ${txt.includes('startKeepAlive') ? 'CONTAINS the fix' : 'is the OLD build'}`);
+    } catch (e) { log('SW check failed: ' + e); }
+  });
+})();
+</script>
+</body>
+</html>
