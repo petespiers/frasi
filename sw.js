@@ -1,4 +1,4 @@
-const CACHE = 'frasi-v36';
+const CACHE = 'frasi-v37';
 
 const SHELL = [
   './',
