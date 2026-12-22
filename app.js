@@ -424,55 +424,13 @@
   /* ---------- speech ---------- */
   const warnedLangs = new Set();
 
-  // iOS routes speechSynthesis through the ringer audio session, so the
-  // Ring/Silent switch mutes it on the built-in speaker (headphones still
-  // play, and iPads have no switch at all — hence "works on iPad, silent on
-  // iPhone"). WebKit only moves the page's audio session into the playback
-  // category while a media element is actually playing audible audio, so we
-  // loop a silent (but not muted) audio element for the duration of each
-  // utterance. That keeps the session in playback mode and the voice reaches
-  // the speaker even when the switch is set to silent. No-op elsewhere.
-  const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent)
-    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  let silentWavUrl = null;
-  let keepAlive = null;
-
-  function getSilentWavUrl() {
-    if (silentWavUrl) return silentWavUrl;
-    // 0.5 s of 8 kHz mono silence — a couple of kB, built once
-    const rate = 8000, samples = rate / 2;
-    const buf = new ArrayBuffer(44 + samples * 2);
-    const v = new DataView(buf);
-    const str = (off, s) => { for (let i = 0; i < s.length; i++) v.setUint8(off + i, s.charCodeAt(i)); };
-    str(0, 'RIFF'); v.setUint32(4, 36 + samples * 2, true); str(8, 'WAVE');
-    str(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
-    v.setUint16(22, 1, true); v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true);
-    v.setUint16(32, 2, true); v.setUint16(34, 16, true);
-    str(36, 'data'); v.setUint32(40, samples * 2, true);
-    // sample data stays zero: pure silence
-    silentWavUrl = URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
-    return silentWavUrl;
-  }
-
-  function startKeepAlive() {
-    if (!isIOS) return null;
-    stopKeepAlive();
-    const a = new Audio(getSilentWavUrl());
-    a.loop = true;
-    keepAlive = a;
-    // must be started from a user gesture — speak() is only called from clicks
-    a.play().catch(() => {});
-    return a;
-  }
-
-  function stopKeepAlive() {
-    if (!keepAlive) return;
-    const a = keepAlive;
-    keepAlive = null;
-    a.pause();
-    a.src = '';
-  }
-
+  // NOTE: iOS mutes speechSynthesis whenever the Ring/Silent switch is set to
+  // silent — the voice follows the ringer audio route, and no web-accessible
+  // setting can move it to the media route (verified on device: HTMLAudio and
+  // Web Audio tones play from the speaker in silent mode, speechSynthesis does
+  // not; a silent-audio keep-alive loop and navigator.audioSession.type =
+  // "playback" were both tried and neither helps). Headphones and iPads (no
+  // switch) are unaffected. See speech-test.html for the diagnostic page.
   function speak(text, lang) {
     if (!text || !('speechSynthesis' in window)) return;
     // iOS Safari can drop an utterance spoken immediately after cancel(),
@@ -501,10 +459,6 @@
     }
     // voices.length === 0 just means the engine hasn't loaded them yet;
     // u.lang still guides routing, so speak without warning
-    const ka = startKeepAlive();
-    const stopKa = () => { if (ka && keepAlive === ka) stopKeepAlive(); };
-    u.onend = stopKa;
-    u.onerror = stopKa;
     speechSynthesis.speak(u);
   }
 

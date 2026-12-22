@@ -73,7 +73,7 @@
   <h2>Tests — tap each one and listen</h2>
   <button id="t1">1. Speak (plain speechSynthesis)</button>
   <button id="t2">2. Speak after setting audioSession "playback"</button>
-  <button id="t3">3. Speak with silent-loop keep-alive (the app's workaround)</button>
+  <button id="t3">3. Speak with silent-loop keep-alive (tried in the app; removed)</button>
   <button id="t4">4. Web Audio tone (440 Hz, 1 s)</button>
   <button id="t5">5. HTMLAudio tone (440 Hz, 1 s)</button>
   <button id="t6">6. Speak while a tone loops (media unlock test)</button>
@@ -299,7 +299,7 @@
           const hit = await c.match('app.js') || await c.match(new URL('app.js', location).href);
           if (hit) {
             const txt = await hit.text();
-            log(`cache "${name}": app.js ${txt.includes('startKeepAlive') ? 'CONTAINS the fix' : 'is the OLD build'}`);
+            log(`cache "${name}": app.js ${txt.includes('iOS mutes speechSynthesis') ? 'is the CURRENT build' : 'is an OLD build'}`);
           } else {
             log(`cache "${name}": no app.js entry`);
           }
@@ -307,7 +307,7 @@
       }
       const fresh = await fetch('app.js?probe=' + Date.now(), { cache: 'no-store' });
       const txt = await fresh.text();
-      log(`network app.js: HTTP ${fresh.status}, ${txt.includes('startKeepAlive') ? 'CONTAINS the fix' : 'is the OLD build'}`);
+      log(`network app.js: HTTP ${fresh.status}, ${txt.includes('iOS mutes speechSynthesis') ? 'is the CURRENT build' : 'is an OLD build'}`);
     } catch (e) { log('SW check failed: ' + e); }
   });
 })();
